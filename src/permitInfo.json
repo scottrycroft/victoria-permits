@@ -1,5 +1,5 @@
 {
-  "dateRetrieved": 1796122306,
+  "dateRetrieved": 1796208713,
   "permits": [
     {
       "primaryStreetName": "7103 BRENTWOOD DR",
@@ -15435,14 +15435,21 @@
       "addresses": [
         "6370 64 ST"
       ],
-      "status": "ACTIVE",
+      "status": "ARCHIVED",
       "purpose": "To construct a single family dwelling",
-      "progressSections": [],
+      "progressSections": [
+        {
+          "taskDescription": "Completed",
+          "taskType": "",
+          "startDate": 1796083200,
+          "endDate": 1796083200
+        }
+      ],
       "documents": [],
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Delta",
-      "lastUpdated": 1779064457,
+      "lastUpdated": 1796208979,
       "relatedPermits": [],
       "latitude": 49.118116,
       "longitude": -123.044356
@@ -18587,14 +18594,21 @@
       "addresses": [
         "11089 FULLER CRES S"
       ],
-      "status": "ACTIVE",
+      "status": "ARCHIVED",
       "purpose": "To construct a duplex dwelling",
-      "progressSections": [],
+      "progressSections": [
+        {
+          "taskDescription": "Completed",
+          "taskType": "",
+          "startDate": 1796083200,
+          "endDate": 1796083200
+        }
+      ],
       "documents": [],
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Delta",
-      "lastUpdated": 1779064457,
+      "lastUpdated": 1796208979,
       "relatedPermits": [],
       "latitude": 49.153274,
       "longitude": -122.915632
@@ -23021,6 +23035,28 @@
       "relatedPermits": [],
       "latitude": 49.089834,
       "longitude": -123.074531
+    },
+    {
+      "primaryStreetName": "5186 MASSEY DR",
+      "applicant": "",
+      "cityApplicationType": "Residential",
+      "applicationType": "Development Permit",
+      "folderNumber": "BP023474",
+      "applicationDate": 1796208979,
+      "addresses": [
+        "5186 MASSEY DR"
+      ],
+      "status": "ACTIVE",
+      "purpose": "New SFD",
+      "progressSections": [],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Delta",
+      "lastUpdated": 1796208979,
+      "relatedPermits": [],
+      "latitude": 49.081677,
+      "longitude": -123.079681
     },
     {
       "primaryStreetName": "11780 84A AVE",
@@ -113743,6 +113779,92 @@
       "relatedPermits": []
     },
     {
+      "primaryStreetName": "2090 CADBORO BAY RD",
+      "applicant": "N/A",
+      "cityApplicationType": "DEVELOPMENT PERMIT",
+      "applicationType": "Development Permit",
+      "folderNumber": "DP000078",
+      "applicationDate": 1796108400,
+      "addresses": [
+        "2090 CADBORO BAY RD"
+      ],
+      "status": "ACTIVE",
+      "purpose": "This is an application for an infill residential development permit to construct 4 attached townhouses.",
+      "progressSections": [
+        {
+          "taskDescription": "An application for a Development Permit has been received by the District.",
+          "taskType": "*APPLICATION SUBMITTED",
+          "startDate": 1796108400,
+          "endDate": 1796108400
+        },
+        {
+          "taskDescription": "Staff evaluation of application to determine eligibility for delegation.",
+          "taskType": "*MINOR VARIANCE REVIEW",
+          "startDate": null,
+          "endDate": null
+        },
+        {
+          "taskDescription": "The application is under initial review by District Staff.",
+          "taskType": "*INITIAL STAFF REVIEW OF APPLICATION DOCUMENTS",
+          "startDate": null,
+          "endDate": null
+        },
+        {
+          "taskDescription": "Final application analysis has been completed by staff and the application is ready to proceed.",
+          "taskType": "*FINAL STAFF REVIEW OF APPLICATION",
+          "startDate": null,
+          "endDate": null
+        },
+        {
+          "taskDescription": "Meeting date of Advisory Design Panel and/or Advisory Planning Commission to review application.",
+          "taskType": "ADVISORY BODY MEETING",
+          "startDate": null,
+          "endDate": null
+        },
+        {
+          "taskDescription": "File has been completed and is now closed.",
+          "taskType": "*FILE COMPLETED",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "documents": [
+        {
+          "docName": "DP000078 - 2090 Cadboro Bay Rd - Building Plans.pdf",
+          "docURL": "https://onlineservice.oakbay.ca/WebApps/OurCity/Prospero/FileDownload.aspx?fileId=CEFD3875-4184-480A-A775-91AEB33B982E&folderId=88694C261201143851484386"
+        },
+        {
+          "docName": "DP000078 - 2090 Cadboro Bay Rd - Landscape Plan.pdf",
+          "docURL": "https://onlineservice.oakbay.ca/WebApps/OurCity/Prospero/FileDownload.aspx?fileId=DDB376A0-CA2D-4F41-AA0A-142FA1EB202B&folderId=88694C261201143851484386"
+        }
+      ],
+      "city": "Oak Bay",
+      "lastUpdated": 1796108400,
+      "relatedPermits": [
+        {
+          "relatedPermitID": "OCP00012",
+          "relatedPermitType": "OFFICIAL COMMUNITY PLAN AMENDMENT",
+          "relatedPermitApplicationDate": 1771920000,
+          "relatedPermitStatus": "ARCHIVED",
+          "relatedPermitDescription": "This application is for an application for an Official Community Plan  Amendment accommodate a 5-storey Mixed Use Building (see DP000061 and ZON00061)"
+        },
+        {
+          "relatedPermitID": "DP000061",
+          "relatedPermitType": "DEVELOPMENT PERMIT",
+          "relatedPermitApplicationDate": 1755158400,
+          "relatedPermitStatus": "ARCHIVED",
+          "relatedPermitDescription": "Multi-Unit Development Permit application for the construction of a 5-story 16-unit mixed use residential/commercial building."
+        },
+        {
+          "relatedPermitID": "ZON00061",
+          "relatedPermitType": "ZONING BYLAW AMENDMENT",
+          "relatedPermitApplicationDate": 1752825600,
+          "relatedPermitStatus": "ARCHIVED",
+          "relatedPermitDescription": "This Zoning Amendment application proposes to amend the zoning bylaw by rezoning the property from the current RM-3 designation to a site-specific Comprehensive Development (CD) zone to allow for the development of a five-storey mixed-use apartment building"
+        }
+      ]
+    },
+    {
       "primaryStreetName": "1742 ELGIN RD",
       "applicant": "",
       "cityApplicationType": "DEVELOPMENT VARIANCE PERMIT",
@@ -136388,6 +136510,12 @@
           "taskType": "APPLICANT TO PROVIDE ADDITIONAL INFORMATION",
           "startDate": 1737442800,
           "endDate": null
+        },
+        {
+          "taskDescription": "Council meeting scheduled to review application.  Agenda can be viewed at www.saanich.ca/agendas",
+          "taskType": "COUNCIL MEETING",
+          "startDate": 1796626800,
+          "endDate": null
         }
       ],
       "documents": [
@@ -136409,7 +136537,7 @@
         }
       ],
       "city": "Saanich",
-      "lastUpdated": 1783091359,
+      "lastUpdated": 1796208715,
       "relatedPermits": [
         {
           "relatedPermitID": "TRP21762",
@@ -141559,6 +141687,18 @@
           "taskDescription": "Council meeting scheduled to review application.  Agenda can be viewed at www.saanich.ca/agendas",
           "taskType": "COUNCIL MEETING",
           "startDate": 1795417200,
+          "endDate": 1795417200
+        },
+        {
+          "taskDescription": "Council meeting scheduled to review application.  Agenda can be viewed at www.saanich.ca/agendas",
+          "taskType": "COUNCIL MEETING",
+          "startDate": 1796626800,
+          "endDate": null
+        },
+        {
+          "taskDescription": "District departments require further information, revisions, or documentation from applicant",
+          "taskType": "APPLICANT TO PROVIDE ADDITIONAL INFORMATION",
+          "startDate": null,
           "endDate": null
         }
       ],
@@ -141593,7 +141733,7 @@
         }
       ],
       "city": "Saanich",
-      "lastUpdated": 1793703162,
+      "lastUpdated": 1796208715,
       "relatedPermits": [
         {
           "relatedPermitID": "BLC07024",
@@ -149921,7 +150061,7 @@
         {
           "taskDescription": "Council meeting scheduled to review application.  Agenda can be viewed at www.saanich.ca/agendas",
           "taskType": "COUNCIL MEETING",
-          "startDate": null,
+          "startDate": 1799650800,
           "endDate": null
         }
       ],
@@ -149936,7 +150076,7 @@
         }
       ],
       "city": "Saanich",
-      "lastUpdated": 1795085518,
+      "lastUpdated": 1796208715,
       "relatedPermits": [
         {
           "relatedPermitID": "RBP00892",
@@ -157002,16 +157142,11 @@
       "status": "ACTIVE",
       "purpose": "Development variance permit to relax the setback from natural boundary from 15m to 0m to permit the construction of shoreline stabilization works",
       "progressSections": [],
-      "documents": [
-        {
-          "docName": "SS_LTC2026-08-27_PLDVP20250460_SR.pdf",
-          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/1.%20Staff%20Reports/SS_LTC2026-08-27_PLDVP20250460_SR.pdf"
-        }
-      ],
+      "documents": [],
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Salt Spring",
-      "lastUpdated": 1796122555,
+      "lastUpdated": 1796208947,
       "relatedPermits": []
     },
     {
@@ -170761,7 +170896,7 @@
         "1025 W 42ND AVENUE"
       ],
       "status": "ACTIVE",
-      "purpose": "Certified Professional Program - New Building - To construct a mixed-use building  consisting  of two towers (North Tower, 26 storey & South tower, 18 storey) connected with an 8 storey podium.  The building contains 2 retail units (Drug Store and Retail Store) and 361 residential units and one (1) guest suite.  The project  consists of following components: \r\n\r\nPODIUM: 8 storey (7-Level Z/D Bylaw) Podium: \r\n   Level 1  - CRU’s, residential lobbies garbage & recycle room, \r\n   Level 1-Upper-  Bike rooms, and storage space for the retail at 5725 Oak St. \r\n   Level 2  - Residential suites and amenity multi purpose room, fitness center\r\n   Levels 3  to 6 - Residential suites \r\n   Level 7  - Residential suites, indoor amenity &  rooftop amenity \r\n\r\nTwo Towers: \r\n   Levels 8 to 17- Residential suites \r\n   Levels 18 to 25 – residential suites in North Tower only, \r\nall over 3 levels of underground parking. \r\n\r\nThis building is equipped with radio antenna system. \r\nVBBL2019\r\n\r\nStage 1 (E & S) issued -  26-Sep-2024\r\nStage 2 (Full permit)  issued - 24-Apr-2025\nProject Value: $111,993,200.00\nProperty Use: Dwelling Uses, Parking Uses, Retail Uses\nSpecific Use: Dwelling Unit, Parking Garage, Not Applicable\nNeighbourhood: Oakridge\nContractor: Wesgroup Contracting Ltd",
+      "purpose": "Certified Professional Program - New Building - To construct a mixed-use building  consisting  of two towers (North Tower, 26 storey & South tower, 18 storey) connected with an 8 storey podium.  The building contains 2 retail units (Drug Store and Retail Store) and 361 residential units and one (1) guest suite.  The project  consists of following components: \r\n\r\nPODIUM: 8 storey (7-Level Z/D Bylaw) Podium: \r\n   Level 1  - CRU’s, residential lobbies garbage & recycle room, \r\n   Level 1-Upper-  Bike rooms, and storage space for the retail at 5725 Oak St. \r\n   Level 2  - Residential suites and amenity multi purpose room, fitness center\r\n   Levels 3  to 6 - Residential suites \r\n   Level 7  - Residential suites, indoor amenity &  rooftop amenity \r\n\r\nTwo Towers: \r\n   Levels 8 to 17- Residential suites \r\n   Levels 18 to 25 – residential suites in North Tower only, \r\nall over 3 levels of underground parking. \r\n\r\nThis building is equipped with radio antenna system. \r\nVBBL2019\r\n\r\nStage 1 (E & S) issued -  26-Sep-2024\r\nStage 2 (Full permit)  issued - 24-Apr-2025\nProject Value: $111,993,200.00\nProperty Use: Dwelling Uses, Parking Uses, Retail Uses\nSpecific Use: Parking Garage, Dwelling Unit, Not Applicable\nNeighbourhood: Oakridge\nContractor: Wesgroup Contracting Ltd",
       "progressSections": [
         {
           "taskDescription": "Application Created",
@@ -170792,7 +170927,7 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Vancouver",
-      "lastUpdated": 1796036230,
+      "lastUpdated": 1796209002,
       "relatedPermits": [],
       "projectValue": 111993200,
       "latitude": 49.233068,
@@ -410376,6 +410511,12 @@
           "endDate": null
         },
         {
+          "taskDescription": "Updated information and plans are recirculated for staff review\nReview Start and End Date on the permit tracker is based on this task start and end date.",
+          "taskType": "Staff Review of Revised Plans",
+          "startDate": null,
+          "endDate": null
+        },
+        {
           "taskDescription": "Meeting date of the Committee of the Whole (COTW)\n\nSetting to SCHEDULED:\n1. Enter the actual start date as the date of scheduled COTW meeting\n2. Enter your name as the resource\n3. Mark task as SCHEDULED\n\nMarking the task as SCHEDULED triggers:\n1. Auto email to OurCity Subscribers\n2. Auto email to applicant notifying them of the meeting\n(see events)\n\nSetting to COMPLETED:\n1. Enter the end date as the date of the completed COTW meeting\n2. Mark task as COMPLETED",
           "taskType": "Committee of the Whole Meeting (COTW)",
           "startDate": null,
@@ -410420,12 +410561,24 @@
           "docURL": "https://tender.victoria.ca/webapps/ourcity/Prospero/FileDownload.aspx?fileId=03728C260929105407536805&folderId=55068C260501084822159823"
         },
         {
+          "docName": "2026-12-01 - List of Revisions.pdf",
+          "docURL": "https://tender.victoria.ca/webapps/ourcity/Prospero/FileDownload.aspx?fileId=2F6977CB-6A62-45CF-A7F9-1CC53D2D1323&folderId=55068C260501084822159823"
+        },
+        {
+          "docName": "2026-12-01 - Plans_Revisions.pdf",
+          "docURL": "https://tender.victoria.ca/webapps/ourcity/Prospero/FileDownload.aspx?fileId=C84735B2-A0A6-4706-BC21-35259C27EB24&folderId=55068C260501084822159823"
+        },
+        {
+          "docName": "2026-12-01 - Plans_Revisions_Bubbled.pdf",
+          "docURL": "https://tender.victoria.ca/webapps/ourcity/Prospero/FileDownload.aspx?fileId=BDFCD62B-F5F4-4F40-B548-F7F8B9038222&folderId=55068C260501084822159823"
+        },
+        {
           "docName": "Letter to Mayor and Council.pdf",
           "docURL": "https://tender.victoria.ca/webapps/ourcity/Prospero/FileDownload.aspx?fileId=93172004-40C6-4EBB-8D61-C4FBB891DD7B&folderId=55068C260501084822159823"
         }
       ],
       "city": "Victoria",
-      "lastUpdated": 1790765542,
+      "lastUpdated": 1796208715,
       "relatedPermits": [
         {
           "relatedPermitID": "DP000659",
