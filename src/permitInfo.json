@@ -1,5 +1,5 @@
 {
-  "dateRetrieved": 1796640751,
+  "dateRetrieved": 1796727145,
   "permits": [
     {
       "primaryStreetName": "7103 BRENTWOOD DR",
@@ -7184,37 +7184,31 @@
           "taskDescription": "",
           "taskType": "1ST READING OF BYLAW(S)",
           "startDate": 1790578800,
-          "endDate": null
-        },
-        {
-          "taskDescription": "",
-          "taskType": "APC MEETING",
-          "startDate": null,
-          "endDate": null
+          "endDate": 1790578800
         },
         {
           "taskDescription": "",
           "taskType": "2ND READING OF BYLAW(S)",
-          "startDate": null,
-          "endDate": null
+          "startDate": 1790578800,
+          "endDate": 1790578800
         },
         {
           "taskDescription": "",
           "taskType": "PUBLIC HEARING OR INPUT FOR DVP",
-          "startDate": null,
-          "endDate": null
+          "startDate": 1791183600,
+          "endDate": 1791183600
         },
         {
           "taskDescription": "",
           "taskType": "3RD READING OF BYLAW",
-          "startDate": null,
-          "endDate": null
+          "startDate": 1791183600,
+          "endDate": 1791183600
         },
         {
           "taskDescription": "",
           "taskType": "FINAL ADOPTION OF BYLAW",
-          "startDate": null,
-          "endDate": null
+          "startDate": 1791183600,
+          "endDate": 1791183600
         }
       ],
       "documents": [
@@ -7252,7 +7246,7 @@
         }
       ],
       "city": "Central Saanich",
-      "lastUpdated": 1788519195,
+      "lastUpdated": 1796727147,
       "relatedPermits": []
     },
     {
@@ -16582,8 +16576,12 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Delta",
-      "lastUpdated": 1796468222,
+      "lastUpdated": 1796728071,
       "relatedPermits": [
+        {
+          "relatedPermitID": "BP021862",
+          "relatedPermitType": "Development Permit"
+        },
         {
           "relatedPermitID": "BP021865",
           "relatedPermitType": "Development Permit"
@@ -16598,10 +16596,6 @@
         },
         {
           "relatedPermitID": "BP021868",
-          "relatedPermitType": "Development Permit"
-        },
-        {
-          "relatedPermitID": "BP021862",
           "relatedPermitType": "Development Permit"
         }
       ],
@@ -16625,8 +16619,12 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Delta",
-      "lastUpdated": 1796468222,
+      "lastUpdated": 1796728071,
       "relatedPermits": [
+        {
+          "relatedPermitID": "BP021862",
+          "relatedPermitType": "Development Permit"
+        },
         {
           "relatedPermitID": "BP021864",
           "relatedPermitType": "Development Permit"
@@ -16641,10 +16639,6 @@
         },
         {
           "relatedPermitID": "BP021868",
-          "relatedPermitType": "Development Permit"
-        },
-        {
-          "relatedPermitID": "BP021862",
           "relatedPermitType": "Development Permit"
         }
       ],
@@ -16668,8 +16662,12 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Delta",
-      "lastUpdated": 1796468222,
+      "lastUpdated": 1796728071,
       "relatedPermits": [
+        {
+          "relatedPermitID": "BP021862",
+          "relatedPermitType": "Development Permit"
+        },
         {
           "relatedPermitID": "BP021864",
           "relatedPermitType": "Development Permit"
@@ -16684,10 +16682,6 @@
         },
         {
           "relatedPermitID": "BP021868",
-          "relatedPermitType": "Development Permit"
-        },
-        {
-          "relatedPermitID": "BP021862",
           "relatedPermitType": "Development Permit"
         }
       ],
@@ -16711,8 +16705,12 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Delta",
-      "lastUpdated": 1796468222,
+      "lastUpdated": 1796728071,
       "relatedPermits": [
+        {
+          "relatedPermitID": "BP021862",
+          "relatedPermitType": "Development Permit"
+        },
         {
           "relatedPermitID": "BP021864",
           "relatedPermitType": "Development Permit"
@@ -16727,10 +16725,6 @@
         },
         {
           "relatedPermitID": "BP021868",
-          "relatedPermitType": "Development Permit"
-        },
-        {
-          "relatedPermitID": "BP021862",
           "relatedPermitType": "Development Permit"
         }
       ],
@@ -16754,8 +16748,12 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Delta",
-      "lastUpdated": 1796468222,
+      "lastUpdated": 1796728071,
       "relatedPermits": [
+        {
+          "relatedPermitID": "BP021862",
+          "relatedPermitType": "Development Permit"
+        },
         {
           "relatedPermitID": "BP021864",
           "relatedPermitType": "Development Permit"
@@ -16770,10 +16768,6 @@
         },
         {
           "relatedPermitID": "BP021867",
-          "relatedPermitType": "Development Permit"
-        },
-        {
-          "relatedPermitID": "BP021862",
           "relatedPermitType": "Development Permit"
         }
       ],
@@ -23028,14 +23022,19 @@
         "1702 57 ST"
       ],
       "status": "ACTIVE",
-      "purpose": "Residential - New Construction - Duplex",
+      "purpose": "To construct a duplex",
       "progressSections": [],
       "documents": [],
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Delta",
-      "lastUpdated": 1795258597,
-      "relatedPermits": [],
+      "lastUpdated": 1796728071,
+      "relatedPermits": [
+        {
+          "relatedPermitID": "BP023555",
+          "relatedPermitType": "Development Permit"
+        }
+      ],
       "latitude": 49.033747,
       "longitude": -123.065037
     },
@@ -23243,6 +23242,33 @@
       "relatedPermits": [],
       "latitude": 49.163738,
       "longitude": -122.915407
+    },
+    {
+      "primaryStreetName": "5052 59A ST",
+      "applicant": "",
+      "cityApplicationType": "Residential",
+      "applicationType": "Development Permit",
+      "folderNumber": "BP023529",
+      "applicationDate": 1796728071,
+      "addresses": [
+        "5052 59A ST"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Residential - New Construction - Duplex",
+      "progressSections": [],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Delta",
+      "lastUpdated": 1796728071,
+      "relatedPermits": [
+        {
+          "relatedPermitID": "BP023557",
+          "relatedPermitType": "Development Permit"
+        }
+      ],
+      "latitude": 49.094795,
+      "longitude": -123.0579
     },
     {
       "primaryStreetName": "363 54A ST",
@@ -23460,6 +23486,118 @@
       ],
       "latitude": 49.01044,
       "longitude": -123.048825
+    },
+    {
+      "primaryStreetName": "7971 112A ST",
+      "applicant": "",
+      "cityApplicationType": "Residential",
+      "applicationType": "Development Permit",
+      "folderNumber": "BP023549",
+      "applicationDate": 1796728071,
+      "addresses": [
+        "7971 112A ST"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Residential - New Construction - Duplex with two garden suites",
+      "progressSections": [],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Delta",
+      "lastUpdated": 1796728071,
+      "relatedPermits": [
+        {
+          "relatedPermitID": "BP023558",
+          "relatedPermitType": "Development Permit"
+        }
+      ],
+      "latitude": 49.147901,
+      "longitude": -122.911858,
+      "minor": true
+    },
+    {
+      "primaryStreetName": "1702 57 ST",
+      "applicant": "",
+      "cityApplicationType": "Residential",
+      "applicationType": "Development Permit",
+      "folderNumber": "BP023555",
+      "applicationDate": 1796728071,
+      "addresses": [
+        "1702 57 ST"
+      ],
+      "status": "ACTIVE",
+      "purpose": "To construct two attached garden suites",
+      "progressSections": [],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Delta",
+      "lastUpdated": 1796728071,
+      "relatedPermits": [
+        {
+          "relatedPermitID": "BP023462",
+          "relatedPermitType": "Development Permit"
+        }
+      ],
+      "latitude": 49.033747,
+      "longitude": -123.065037,
+      "minor": true
+    },
+    {
+      "primaryStreetName": "5052 59A ST",
+      "applicant": "",
+      "cityApplicationType": "Residential",
+      "applicationType": "Development Permit",
+      "folderNumber": "BP023557",
+      "applicationDate": 1796728071,
+      "addresses": [
+        "5052 59A ST"
+      ],
+      "status": "ACTIVE",
+      "purpose": "To construct garden suites (attached)",
+      "progressSections": [],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Delta",
+      "lastUpdated": 1796728071,
+      "relatedPermits": [
+        {
+          "relatedPermitID": "BP023529",
+          "relatedPermitType": "Development Permit"
+        }
+      ],
+      "latitude": 49.094795,
+      "longitude": -123.0579,
+      "minor": true
+    },
+    {
+      "primaryStreetName": "7971 112A ST",
+      "applicant": "",
+      "cityApplicationType": "Residential",
+      "applicationType": "Development Permit",
+      "folderNumber": "BP023558",
+      "applicationDate": 1796728071,
+      "addresses": [
+        "7971 112A ST"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Residential - New Construction  Two garden suites",
+      "progressSections": [],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Delta",
+      "lastUpdated": 1796728071,
+      "relatedPermits": [
+        {
+          "relatedPermitID": "BP023549",
+          "relatedPermitType": "Development Permit"
+        }
+      ],
+      "latitude": 49.147901,
+      "longitude": -122.911858,
+      "minor": true
     },
     {
       "primaryStreetName": "429 Lampson Street",
@@ -90080,7 +90218,7 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Langford-Tracker",
-      "lastUpdated": 1791888919,
+      "lastUpdated": 1796728072,
       "relatedPermits": [
         {
           "relatedPermitID": "BLD26-0021",
@@ -90088,6 +90226,10 @@
         },
         {
           "relatedPermitID": "BLD26-0046",
+          "relatedPermitType": "Development Permit"
+        },
+        {
+          "relatedPermitID": "BLD26-0276",
           "relatedPermitType": "Development Permit"
         }
       ],
@@ -91523,11 +91665,11 @@
       "addresses": [
         "1240 Cedarbrook Way"
       ],
-      "status": "ACTIVE",
+      "status": "ARCHIVED",
       "purpose": "Single Family Dwelling with Suite; SFD with Suite; New construction (built on-site); CD12",
       "progressSections": [
         {
-          "taskDescription": "Application Received — Issued",
+          "taskDescription": "Application Received — Closed",
           "taskType": "",
           "startDate": 1761897600,
           "endDate": 1761897600
@@ -91537,13 +91679,19 @@
           "taskType": "",
           "startDate": 1771401600,
           "endDate": 1771401600
+        },
+        {
+          "taskDescription": "Completed",
+          "taskType": "",
+          "startDate": 1796371200,
+          "endDate": 1796371200
         }
       ],
       "documents": [],
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Langford-Tracker",
-      "lastUpdated": 1790564554,
+      "lastUpdated": 1796728072,
       "relatedPermits": [],
       "latitude": 48.46153781782436,
       "longitude": -123.52045023392077,
@@ -91559,11 +91707,11 @@
       "addresses": [
         "1228 Cedarbrook Way"
       ],
-      "status": "ACTIVE",
+      "status": "ARCHIVED",
       "purpose": "Single Family Dwelling w/ Suite; SFD with Suite; New construction (built on-site); CD12",
       "progressSections": [
         {
-          "taskDescription": "Application Received — Issued",
+          "taskDescription": "Application Received — Closed",
           "taskType": "",
           "startDate": 1761897600,
           "endDate": 1761897600
@@ -91573,13 +91721,19 @@
           "taskType": "",
           "startDate": 1770105600,
           "endDate": 1770105600
+        },
+        {
+          "taskDescription": "Completed",
+          "taskType": "",
+          "startDate": 1796112000,
+          "endDate": 1796112000
         }
       ],
       "documents": [],
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Langford-Tracker",
-      "lastUpdated": 1790564554,
+      "lastUpdated": 1796728072,
       "relatedPermits": [],
       "latitude": 48.46139075147366,
       "longitude": -123.51996807618939,
@@ -91673,11 +91827,11 @@
       "addresses": [
         "1236 Bramley Run"
       ],
-      "status": "ACTIVE",
+      "status": "ARCHIVED",
       "purpose": "Detached Duplex with Suites; Duplex with Suite; New construction (built on-site)",
       "progressSections": [
         {
-          "taskDescription": "Application Received — Issued",
+          "taskDescription": "Application Received — Closed",
           "taskType": "",
           "startDate": 1762243200,
           "endDate": 1762243200
@@ -91687,13 +91841,19 @@
           "taskType": "",
           "startDate": 1768550400,
           "endDate": 1768550400
+        },
+        {
+          "taskDescription": "Completed",
+          "taskType": "",
+          "startDate": 1796025600,
+          "endDate": 1796025600
         }
       ],
       "documents": [],
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Langford-Tracker",
-      "lastUpdated": 1790564554,
+      "lastUpdated": 1796728072,
       "relatedPermits": [],
       "latitude": 48.41656087580568,
       "longitude": -123.52227146609494,
@@ -93264,7 +93424,7 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Langford-Tracker",
-      "lastUpdated": 1790564554,
+      "lastUpdated": 1796728072,
       "relatedPermits": [
         {
           "relatedPermitID": "BLD26-0185",
@@ -93272,6 +93432,10 @@
         },
         {
           "relatedPermitID": "BLD26-0186",
+          "relatedPermitType": "Development Permit"
+        },
+        {
+          "relatedPermitID": "BLD26-0244",
           "relatedPermitType": "Development Permit"
         }
       ],
@@ -93753,7 +93917,7 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Langford-Tracker",
-      "lastUpdated": 1790564554,
+      "lastUpdated": 1796728072,
       "relatedPermits": [
         {
           "relatedPermitID": "BLD25-0287",
@@ -93761,6 +93925,10 @@
         },
         {
           "relatedPermitID": "BLD26-0046",
+          "relatedPermitType": "Development Permit"
+        },
+        {
+          "relatedPermitID": "BLD26-0276",
           "relatedPermitType": "Development Permit"
         }
       ],
@@ -94612,7 +94780,7 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Langford-Tracker",
-      "lastUpdated": 1790564554,
+      "lastUpdated": 1796728072,
       "relatedPermits": [
         {
           "relatedPermitID": "BLD25-0287",
@@ -94620,6 +94788,10 @@
         },
         {
           "relatedPermitID": "BLD26-0021",
+          "relatedPermitType": "Development Permit"
+        },
+        {
+          "relatedPermitID": "BLD26-0276",
           "relatedPermitType": "Development Permit"
         }
       ],
@@ -96924,7 +97096,7 @@
       "purpose": "Reno - Addition of 2 bedrooms; Additions and Alterations; Alteration and improvements; RCBM1",
       "progressSections": [
         {
-          "taskDescription": "Application Received — Issued",
+          "taskDescription": "Application Received — Closed",
           "taskType": "",
           "startDate": 1778486400,
           "endDate": 1778486400
@@ -96940,7 +97112,7 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Langford-Tracker",
-      "lastUpdated": 1790564554,
+      "lastUpdated": 1796728072,
       "relatedPermits": [],
       "latitude": 48.47294645464327,
       "longitude": -123.52121362908159,
@@ -96992,11 +97164,11 @@
       "addresses": [
         "1779 Falcon Heights Rd"
       ],
-      "status": "ACTIVE",
+      "status": "ARCHIVED",
       "purpose": "Reno - Kitchen Addition/Basement addition; Additions and Alterations; Alteration and improvements; RR4",
       "progressSections": [
         {
-          "taskDescription": "Application Received — Issued",
+          "taskDescription": "Application Received — Closed",
           "taskType": "",
           "startDate": 1779436800,
           "endDate": 1779436800
@@ -97006,13 +97178,19 @@
           "taskType": "",
           "startDate": 1780905600,
           "endDate": 1780905600
+        },
+        {
+          "taskDescription": "Completed",
+          "taskType": "",
+          "startDate": 1796371200,
+          "endDate": 1796371200
         }
       ],
       "documents": [],
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Langford-Tracker",
-      "lastUpdated": 1790564554,
+      "lastUpdated": 1796728072,
       "relatedPermits": [],
       "latitude": 48.493191376589834,
       "longitude": -123.54307822707281,
@@ -98606,7 +98784,7 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Langford-Tracker",
-      "lastUpdated": 1793703607,
+      "lastUpdated": 1796728072,
       "relatedPermits": [
         {
           "relatedPermitID": "BLD26-0005",
@@ -98614,6 +98792,10 @@
         },
         {
           "relatedPermitID": "BLD26-0186",
+          "relatedPermitType": "Development Permit"
+        },
+        {
+          "relatedPermitID": "BLD26-0244",
           "relatedPermitType": "Development Permit"
         }
       ],
@@ -98657,7 +98839,7 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Langford-Tracker",
-      "lastUpdated": 1795776972,
+      "lastUpdated": 1796728072,
       "relatedPermits": [
         {
           "relatedPermitID": "BLD26-0005",
@@ -98665,6 +98847,10 @@
         },
         {
           "relatedPermitID": "BLD26-0185",
+          "relatedPermitType": "Development Permit"
+        },
+        {
+          "relatedPermitID": "BLD26-0244",
           "relatedPermitType": "Development Permit"
         }
       ],
@@ -100092,14 +100278,14 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Langford-Tracker",
-      "lastUpdated": 1796295337,
+      "lastUpdated": 1796728072,
       "relatedPermits": [
         {
-          "relatedPermitID": "BLD26-0156",
+          "relatedPermitID": "BLD26-0135",
           "relatedPermitType": "Development Permit"
         },
         {
-          "relatedPermitID": "BLD26-0135",
+          "relatedPermitID": "BLD26-0156",
           "relatedPermitType": "Development Permit"
         }
       ],
@@ -100223,6 +100409,55 @@
       "latitude": 48.40888184252699,
       "longitude": -123.53689791524637,
       "projectValue": 2000
+    },
+    {
+      "primaryStreetName": "124 4342 West Shore Pkwy",
+      "applicant": "",
+      "cityApplicationType": "Building Permit",
+      "applicationType": "Development Permit",
+      "folderNumber": "BLD26-0244",
+      "applicationDate": 1787904000,
+      "addresses": [
+        "124 4342 West Shore Pkwy"
+      ],
+      "status": "ACTIVE",
+      "purpose": "tenant improvement - The Hockey Refinery; Tenant Improvement; Alteration and improvements",
+      "progressSections": [
+        {
+          "taskDescription": "Application Received — Issued",
+          "taskType": "",
+          "startDate": 1787904000,
+          "endDate": 1787904000
+        },
+        {
+          "taskDescription": "Permit Issued",
+          "taskType": "",
+          "startDate": 1796112000,
+          "endDate": 1796112000
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Langford-Tracker",
+      "lastUpdated": 1796112000,
+      "relatedPermits": [
+        {
+          "relatedPermitID": "BLD26-0005",
+          "relatedPermitType": "Development Permit"
+        },
+        {
+          "relatedPermitID": "BLD26-0185",
+          "relatedPermitType": "Development Permit"
+        },
+        {
+          "relatedPermitID": "BLD26-0186",
+          "relatedPermitType": "Development Permit"
+        }
+      ],
+      "latitude": 48.431413832222695,
+      "longitude": -123.54213386723534,
+      "projectValue": 40000
     },
     {
       "primaryStreetName": "1557 Marble Pl",
@@ -100910,8 +101145,13 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Langford-Tracker",
-      "lastUpdated": 1793692800,
-      "relatedPermits": [],
+      "lastUpdated": 1796728072,
+      "relatedPermits": [
+        {
+          "relatedPermitID": "DP26-0066",
+          "relatedPermitType": "Development Permit"
+        }
+      ],
       "latitude": 0,
       "longitude": -127.48874389716636,
       "projectValue": 50000
@@ -101023,6 +101263,55 @@
       "latitude": 48.45363452591322,
       "longitude": -123.53222342848849,
       "projectValue": 650000
+    },
+    {
+      "primaryStreetName": "102 1250 Chidlow Connector Rd",
+      "applicant": "",
+      "cityApplicationType": "Building Permit",
+      "applicationType": "Development Permit",
+      "folderNumber": "BLD26-0276",
+      "applicationDate": 1791273600,
+      "addresses": [
+        "102 1250 Chidlow Connector Rd"
+      ],
+      "status": "ACTIVE",
+      "purpose": "TI - Sinclair Supply; Tenant Improvement",
+      "progressSections": [
+        {
+          "taskDescription": "Application Received — Issued",
+          "taskType": "",
+          "startDate": 1791273600,
+          "endDate": 1791273600
+        },
+        {
+          "taskDescription": "Permit Issued",
+          "taskType": "",
+          "startDate": 1796371200,
+          "endDate": 1796371200
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Langford-Tracker",
+      "lastUpdated": 1796371200,
+      "relatedPermits": [
+        {
+          "relatedPermitID": "BLD25-0287",
+          "relatedPermitType": "Development Permit"
+        },
+        {
+          "relatedPermitID": "BLD26-0021",
+          "relatedPermitType": "Development Permit"
+        },
+        {
+          "relatedPermitID": "BLD26-0046",
+          "relatedPermitType": "Development Permit"
+        }
+      ],
+      "latitude": 48.42827766334364,
+      "longitude": -123.53685544999004,
+      "projectValue": 100000
     },
     {
       "primaryStreetName": "756 Madrona Pl",
@@ -101246,6 +101535,47 @@
       "projectValue": 200000
     },
     {
+      "primaryStreetName": "307 1331 Westhills Dr",
+      "applicant": "",
+      "cityApplicationType": "Building Permit",
+      "applicationType": "Development Permit",
+      "folderNumber": "BLD26-0290",
+      "applicationDate": 1793260800,
+      "addresses": [
+        "307 1331 Westhills Dr"
+      ],
+      "status": "ACTIVE",
+      "purpose": "TI - Lakepoint Childcare Daycare Expansion Project - 3rd Floor; Tenant Improvement; Alteration and improvements; CD3",
+      "progressSections": [
+        {
+          "taskDescription": "Application Received — Issued",
+          "taskType": "",
+          "startDate": 1793260800,
+          "endDate": 1793260800
+        },
+        {
+          "taskDescription": "Permit Issued",
+          "taskType": "",
+          "startDate": 1796025600,
+          "endDate": 1796025600
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Langford-Tracker",
+      "lastUpdated": 1796025600,
+      "relatedPermits": [
+        {
+          "relatedPermitID": "DP26-0056",
+          "relatedPermitType": "Development Permit"
+        }
+      ],
+      "latitude": 48.446445282838916,
+      "longitude": -123.53406238865057,
+      "projectValue": 550000
+    },
+    {
       "primaryStreetName": "105 Elroy Pl",
       "applicant": "",
       "cityApplicationType": "Building Permit",
@@ -101402,6 +101732,42 @@
       "latitude": 48.41690961888491,
       "longitude": -123.52252892193354,
       "projectValue": 944459
+    },
+    {
+      "primaryStreetName": "761 Station Ave",
+      "applicant": "",
+      "cityApplicationType": "Building Permit",
+      "applicationType": "Development Permit",
+      "folderNumber": "BLD26-0313",
+      "applicationDate": 1794297600,
+      "addresses": [
+        "761 Station Ave"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Outdoor Wood Framed Foodbank Shelter; Accessory Building; Alteration and improvements; CC1, RM7",
+      "progressSections": [
+        {
+          "taskDescription": "Application Received — Issued",
+          "taskType": "",
+          "startDate": 1794297600,
+          "endDate": 1794297600
+        },
+        {
+          "taskDescription": "Permit Issued",
+          "taskType": "",
+          "startDate": 1796371200,
+          "endDate": 1796371200
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Langford-Tracker",
+      "lastUpdated": 1796371200,
+      "relatedPermits": [],
+      "latitude": 48.44619516750732,
+      "longitude": -123.49961680126655,
+      "projectValue": 20000
     },
     {
       "primaryStreetName": "202 2780 Veterans Memorial Pkwy",
@@ -101796,8 +102162,12 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Langford-Tracker",
-      "lastUpdated": 1796295337,
+      "lastUpdated": 1796728072,
       "relatedPermits": [
+        {
+          "relatedPermitID": "DP26-0062",
+          "relatedPermitType": "Development Permit"
+        },
         {
           "relatedPermitID": "DP24-0061",
           "relatedPermitType": "Development Permit"
@@ -101816,10 +102186,6 @@
         },
         {
           "relatedPermitID": "DP25-0047",
-          "relatedPermitType": "Development Permit"
-        },
-        {
-          "relatedPermitID": "DP26-0062",
           "relatedPermitType": "Development Permit"
         },
         {
@@ -102635,8 +103001,12 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Langford-Tracker",
-      "lastUpdated": 1796295337,
+      "lastUpdated": 1796728072,
       "relatedPermits": [
+        {
+          "relatedPermitID": "DP26-0062",
+          "relatedPermitType": "Development Permit"
+        },
         {
           "relatedPermitID": "DP24-0031",
           "relatedPermitType": "Development Permit"
@@ -102655,10 +103025,6 @@
         },
         {
           "relatedPermitID": "DP25-0047",
-          "relatedPermitType": "Development Permit"
-        },
-        {
-          "relatedPermitID": "DP26-0062",
           "relatedPermitType": "Development Permit"
         },
         {
@@ -102705,8 +103071,12 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Langford-Tracker",
-      "lastUpdated": 1796295337,
+      "lastUpdated": 1796728072,
       "relatedPermits": [
+        {
+          "relatedPermitID": "DP26-0062",
+          "relatedPermitType": "Development Permit"
+        },
         {
           "relatedPermitID": "DP24-0031",
           "relatedPermitType": "Development Permit"
@@ -102725,10 +103095,6 @@
         },
         {
           "relatedPermitID": "DP25-0047",
-          "relatedPermitType": "Development Permit"
-        },
-        {
-          "relatedPermitID": "DP26-0062",
           "relatedPermitType": "Development Permit"
         },
         {
@@ -103743,8 +104109,12 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Langford-Tracker",
-      "lastUpdated": 1796295337,
+      "lastUpdated": 1796728072,
       "relatedPermits": [
+        {
+          "relatedPermitID": "DP26-0062",
+          "relatedPermitType": "Development Permit"
+        },
         {
           "relatedPermitID": "DP24-0031",
           "relatedPermitType": "Development Permit"
@@ -103763,10 +104133,6 @@
         },
         {
           "relatedPermitID": "DP25-0047",
-          "relatedPermitType": "Development Permit"
-        },
-        {
-          "relatedPermitID": "DP26-0062",
           "relatedPermitType": "Development Permit"
         },
         {
@@ -104061,8 +104427,13 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Langford-Tracker",
-      "lastUpdated": 1790564554,
-      "relatedPermits": [],
+      "lastUpdated": 1796728072,
+      "relatedPermits": [
+        {
+          "relatedPermitID": "DP26-0064",
+          "relatedPermitType": "Development Permit"
+        }
+      ],
       "latitude": 48.439755406140996,
       "longitude": -123.51156505827181
     },
@@ -104533,8 +104904,12 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Langford-Tracker",
-      "lastUpdated": 1796295337,
+      "lastUpdated": 1796728072,
       "relatedPermits": [
+        {
+          "relatedPermitID": "DP26-0062",
+          "relatedPermitType": "Development Permit"
+        },
         {
           "relatedPermitID": "DP24-0031",
           "relatedPermitType": "Development Permit"
@@ -104553,10 +104928,6 @@
         },
         {
           "relatedPermitID": "DP25-0047",
-          "relatedPermitType": "Development Permit"
-        },
-        {
-          "relatedPermitID": "DP26-0062",
           "relatedPermitType": "Development Permit"
         },
         {
@@ -105150,8 +105521,12 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Langford-Tracker",
-      "lastUpdated": 1796295337,
+      "lastUpdated": 1796728072,
       "relatedPermits": [
+        {
+          "relatedPermitID": "DP26-0062",
+          "relatedPermitType": "Development Permit"
+        },
         {
           "relatedPermitID": "DP24-0031",
           "relatedPermitType": "Development Permit"
@@ -105170,10 +105545,6 @@
         },
         {
           "relatedPermitID": "DP25-0034",
-          "relatedPermitType": "Development Permit"
-        },
-        {
-          "relatedPermitID": "DP26-0062",
           "relatedPermitType": "Development Permit"
         },
         {
@@ -107479,8 +107850,13 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Langford-Tracker",
-      "lastUpdated": 1796295337,
-      "relatedPermits": [],
+      "lastUpdated": 1796728072,
+      "relatedPermits": [
+        {
+          "relatedPermitID": "BLD26-0290",
+          "relatedPermitType": "Development Permit"
+        }
+      ],
       "latitude": 48.446445282838916,
       "longitude": -123.53406238865057
     },
@@ -107666,21 +108042,33 @@
       "addresses": [
         "3003 Irwin Rd"
       ],
-      "status": "ACTIVE",
+      "status": "ARCHIVED",
       "purpose": "Form and Character, 20 SFH with suite units over 10 lots.; CD3, RR4",
       "progressSections": [
         {
-          "taskDescription": "Application Received — Open",
+          "taskDescription": "Application Received — Issued",
           "taskType": "",
           "startDate": 1792656000,
           "endDate": 1792656000
+        },
+        {
+          "taskDescription": "Permit Issued",
+          "taskType": "",
+          "startDate": 1796112000,
+          "endDate": 1796112000
+        },
+        {
+          "taskDescription": "Completed",
+          "taskType": "",
+          "startDate": 1796112000,
+          "endDate": 1796112000
         }
       ],
       "documents": [],
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Langford-Tracker",
-      "lastUpdated": 1796295337,
+      "lastUpdated": 1796728072,
       "relatedPermits": [
         {
           "relatedPermitID": "DP24-0031",
@@ -107745,6 +108133,52 @@
       "minor": true
     },
     {
+      "primaryStreetName": "3010 Merchant Way",
+      "applicant": "",
+      "cityApplicationType": "Development Permit",
+      "applicationType": "Development Permit",
+      "folderNumber": "DP26-0064",
+      "applicationDate": 1793779200,
+      "addresses": [
+        "3010 Merchant Way"
+      ],
+      "status": "ARCHIVED",
+      "purpose": "To amend colour and materials noted in DP25-0021; C10",
+      "progressSections": [
+        {
+          "taskDescription": "Application Received — Issued",
+          "taskType": "",
+          "startDate": 1793779200,
+          "endDate": 1793779200
+        },
+        {
+          "taskDescription": "Permit Issued",
+          "taskType": "",
+          "startDate": 1794211200,
+          "endDate": 1794211200
+        },
+        {
+          "taskDescription": "Completed",
+          "taskType": "",
+          "startDate": 1794297600,
+          "endDate": 1794297600
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Langford-Tracker",
+      "lastUpdated": 1796112000,
+      "relatedPermits": [
+        {
+          "relatedPermitID": "DP25-0021",
+          "relatedPermitType": "Development Permit"
+        }
+      ],
+      "latitude": 48.439755406140996,
+      "longitude": -123.51156505827181
+    },
+    {
       "primaryStreetName": "2770 Claude Rd",
       "applicant": "",
       "cityApplicationType": "Development Permit",
@@ -107774,6 +108208,67 @@
       "longitude": -123.4989556677879,
       "major": true,
       "storeys": 12
+    },
+    {
+      "primaryStreetName": "",
+      "applicant": "",
+      "cityApplicationType": "Development Permit",
+      "applicationType": "Development Permit",
+      "folderNumber": "DP26-0066",
+      "applicationDate": 1796112000,
+      "addresses": [],
+      "status": "ACTIVE",
+      "purpose": "",
+      "progressSections": [
+        {
+          "taskDescription": "Application Received — Open",
+          "taskType": "",
+          "startDate": 1796112000,
+          "endDate": 1796112000
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Langford-Tracker",
+      "lastUpdated": 1796112000,
+      "relatedPermits": [
+        {
+          "relatedPermitID": "BLD26-0270",
+          "relatedPermitType": "Development Permit"
+        }
+      ],
+      "latitude": 0,
+      "longitude": -127.48874389716636
+    },
+    {
+      "primaryStreetName": "640 Strandlund Ave",
+      "applicant": "",
+      "cityApplicationType": "Development Permit",
+      "applicationType": "Development Permit",
+      "folderNumber": "DP26-0067",
+      "applicationDate": 1796284800,
+      "addresses": [
+        "640 Strandlund Ave"
+      ],
+      "status": "ACTIVE",
+      "purpose": "4 unit townhouse building.; P1, R2",
+      "progressSections": [
+        {
+          "taskDescription": "Application Received — Open",
+          "taskType": "",
+          "startDate": 1796284800,
+          "endDate": 1796284800
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Langford-Tracker",
+      "lastUpdated": 1796284800,
+      "relatedPermits": [],
+      "latitude": 48.457079122677825,
+      "longitude": -123.49201784239905
     },
     {
       "primaryStreetName": "2787 Lakeshore Pl",
@@ -107852,8 +108347,12 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Langford-Tracker",
-      "lastUpdated": 1796295337,
+      "lastUpdated": 1796728072,
       "relatedPermits": [
+        {
+          "relatedPermitID": "DP26-0062",
+          "relatedPermitType": "Development Permit"
+        },
         {
           "relatedPermitID": "DP24-0031",
           "relatedPermitType": "Development Permit"
@@ -107876,10 +108375,6 @@
         },
         {
           "relatedPermitID": "DP25-0047",
-          "relatedPermitType": "Development Permit"
-        },
-        {
-          "relatedPermitID": "DP26-0062",
           "relatedPermitType": "Development Permit"
         }
       ],
@@ -126668,7 +127163,7 @@
       "addresses": [
         "10220 Blundell Road Shelly Zhou (604)330-7252"
       ],
-      "status": "ACTIVE",
+      "status": "ARCHIVED",
       "purpose": "Building Type: One Family Dwelling\nWork Proposed: New\nConstruction Value: $588,352.63 1 $588,352.63\nContractor: 2",
       "progressSections": [
         {
@@ -126956,6 +127451,36 @@
       "approvalStatus": "Approved"
     },
     {
+      "primaryStreetName": "4140 Blundell Road Congli Xie (778)908-2088",
+      "applicant": "LLS Construction Ltd (778)598-8999",
+      "cityApplicationType": "Building Permit",
+      "applicationType": "Development Permit",
+      "folderNumber": "BLD-26-021989-000-00-B7",
+      "applicationDate": 1795939200,
+      "addresses": [
+        "4140 Blundell Road Congli Xie (778)908-2088"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Building Type: Single Family/Suite\nWork Proposed: Alteration\nConstruction Value: $100,000.00 1 $100,000.00",
+      "progressSections": [
+        {
+          "taskDescription": "Permit issued",
+          "taskType": "Approved",
+          "startDate": 1795939200,
+          "endDate": 1795939200
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Richmond",
+      "lastUpdated": 1796728069,
+      "relatedPermits": [],
+      "minor": true,
+      "projectValue": 100000,
+      "approvalStatus": "Approved"
+    },
+    {
       "primaryStreetName": "11960 Montego Street Bright Steps Daycare (Young Lee) (778) 345-7601",
       "applicant": "Ezaid Plumbing and Heating LTD (778)317- 3979",
       "cityApplicationType": "Building Permit",
@@ -127045,6 +127570,95 @@
       "approvalStatus": "Approved"
     },
     {
+      "primaryStreetName": "11291 7th Avenue Unit 8 Chris Dueck (604)619-0266",
+      "applicant": "Dueck Contracting (604)619-0266",
+      "cityApplicationType": "Building Permit",
+      "applicationType": "Development Permit",
+      "folderNumber": "BLD-26-024729-000-00-B7",
+      "applicationDate": 1795939200,
+      "addresses": [
+        "11291 7th Avenue Unit 8 Chris Dueck (604)619-0266"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Building Type: Townhouse\nWork Proposed: Alteration\nConstruction Value: $24,000.00 1 $24,000.00\nContractor: 4",
+      "progressSections": [
+        {
+          "taskDescription": "Permit issued",
+          "taskType": "Approved",
+          "startDate": 1795939200,
+          "endDate": 1795939200
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Richmond",
+      "lastUpdated": 1796728069,
+      "relatedPermits": [],
+      "minor": true,
+      "projectValue": 24000,
+      "approvalStatus": "Approved"
+    },
+    {
+      "primaryStreetName": "5599 No 3 Rd Unit 1020 Lung Design Group Ltd (Danny Lung) (604)278-7482",
+      "applicant": "Decent Management (604)447-8368",
+      "cityApplicationType": "Building Permit",
+      "applicationType": "Development Permit",
+      "folderNumber": "BLD-26-024757-000-00-B8",
+      "applicationDate": 1795939200,
+      "addresses": [
+        "5599 No 3 Rd Unit 1020 Lung Design Group Ltd (Danny Lung) (604)278-7482"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Building Type: Personnel Service\nWork Proposed: Alteration\nConstruction Value: $25,000.00",
+      "progressSections": [
+        {
+          "taskDescription": "Permit issued",
+          "taskType": "Approved",
+          "startDate": 1795939200,
+          "endDate": 1795939200
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Richmond",
+      "lastUpdated": 1796728069,
+      "relatedPermits": [],
+      "minor": true,
+      "projectValue": 25000,
+      "approvalStatus": "Approved"
+    },
+    {
+      "primaryStreetName": "3571 Rosamond Avenue Harjinder Johal (778)999-1093",
+      "applicant": "Yournique Homes Ltd (Harjinder Johal) (778) 999-1093",
+      "cityApplicationType": "Building Permit",
+      "applicationType": "Development Permit",
+      "folderNumber": "BLD-26-029518-000-00-BZ",
+      "applicationDate": 1795939200,
+      "addresses": [
+        "3571 Rosamond Avenue Harjinder Johal (778)999-1093"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Building Type: Retaining Walls (over 1.2m in Height)\nWork Proposed: New\nConstruction Value: $0.00 1 $0.00",
+      "progressSections": [
+        {
+          "taskDescription": "Permit issued",
+          "taskType": "Approved",
+          "startDate": 1795939200,
+          "endDate": 1795939200
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Richmond",
+      "lastUpdated": 1796728069,
+      "relatedPermits": [],
+      "minor": true,
+      "approvalStatus": "Approved"
+    },
+    {
       "primaryStreetName": "12051 Riverside Way Vishaal Dasoar (604)690-7348",
       "applicant": "IDR Commercial Construction Management (Don Sheepwash) (778)728-0593",
       "cityApplicationType": "Building Permit",
@@ -127054,7 +127668,7 @@
       "addresses": [
         "12051 Riverside Way Vishaal Dasoar (604)690-7348"
       ],
-      "status": "ACTIVE",
+      "status": "ARCHIVED",
       "purpose": "Building Type: Manufacturing/Warehouse\nWork Proposed: Alteration\nConstruction Value: $60,000.00 1 $60,000.00",
       "progressSections": [
         {
@@ -127072,6 +127686,66 @@
       "relatedPermits": [],
       "minor": true,
       "projectValue": 60000,
+      "approvalStatus": "Approved"
+    },
+    {
+      "primaryStreetName": "4380 No 3 Road Unit 1170 Yuk Chan (778)882-1733",
+      "applicant": "Tming Home Design Ltd (778)882-1733",
+      "cityApplicationType": "Building Permit",
+      "applicationType": "Development Permit",
+      "folderNumber": "BLD-26-030576-000-00-B8",
+      "applicationDate": 1795939200,
+      "addresses": [
+        "4380 No 3 Road Unit 1170 Yuk Chan (778)882-1733"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Building Type: Personnel Service\nWork Proposed: Alteration\nConstruction Value: $4,000.00 2 $29,000.00",
+      "progressSections": [
+        {
+          "taskDescription": "Permit issued",
+          "taskType": "Approved",
+          "startDate": 1795939200,
+          "endDate": 1795939200
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Richmond",
+      "lastUpdated": 1796728069,
+      "relatedPermits": [],
+      "minor": true,
+      "projectValue": 4000,
+      "approvalStatus": "Approved"
+    },
+    {
+      "primaryStreetName": "12040 Bridgeport Road PWA Architecture (Patrick Yang) (604) 558-3064",
+      "applicant": "Constec Designs and Contracting Ltd (778) 885-7623",
+      "cityApplicationType": "Building Permit",
+      "applicationType": "Development Permit",
+      "folderNumber": "BLD-26-030654-000-00-BB",
+      "applicationDate": 1795939200,
+      "addresses": [
+        "12040 Bridgeport Road PWA Architecture (Patrick Yang) (604) 558-3064"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Building Type: Repair Garage\nWork Proposed: Alteration\nConstruction Value: $30,000.00 1 $30,000.00\nContractor: 3",
+      "progressSections": [
+        {
+          "taskDescription": "Permit issued",
+          "taskType": "Approved",
+          "startDate": 1795939200,
+          "endDate": 1795939200
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Richmond",
+      "lastUpdated": 1796728069,
+      "relatedPermits": [],
+      "minor": true,
+      "projectValue": 30000,
       "approvalStatus": "Approved"
     },
     {
@@ -127297,6 +127971,34 @@
       "withApplicantDays": null,
       "city": "Richmond",
       "lastUpdated": 1778410994,
+      "relatedPermits": [],
+      "approvalStatus": "Approved"
+    },
+    {
+      "primaryStreetName": "4620 Smith Crescent",
+      "applicant": "Terjinder Chung (778)865-1367",
+      "cityApplicationType": "Demolition",
+      "applicationType": "Demolition",
+      "folderNumber": "DEM-25-022289-000-00-D7",
+      "applicationDate": 1796112000,
+      "addresses": [
+        "4620 Smith Crescent"
+      ],
+      "status": "ARCHIVED",
+      "purpose": "Building Type: One Family Dwelling\nWork Proposed: Demolish\nContractor: GRG Site Services Ltd (778)829-4892",
+      "progressSections": [
+        {
+          "taskDescription": "Permit issued",
+          "taskType": "Approved",
+          "startDate": 1796112000,
+          "endDate": 1796112000
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Richmond",
+      "lastUpdated": 1796728069,
       "relatedPermits": [],
       "approvalStatus": "Approved"
     },
@@ -129009,6 +129711,34 @@
       "approvalStatus": "Approved"
     },
     {
+      "primaryStreetName": "2040 Stirling Avenue",
+      "applicant": "Tim Tian Qiang Zhang (778)996-6229",
+      "cityApplicationType": "Demolition",
+      "applicationType": "Demolition",
+      "folderNumber": "DEM-26-021512-000-00-D7",
+      "applicationDate": 1796284800,
+      "addresses": [
+        "2040 Stirling Avenue"
+      ],
+      "status": "ARCHIVED",
+      "purpose": "Building Type: One Family Dwelling\nWork Proposed: Demolish\nContractor: G & H Demolition & Excavation Ltd (604)551-3870",
+      "progressSections": [
+        {
+          "taskDescription": "Permit issued",
+          "taskType": "Approved",
+          "startDate": 1796284800,
+          "endDate": 1796284800
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Richmond",
+      "lastUpdated": 1796728069,
+      "relatedPermits": [],
+      "approvalStatus": "Approved"
+    },
+    {
       "primaryStreetName": "2040 Stirling Ave",
       "applicant": "Tim Tian Qiang Zhang (778)996-6229",
       "cityApplicationType": "Demolition",
@@ -129177,6 +129907,62 @@
       "approvalStatus": "Approved"
     },
     {
+      "primaryStreetName": "8651 Kilgour Place",
+      "applicant": "E-Loyal Construction Ltd (Joe Luo) (604) 889-2691",
+      "cityApplicationType": "Demolition",
+      "applicationType": "Demolition",
+      "folderNumber": "DEM-26-022364-000-00-D7",
+      "applicationDate": 1796198400,
+      "addresses": [
+        "8651 Kilgour Place"
+      ],
+      "status": "ARCHIVED",
+      "purpose": "Building Type: One Family Dwelling\nWork Proposed: Demolish\nContractor: G & H Demolition & Excavation Ltd (604)551-3870",
+      "progressSections": [
+        {
+          "taskDescription": "Permit issued",
+          "taskType": "Approved",
+          "startDate": 1796198400,
+          "endDate": 1796198400
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Richmond",
+      "lastUpdated": 1796728069,
+      "relatedPermits": [],
+      "approvalStatus": "Approved"
+    },
+    {
+      "primaryStreetName": "8651 Kilgour Pl",
+      "applicant": "E-Loyal Construction Ltd (Joe Luo) (604) 889-2691",
+      "cityApplicationType": "Demolition",
+      "applicationType": "Demolition",
+      "folderNumber": "DEM-26-022373-000-00-D7",
+      "applicationDate": 1796198400,
+      "addresses": [
+        "8651 Kilgour Pl"
+      ],
+      "status": "ARCHIVED",
+      "purpose": "Building Type: Access Building Detach\nWork Proposed: Demolish\nContractor: G & H Demolition & Excavation Ltd (604)551-3870\nDescription: Detached Garage",
+      "progressSections": [
+        {
+          "taskDescription": "Permit issued",
+          "taskType": "Approved",
+          "startDate": 1796198400,
+          "endDate": 1796198400
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Richmond",
+      "lastUpdated": 1796728069,
+      "relatedPermits": [],
+      "approvalStatus": "Approved"
+    },
+    {
       "primaryStreetName": "2711 Smith Street",
       "applicant": "Zhao Yi (Joey) Li (778)866-3666",
       "cityApplicationType": "Demolition",
@@ -129257,6 +130043,62 @@
       "withApplicantDays": null,
       "city": "Richmond",
       "lastUpdated": 1795517740,
+      "relatedPermits": [],
+      "approvalStatus": "Approved"
+    },
+    {
+      "primaryStreetName": "9326 Romaniuk Drive",
+      "applicant": "C-Best Construction Ltd (Jasbir Cheema) (778)869-5656",
+      "cityApplicationType": "Demolition",
+      "applicationType": "Demolition",
+      "folderNumber": "DEM-26-024145-000-00-D7",
+      "applicationDate": 1796025600,
+      "addresses": [
+        "9326 Romaniuk Drive"
+      ],
+      "status": "ARCHIVED",
+      "purpose": "Building Type: One Family Dwelling\nWork Proposed: Demolish\nContractor: East West Excavating 2022 LTD (604) 715-6466",
+      "progressSections": [
+        {
+          "taskDescription": "Permit issued",
+          "taskType": "Approved",
+          "startDate": 1796025600,
+          "endDate": 1796025600
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Richmond",
+      "lastUpdated": 1796728069,
+      "relatedPermits": [],
+      "approvalStatus": "Approved"
+    },
+    {
+      "primaryStreetName": "8691 Heather Street",
+      "applicant": "Sandeep Shergill (604)727-5370",
+      "cityApplicationType": "Demolition",
+      "applicationType": "Demolition",
+      "folderNumber": "DEM-26-024218-000-00-D7",
+      "applicationDate": 1796112000,
+      "addresses": [
+        "8691 Heather Street"
+      ],
+      "status": "ARCHIVED",
+      "purpose": "Building Type: One Family Dwelling\nWork Proposed: Demolish\nContractor: Hayer Demolition Ltd (604)614-3318",
+      "progressSections": [
+        {
+          "taskDescription": "Permit issued",
+          "taskType": "Approved",
+          "startDate": 1796112000,
+          "endDate": 1796112000
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Richmond",
+      "lastUpdated": 1796728069,
       "relatedPermits": [],
       "approvalStatus": "Approved"
     },
@@ -147896,7 +148738,7 @@
           "taskDescription": "Review of referrals by File Manager",
           "taskType": "REFERRALS REVIEW",
           "startDate": 1796281200,
-          "endDate": null
+          "endDate": 1796626800
         }
       ],
       "documents": [
@@ -147906,7 +148748,7 @@
         }
       ],
       "city": "Saanich",
-      "lastUpdated": 1796381536,
+      "lastUpdated": 1796727147,
       "relatedPermits": [
         {
           "relatedPermitID": "TRP23748",
@@ -151221,7 +152063,7 @@
         }
       ],
       "city": "Saanich",
-      "lastUpdated": 1793962350,
+      "lastUpdated": 1796727147,
       "relatedPermits": [
         {
           "relatedPermitID": "BOV01197",
@@ -151235,7 +152077,7 @@
           "relatedPermitType": "BOARD OF VARIANCE",
           "relatedPermitApplicationDate": 1779609600,
           "relatedPermitStatus": "ARCHIVED",
-          "relatedPermitDescription": "RELAXATION OF THE MAXIMUM LOT COVERAGE FOR AN INDIVIDUAL ACCESSORY BUILDING FROM 7% TO 7.73%\nRELAXATION OF THE MINIMUM FRONT LOT LINE SETBACK FROM 7.5M (24.6 FT) TO 4.37M (13.44 FT)\nRELAXATION OF THE MAXIMUM HEIGHT OF AN ACCESSORY BUILDING FROM 3.75M (12.3 FT) TO 5.59M (18.34 FT)\nRELAXATION OF THE MINIMUM ACCESSORY BUILDING SEPARATION FROM THE PRINCIPAL BUILDING FROM 1.2M (4.0 FT) TO 0.25M (0.85 FT)"
+          "relatedPermitDescription": "RELAXATION OF THE MAXIMUM LOT COVERAGE FOR AN INDIVIDUAL ACCESSORY BUILDING FROM 7% TO 7.73%\n\nRELAXATION OF THE MINIMUM FRONT LOT LINE SETBACK FROM 7.5M (24.6 FT) TO 4.37M (13.44 FT)\n\nRELAXATION OF THE MAXIMUM HEIGHT OF AN ACCESSORY BUILDING FROM 3.75M (12.3 FT) TO 5.59M (18.34 FT)\n\nRELAXATION OF THE MINIMUM ACCESSORY BUILDING SEPARATION FROM THE PRINCIPAL BUILDING FROM 1.2M (4.0 FT) TO 0.25M (0.85 FT)"
         },
         {
           "relatedPermitID": "RBP00142",
@@ -157682,14 +158524,131 @@
       "progressSections": [],
       "documents": [
         {
-          "docName": "SS_LTC2026-08-27_PLDVP20250460_SR.pdf",
-          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/1.%20Staff%20Reports/SS_LTC2026-08-27_PLDVP20250460_SR.pdf"
+          "docName": "SS-LTC-2025-08-14_PLDVP20250460_BKraft_EML_R.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC-2025-08-14_PLDVP20250460_BKraft_EML_R.pdf"
+        },
+        {
+          "docName": "SS-LTC-2026-08-10_PLDDVP20250460_DDunnison_EML_R.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC-2026-08-10_PLDDVP20250460_DDunnison_EML_R.pdf"
+        },
+        {
+          "docName": "SS-LTC-2026-08-10_PLDVP20250460_HKuhrt_EML_R.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC-2026-08-10_PLDVP20250460_HKuhrt_EML_R.pdf"
+        },
+        {
+          "docName": "SS-LTC-2026-08-10_PLDVP20250460_SBarclay_EML_R.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC-2026-08-10_PLDVP20250460_SBarclay_EML_R.pdf"
+        },
+        {
+          "docName": "SS-LTC-2026-08-11_PLDVP20250460_DMagnusson_EML_R.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC-2026-08-11_PLDVP20250460_DMagnusson_EML_R.pdf"
+        },
+        {
+          "docName": "SS-LTC-2026-08-11_PLDVP20250460_JWagner_EML_R.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC-2026-08-11_PLDVP20250460_JWagner_EML_R.pdf"
+        },
+        {
+          "docName": "SS-LTC-2026-08-12_PLDVP20250460_MMcLeod_EML_R.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC-2026-08-12_PLDVP20250460_MMcLeod_EML_R.pdf"
+        },
+        {
+          "docName": "SS-LTC-2026-08-12_PLDVP20250460_SHall_EML_R.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC-2026-08-12_PLDVP20250460_SHall_EML_R.pdf"
+        },
+        {
+          "docName": "SS-LTC-2026-08-12_PLDVP20250460_TSanders_EML_R.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC-2026-08-12_PLDVP20250460_TSanders_EML_R.pdf"
+        },
+        {
+          "docName": "SS-LTC-2026-08-13_PLDVP20250460_CJohnson_EML_R.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC-2026-08-13_PLDVP20250460_CJohnson_EML_R.pdf"
+        },
+        {
+          "docName": "SS-LTC-2026-08-13_PLDVP20250460_TStafford_EML_R.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC-2026-08-13_PLDVP20250460_TStafford_EML_R.pdf"
+        },
+        {
+          "docName": "SS-LTC-2026-08-14_PLDVP20250460ApplicantLetterofSupport_R.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC-2026-08-14_PLDVP20250460ApplicantLetterofSupport_R.pdf"
+        },
+        {
+          "docName": "SS-LTC-2026-08-24_PLDVP20250460_BMilne-EML_R.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC-2026-08-24_PLDVP20250460_BMilne-EML_R.pdf"
+        },
+        {
+          "docName": "SS-LTC-2026-08-24_PLDVP20250460_DThompson_EML_R.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC-2026-08-24_PLDVP20250460_DThompson_EML_R.pdf"
+        },
+        {
+          "docName": "SS-LTC-2026-08_13_PLDVP20250460_DCraig_EML_R.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC-2026-08_13_PLDVP20250460_DCraig_EML_R.pdf"
+        },
+        {
+          "docName": "SS-LTC-2026-8-26_PLDVP20260460_PRees_EML_R.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC-2026-8-26_PLDVP20260460_PRees_EML_R.pdf"
+        },
+        {
+          "docName": "SS-LTC_2026-08-27_PLDVP20250460_GCherneff_Letter_R.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC_2026-08-27_PLDVP20250460_GCherneff_Letter_R.pdf"
+        },
+        {
+          "docName": "SS_LTC-2026-08-06_PLDVP20250460_PCourt_R.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS_LTC-2026-08-06_PLDVP20250460_PCourt_R.pdf"
+        },
+        {
+          "docName": "SS_LTC-2026-08-07_PLDVP20250460_HJang-EML_R.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS_LTC-2026-08-07_PLDVP20250460_HJang-EML_R.pdf"
+        },
+        {
+          "docName": "SS_LTC-2026-08-07_PLDVP20250460_JSpiers_EML_R.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS_LTC-2026-08-07_PLDVP20250460_JSpiers_EML_R.pdf"
+        },
+        {
+          "docName": "SS_LTC-2026-08-10_PLDVP20250460_AEtt_EML_R.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS_LTC-2026-08-10_PLDVP20250460_AEtt_EML_R.pdf"
+        },
+        {
+          "docName": "SS_LTC-2026-08-13_PLDVP20250460_JGange_EML_R.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS_LTC-2026-08-13_PLDVP20250460_JGange_EML_R.pdf"
+        },
+        {
+          "docName": "SS_LTC-2026_08-10_PLDVP20250460_JNowell_EMl_R.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS_LTC-2026_08-10_PLDVP20250460_JNowell_EMl_R.pdf"
         }
       ],
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Salt Spring",
-      "lastUpdated": 1796554519,
+      "lastUpdated": 1796728043,
+      "relatedPermits": []
+    },
+    {
+      "primaryStreetName": "120 Crofton Rd",
+      "applicant": "",
+      "cityApplicationType": "Development Variance Permit",
+      "applicationType": "Development Permit",
+      "folderNumber": "PLDVP20260174",
+      "applicationDate": 1796728043,
+      "addresses": [
+        "120 Crofton Rd"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Development Variance Permit",
+      "progressSections": [],
+      "documents": [
+        {
+          "docName": "PLDVP20260174_Permit_Proposed.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20260174%20-%20120%20Crofton%20Rd%20(P.%20Wheeler)/2.%20Proposed%20Bylaw%20or%20Permit/PLDVP20260174_Permit_Proposed.pdf"
+        },
+        {
+          "docName": "PLDVP20260174_Notice_Final.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20260174%20-%20120%20Crofton%20Rd%20(P.%20Wheeler)/4.%20Community%20Consultation/PLDVP20260174_Notice_Final.pdf"
+        }
+      ],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Salt Spring",
+      "lastUpdated": 1796728043,
       "relatedPermits": []
     },
     {
@@ -157715,6 +158674,80 @@
       "withApplicantDays": null,
       "city": "Salt Spring",
       "lastUpdated": 1786100135,
+      "relatedPermits": []
+    },
+    {
+      "primaryStreetName": "215 Arbutus Rd",
+      "applicant": "",
+      "cityApplicationType": "Development Variance Permit",
+      "applicationType": "Development Permit",
+      "folderNumber": "PLDVP20260340",
+      "applicationDate": 1796728043,
+      "addresses": [
+        "215 Arbutus Rd"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Development Variance Permit",
+      "progressSections": [],
+      "documents": [
+        {
+          "docName": "ATT1_Draft Permit.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20260340%20-%20215%20Arbutus%20Rd%20(J.%20Town)/2.%20Proposed%20Bylaw%20or%20Permit/ATT1_Draft%20Permit.pdf"
+        }
+      ],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Salt Spring",
+      "lastUpdated": 1796728043,
+      "relatedPermits": []
+    },
+    {
+      "primaryStreetName": "124 McPhillips Ave",
+      "applicant": "",
+      "cityApplicationType": "Development Variance Permit",
+      "applicationType": "Development Permit",
+      "folderNumber": "PLDVP20260444",
+      "applicationDate": 1796728043,
+      "addresses": [
+        "124 McPhillips Ave"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Development Variance Permit",
+      "progressSections": [],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Salt Spring",
+      "lastUpdated": 1796728043,
+      "relatedPermits": []
+    },
+    {
+      "primaryStreetName": "377 Lower Ganges Rd",
+      "applicant": "",
+      "cityApplicationType": "Development Variance Permit",
+      "applicationType": "Development Permit",
+      "folderNumber": "PLDVP20260446",
+      "applicationDate": 1796728043,
+      "addresses": [
+        "377 Lower Ganges Rd"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Development Variance Permit",
+      "progressSections": [],
+      "documents": [
+        {
+          "docName": "SS-PLDVP20260446_Permit_Proposed.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20260446%20-%20377%20Lower%20Ganges%20Rd%20(R.%20Moray)/2.%20Proposed%20Bylaw%20or%20Permit/SS-PLDVP20260446_Permit_Proposed.pdf"
+        },
+        {
+          "docName": "SS-PLDVP20260446_Notice_Final.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20260446%20-%20377%20Lower%20Ganges%20Rd%20(R.%20Moray)/4.%20Community%20Consultation/SS-PLDVP20260446_Notice_Final.pdf"
+        }
+      ],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Salt Spring",
+      "lastUpdated": 1796728043,
       "relatedPermits": []
     },
     {
@@ -159165,7 +160198,7 @@
         "Note:"
       ],
       "status": "ACTIVE",
-      "purpose": "Zoning Amendment, Development Permit, and Development Variance Permit application for a four-storey 75-unit multi-family development.\n\nNote: The Zoning Amendment was approved on September 28, 2026. The Development Permit and Development Variance Permit application is still under consideration.",
+      "purpose": "Zoning Amendment, Development Permit, and Development Variance Permit application for a four-storey 75-unit multi-family development.\n\nNote: The Zoning Amendment was approved on September 28, 2026. The Development Permit and Development Variance Permit applications are still under consideration.",
       "progressSections": [
         {
           "taskDescription": "Notice of New Development Application",
@@ -159214,6 +160247,12 @@
           "taskType": "",
           "startDate": null,
           "endDate": null
+        },
+        {
+          "taskDescription": "Council Meeting Staff Report",
+          "taskType": "",
+          "startDate": 1796626800,
+          "endDate": 1796626800
         }
       ],
       "documents": [
@@ -159260,12 +160299,16 @@
         {
           "docName": "Notice of Development Variance Permit Application",
           "docURL": "https://www.sidney.ca/wp-content/uploads/9972-Third-Street-DVP-Notice.pdf"
+        },
+        {
+          "docName": "December 7, 2026 Council Meeting Staff Report",
+          "docURL": "https://sidney.civicweb.net/document/65261/9a-DP%20_%20DV%20-%209972%20Third%20Street%20-%20staff%20report.pdf"
         }
       ],
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Sidney",
-      "lastUpdated": 1796122555,
+      "lastUpdated": 1796728042,
       "relatedPermits": [],
       "storeys": 4
     },
@@ -173636,7 +174679,7 @@
         "5 W 2ND AVENUE"
       ],
       "status": "ACTIVE",
-      "purpose": "Certified Professional Program - New Building - To construct a new a 19-storey (17-storey per Zoning & Development Bylaw)  mixed-use residential building  consisting of:\n\n1st storey -  2 Retails (Shell)\n2nd strey -  one Artist Studio Class A ( Group A-2) (Shell) \n3rd to 18 th  storey - 124 residential units\n19th storey -  indoor and outdoor amenity,\n\nall over 4 levels of underground parking. \n\nNote: \nA radio antenna system is installed in this building.\nThis project is designed to VBBL 2019.  \n\n19-Mar-2025 - Stage I (E &S)  issued.\nStage II - foundation to grade - In Review\nProject Value: $51,385,000.00\nProperty Use: Cultural/Recreational Uses, Dwelling Uses, Parking Uses, Retail Uses\nSpecific Use: Mixed-Use Residential Building, Artist Studio - Class A, Parking Garage, Not Applicable\nNeighbourhood: Mount Pleasant",
+      "purpose": "Certified Professional Program - New Building - To construct a new a 19-storey (17-storey per Zoning & Development Bylaw)  mixed-use residential building  consisting of:\n\n1st storey -  2 Retails (Shell)\n2nd strey -  one Artist Studio Class A ( Group A-2) (Shell) \n3rd to 18 th  storey - 124 residential units\n19th storey -  indoor and outdoor amenity,\n\nall over 4 levels of underground parking. \n\nNote: \nRadio antenna system to is installed in this building.\nThis project is designed to VBBL 2019.  \n\n19-Mar-2025 - Stage I (E &S)  issued.\n04-Dec-2026 - Stage II (foundation to grade) issued\nProject Value: $51,385,000.00\nProperty Use: Cultural/Recreational Uses, Dwelling Uses, Parking Uses, Retail Uses\nSpecific Use: Mixed-Use Residential Building, Artist Studio - Class A, Parking Garage, Not Applicable\nNeighbourhood: Mount Pleasant",
       "progressSections": [
         {
           "taskDescription": "Application Created",
@@ -173655,13 +174698,19 @@
           "taskType": "",
           "startDate": 1742371200,
           "endDate": 1742371200
+        },
+        {
+          "taskDescription": "Stage II: foundation to grade",
+          "taskType": "",
+          "startDate": 1796371200,
+          "endDate": 1796371200
         }
       ],
       "documents": [],
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Vancouver",
-      "lastUpdated": 1789556235,
+      "lastUpdated": 1796728090,
       "relatedPermits": [
         {
           "relatedPermitID": "BP-2024-02816",
@@ -343030,6 +344079,12 @@
           "endDate": null
         },
         {
+          "taskDescription": "Updated information and plans are recirculated for staff review\nReview Start and End Date on the permit tracker is based on this task start and end date.\nStatus - In-Progress - Admin - email is sent out for staff reviews to be done\nStatus - Complete - Admin / Planner - full review is complete",
+          "taskType": "Staff Review of Revised Plans",
+          "startDate": null,
+          "endDate": null
+        },
+        {
           "taskDescription": "Applicant receives written confirmation signed by staff that delegated development permit has been approved and registered on Title\n\nStatus - Complete - Admin",
           "taskType": "Development Permit Issued",
           "startDate": null,
@@ -343052,10 +344107,18 @@
         {
           "docName": "2026-11-05 - Plans_Revisions_Bubbled.pdf",
           "docURL": "https://tender.victoria.ca/webapps/ourcity/Prospero/FileDownload.aspx?fileId=68E05ECE-DDFC-4248-A52D-26636F31D9DD&folderId=00280C260918111856317202"
+        },
+        {
+          "docName": "2026-12-07 - Plans_Revisions.pdf",
+          "docURL": "https://tender.victoria.ca/webapps/ourcity/Prospero/FileDownload.aspx?fileId=595DA621-F728-4500-99AD-6056F55AD800&folderId=00280C260918111856317202"
+        },
+        {
+          "docName": "2026-12-07 - Plans_Revisions_Bubbled.pdf",
+          "docURL": "https://tender.victoria.ca/webapps/ourcity/Prospero/FileDownload.aspx?fileId=C79BF78B-9777-48BB-8C75-606024E92901&folderId=00280C260918111856317202"
         }
       ],
       "city": "Victoria",
-      "lastUpdated": 1796381536,
+      "lastUpdated": 1796727147,
       "relatedPermits": [
         {
           "relatedPermitID": "DPV00305",
@@ -414218,8 +415281,8 @@
       "SU": "https://www.crd.ca/media/file/jdf-subdivisions-0"
     },
     "Richmond": {
-      "BLD": "https://www.richmond.ca/__shared/assets/buildingreportnov22-28202682099.pdf",
-      "DEM": "https://www.richmond.ca/__shared/assets/demoreportnov22-28202682100.pdf"
+      "BLD": "https://www.richmond.ca/__shared/assets/buildingreportnov29-dec5202682135.pdf",
+      "DEM": "https://www.richmond.ca/__shared/assets/demoreportnov29-dec5202682136.pdf"
     },
     "Salt Spring": {
       "*": "https://islandstrust.bc.ca/island-planning/salt-spring/current-applications/"
