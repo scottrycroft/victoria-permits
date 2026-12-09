@@ -1,5 +1,5 @@
 {
-  "dateRetrieved": 1796727145,
+  "dateRetrieved": 1796813514,
   "permits": [
     {
       "primaryStreetName": "7103 BRENTWOOD DR",
@@ -11361,14 +11361,9 @@
           "endDate": null
         }
       ],
-      "documents": [
-        {
-          "docName": "Architectural Plans",
-          "docURL": "https://services.colwood.ca/TLive/OurCity/Prospero/FileDownload.aspx?fileId=02394C261023091801661844&folderId=99308C260915163732834185"
-        }
-      ],
+      "documents": [],
       "city": "Colwood",
-      "lastUpdated": 1792738800,
+      "lastUpdated": 1796813516,
       "relatedPermits": []
     },
     {
@@ -119275,6 +119270,10 @@
       ],
       "documents": [
         {
+          "docName": "655 Linkleas - Pages from Oak_Bay_News_12032026.pdf",
+          "docURL": "https://onlineservice.oakbay.ca/WebApps/OurCity/Prospero/FileDownload.aspx?fileId=89FEE4CC-62AB-47D0-8C1E-E7B1FF825720&folderId=79089C260827093756894977"
+        },
+        {
           "docName": "ZON00074 -  655 Linkeas - Plans (Aug 20).pdf",
           "docURL": "https://onlineservice.oakbay.ca/WebApps/OurCity/Prospero/FileDownload.aspx?fileId=DC070212-D754-4F43-97A4-378854CFF61D&folderId=79089C260827093756894977"
         },
@@ -119300,7 +119299,7 @@
         }
       ],
       "city": "Oak Bay",
-      "lastUpdated": 1795603913,
+      "lastUpdated": 1796813516,
       "relatedPermits": []
     },
     {
@@ -119367,6 +119366,10 @@
       ],
       "documents": [
         {
+          "docName": "2072 Carnarvon Street - Pages from Oak_Bay_News_12032026-2.pdf",
+          "docURL": "https://onlineservice.oakbay.ca/WebApps/OurCity/Prospero/FileDownload.aspx?fileId=9ED8DE7A-C3AF-4E7A-A095-C08AED6E2FFC&folderId=80475C260910133312690506"
+        },
+        {
           "docName": "ZON00075 - 2072 Carnarvon Street - Building Plan.pdf",
           "docURL": "https://onlineservice.oakbay.ca/WebApps/OurCity/Prospero/FileDownload.aspx?fileId=817DB04C-E442-49EA-8C39-2C1C899CB4C0&folderId=80475C260910133312690506"
         },
@@ -119392,7 +119395,7 @@
         }
       ],
       "city": "Oak Bay",
-      "lastUpdated": 1795776725,
+      "lastUpdated": 1796813516,
       "relatedPermits": []
     },
     {
@@ -132928,13 +132931,13 @@
         {
           "taskDescription": "District departments require further information, revisions, or documentation from applicant",
           "taskType": "APPLICANT TO PROVIDE ADDITIONAL INFORMATION",
-          "startDate": null,
+          "startDate": 1796713200,
           "endDate": null
         }
       ],
       "documents": [],
       "city": "Saanich",
-      "lastUpdated": 1796467951,
+      "lastUpdated": 1796813516,
       "relatedPermits": [
         {
           "relatedPermitID": "BLA01867",
@@ -146297,7 +146300,7 @@
         "927 DALE ST"
       ],
       "status": "ACTIVE",
-      "purpose": "TO REZONE FROM RS-6 TO SITE SPECIFIC TO CONSTRUCT TWO BUILDINGS WITH 20 TOWN HOME UNITS IN TOTAL.",
+      "purpose": "TO REZONE FROM RS-6 TO RM-7 TO CONSTRUCT TWO BUILDINGS WITH 20 TOWN HOME UNITS IN TOTAL.",
       "progressSections": [
         {
           "taskDescription": "Application has been received by the District",
@@ -146403,7 +146406,7 @@
         }
       ],
       "city": "Saanich",
-      "lastUpdated": 1796381536,
+      "lastUpdated": 1796813516,
       "relatedPermits": [
         {
           "relatedPermitID": "REZ00808",
@@ -148739,6 +148742,12 @@
           "taskType": "REFERRALS REVIEW",
           "startDate": 1796281200,
           "endDate": 1796626800
+        },
+        {
+          "taskDescription": "District departments require further information, revisions, or documentation from applicant",
+          "taskType": "APPLICANT TO PROVIDE ADDITIONAL INFORMATION",
+          "startDate": 1796713200,
+          "endDate": null
         }
       ],
       "documents": [
@@ -148748,7 +148757,7 @@
         }
       ],
       "city": "Saanich",
-      "lastUpdated": 1796727147,
+      "lastUpdated": 1796813516,
       "relatedPermits": [
         {
           "relatedPermitID": "TRP23748",
@@ -149390,6 +149399,63 @@
       ],
       "major": true,
       "storeys": 6
+    },
+    {
+      "primaryStreetName": "3544 SAVANNAH AVE",
+      "applicant": "ZEBRA DESIGN GROUP",
+      "cityApplicationType": "DEVELOPMENT PERMIT",
+      "applicationType": "Development Permit",
+      "folderNumber": "DPR01137",
+      "applicationDate": 1796713200,
+      "addresses": [
+        "3544 SAVANNAH AVE"
+      ],
+      "status": "ACTIVE",
+      "purpose": "TO REZONE FROM A RS-6 TO RM-7 TO CONSTRUCT TOWNHOMES (WITH VARIANCES) FOR A TOTAL OF 12 UNITS",
+      "progressSections": [
+        {
+          "taskDescription": "Date when application is received",
+          "taskType": "APPLICATION RECEIVED",
+          "startDate": 1796713200,
+          "endDate": 1796713200
+        },
+        {
+          "taskDescription": "Application submission review for completeness",
+          "taskType": "APPLICATION REVIEW BY DISTRICT",
+          "startDate": 1796713200,
+          "endDate": 1796713200
+        },
+        {
+          "taskDescription": "File Manager review of application for completeness",
+          "taskType": "FILE MANAGER INTAKE",
+          "startDate": 1796713200,
+          "endDate": 1796713200
+        },
+        {
+          "taskDescription": "District departments require further information, revisions, or documentation from applicant",
+          "taskType": "APPLICANT TO PROVIDE ADDITIONAL INFORMATION",
+          "startDate": 1796713200,
+          "endDate": 1796713200
+        },
+        {
+          "taskDescription": "Revised information and/or plans received for review by District",
+          "taskType": "DISTRICT REVIEW OF SUBMITTED REVISIONS",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "documents": [],
+      "city": "Saanich",
+      "lastUpdated": 1796713200,
+      "relatedPermits": [
+        {
+          "relatedPermitID": "REZ00826",
+          "relatedPermitType": "REZONING",
+          "relatedPermitApplicationDate": 1796716800,
+          "relatedPermitStatus": "ACTIVE",
+          "relatedPermitDescription": "TO REZONE FROM A RS-6 TO RM-7 TO CONSTRUCT 12 UNIT TOWNHOMES WITH VARIANCES"
+        }
+      ]
     },
     {
       "primaryStreetName": "4115 QUADRA ST",
@@ -151533,7 +151599,7 @@
           "taskDescription": "Review of referrals by File Manager",
           "taskType": "REFERRALS REVIEW",
           "startDate": 1793257200,
-          "endDate": null
+          "endDate": 1794985200
         }
       ],
       "documents": [
@@ -151547,7 +151613,7 @@
         }
       ],
       "city": "Saanich",
-      "lastUpdated": 1793357535,
+      "lastUpdated": 1796813516,
       "relatedPermits": [
         {
           "relatedPermitID": "RBP00974",
@@ -157533,14 +157599,14 @@
       ],
       "documents": [],
       "city": "Saanich",
-      "lastUpdated": 1778669992,
+      "lastUpdated": 1796813516,
       "relatedPermits": [
         {
           "relatedPermitID": "DPR01105",
           "relatedPermitType": "DEVELOPMENT PERMIT",
           "relatedPermitApplicationDate": 1767340800,
           "relatedPermitStatus": "ACTIVE",
-          "relatedPermitDescription": "TO REZONE FROM RS-6 TO SITE SPECIFIC TO CONSTRUCT TWO BUILDINGS WITH 20 TOWN HOME UNITS IN TOTAL."
+          "relatedPermitDescription": "TO REZONE FROM RS-6 TO RM-7 TO CONSTRUCT TWO BUILDINGS WITH 20 TOWN HOME UNITS IN TOTAL."
         }
       ]
     },
@@ -158510,6 +158576,45 @@
       "storeys": 6
     },
     {
+      "primaryStreetName": "3544 SAVANNAH AVE",
+      "applicant": "ZEBRA DESIGNS GROUP",
+      "cityApplicationType": "REZONING",
+      "applicationType": "Rezoning",
+      "folderNumber": "REZ00826",
+      "applicationDate": 1796713200,
+      "addresses": [
+        "3544 SAVANNAH AVE"
+      ],
+      "status": "ACTIVE",
+      "purpose": "TO REZONE FROM A RS-6 TO RM-7 TO CONSTRUCT 12 UNIT TOWNHOMES WITH VARIANCES",
+      "progressSections": [
+        {
+          "taskDescription": "Date when application is received",
+          "taskType": "APPLICATION RECEIVED",
+          "startDate": 1796713200,
+          "endDate": 1796713200
+        },
+        {
+          "taskDescription": "This folder has limited information, you will find more info, including council meetings, in the primary folder listed below under 'Related Permits'",
+          "taskType": "ASSOCIATED FOLDER - SEE RELATED PERMITS",
+          "startDate": 1796713200,
+          "endDate": 1796713200
+        }
+      ],
+      "documents": [],
+      "city": "Saanich",
+      "lastUpdated": 1796713200,
+      "relatedPermits": [
+        {
+          "relatedPermitID": "DPR01137",
+          "relatedPermitType": "DEVELOPMENT PERMIT",
+          "relatedPermitApplicationDate": 1796716800,
+          "relatedPermitStatus": "ACTIVE",
+          "relatedPermitDescription": "TO REZONE FROM A RS-6 TO RM-7 TO CONSTRUCT TOWNHOMES (WITH VARIANCES) FOR A TOTAL OF 12 UNITS"
+        }
+      ]
+    },
+    {
       "primaryStreetName": "434 Baker Road",
       "applicant": "",
       "cityApplicationType": "Development Variance Permit",
@@ -158523,6 +158628,10 @@
       "purpose": "Development variance permit to relax the setback from natural boundary from 15m to 0m to permit the construction of shoreline stabilization works",
       "progressSections": [],
       "documents": [
+        {
+          "docName": "SS_LTC2026-08-27_PLDVP20250460_SR.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/1.%20Staff%20Reports/SS_LTC2026-08-27_PLDVP20250460_SR.pdf"
+        },
         {
           "docName": "SS-LTC-2025-08-14_PLDVP20250460_BKraft_EML_R.pdf",
           "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC-2025-08-14_PLDVP20250460_BKraft_EML_R.pdf"
@@ -158619,7 +158728,7 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Salt Spring",
-      "lastUpdated": 1796728043,
+      "lastUpdated": 1796814287,
       "relatedPermits": []
     },
     {
@@ -158633,7 +158742,7 @@
         "120 Crofton Rd"
       ],
       "status": "ACTIVE",
-      "purpose": "Development Variance Permit",
+      "purpose": "Application to increase maximum height of structure – 30 Units of Seniors’ assisted living",
       "progressSections": [],
       "documents": [
         {
@@ -158648,7 +158757,7 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Salt Spring",
-      "lastUpdated": 1796728043,
+      "lastUpdated": 1796814287,
       "relatedPermits": []
     },
     {
@@ -158687,18 +158796,22 @@
         "215 Arbutus Rd"
       ],
       "status": "ACTIVE",
-      "purpose": "Development Variance Permit",
+      "purpose": "Application to vary subsection 4.4.1 to reduce the required setback from natural boundary of a water body from 15 metres to 0.9 metres to permit the renovation of, and an addition to, an existing single-family dwelling.",
       "progressSections": [],
       "documents": [
         {
           "docName": "ATT1_Draft Permit.pdf",
           "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20260340%20-%20215%20Arbutus%20Rd%20(J.%20Town)/2.%20Proposed%20Bylaw%20or%20Permit/ATT1_Draft%20Permit.pdf"
+        },
+        {
+          "docName": "SS-PLDVP20260340_Notice_Final.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20260340%20-%20215%20Arbutus%20Rd%20(J.%20Town)/4.%20Community%20Consultation/SS-PLDVP20260340_Notice_Final.pdf"
         }
       ],
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Salt Spring",
-      "lastUpdated": 1796728043,
+      "lastUpdated": 1796814287,
       "relatedPermits": []
     },
     {
@@ -158712,13 +158825,13 @@
         "124 McPhillips Ave"
       ],
       "status": "ACTIVE",
-      "purpose": "Development Variance Permit",
+      "purpose": "Application to allow more than 1.8 square metres of signage for a business",
       "progressSections": [],
       "documents": [],
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Salt Spring",
-      "lastUpdated": 1796728043,
+      "lastUpdated": 1796814287,
       "relatedPermits": []
     },
     {
@@ -158732,7 +158845,7 @@
         "377 Lower Ganges Rd"
       ],
       "status": "ACTIVE",
-      "purpose": "Development Variance Permit",
+      "purpose": "Application for a variance to reduce setback of the natural boundary of the sea",
       "progressSections": [],
       "documents": [
         {
@@ -158747,7 +158860,7 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Salt Spring",
-      "lastUpdated": 1796728043,
+      "lastUpdated": 1796814287,
       "relatedPermits": []
     },
     {
@@ -172919,7 +173032,7 @@
         "1290 HORNBY STREET"
       ],
       "status": "ACTIVE",
-      "purpose": "Certified Professional Program - New Building - To construct a 35-storey mixed-use building consisting of:\n  1st storey - 3 CRUs (shell only); residential lobby, rental office & storage room\n  2nd storey - 2 dwelling units; storage rooms; indoor amenity rooms\n  3rd to 35th storeys - 222 dwelling units; outdoor amenity on Level 7\n\nall over 6 levels of underground parking accessed from the lane.\n\nNotes:\n1. This permit has been reviewed under the provisions of the VBBL 2019.\n2. A radio antenna system is required.\n\nSTAGED CONSTRUCTION\nSTAGE I: Excavation & Shoring - BP before DP (S.Yoo)\nISSUED: Mar. 13, 2025\n\nSTAGE II: Foundations to Grade, excluding Level 1 Floor Slab, but including Deletion of One Parking Level per DPMA DP-2025-00657 (S.Yoo)\nISSUED: Dec. 5, 2025\n\nSTAGE III: Full Structure from Level 1 Floor Slab (Structural Only); Revisions to the building, including deletion of Cultural Amenity Space, per DPMA DP-2025-01042 (S.Yoo)\nISSUED: Sept. 4, 2026\n\nREVISION I: Revisions to Stage 2 BP Structural Drawings (S.Yoo)\nISSUED: Sept. 22, 2026\n\nSTAGE IV: Full Construction - In review\nProject Value: $63,730,000.00\nProperty Use: Dwelling Uses, Retail Uses\nSpecific Use: Mixed-Use Residential Building, Retail Store\nNeighbourhood: Downtown\nContractor: WFC Construction Ltd.",
+      "purpose": "Certified Professional Program - New Building - To construct a 35-storey mixed-use building consisting of:\n  1st storey - 3 CRUs (shell only); residential lobby, rental office & storage room\n  2nd storey - 2 dwelling units; storage rooms; indoor amenity rooms\n  3rd to 35th storeys - 222 dwelling units; outdoor amenity on Level 7\n\nall over 6 levels of underground parking accessed from the lane.\n\nNotes:\n1. This permit has been reviewed under the provisions of the VBBL 2019.\n2. A radio antenna system is required.\n3. No pre-shaft is proposed as part of the base building. The Owner shall inform all future restaurant or retail food tenants that no pre-shaft has been provided and that they will be required to install a kitchen exhaust system that complies with all applicable City regulations.\n\nSTAGED CONSTRUCTION\nSTAGE I: Excavation & Shoring - BP before DP (S.Yoo)\nISSUED: Mar. 13, 2025\n\nSTAGE II: Foundations to Grade, excluding Level 1 Floor Slab, but including Deletion of One Parking Level per DPMA DP-2025-00657 (S.Yoo)\nISSUED: Dec. 5, 2025\n\nSTAGE III: Full Structure from Level 1 Floor Slab (Structural Only); Revisions to the building, including deletion of Cultural Amenity Space, per DPMA DP-2025-01042 (S.Yoo)\nISSUED: Sept. 4, 2026\n\nREVISION I: Revisions to Stage 2 BP Structural Drawings (S.Yoo)\nISSUED: Sept. 22, 2026\n\nSTAGE IV: Full Construction (S.Yoo)\nISSUED: Dec. 4, 2026\nProject Value: $63,730,000.00\nProperty Use: Dwelling Uses, Retail Uses\nSpecific Use: Mixed-Use Residential Building, Retail Store\nNeighbourhood: Downtown\nContractor: WFC Construction Ltd.",
       "progressSections": [
         {
           "taskDescription": "Application Created",
@@ -172950,13 +173063,19 @@
           "taskType": "",
           "startDate": 1788508800,
           "endDate": 1788508800
+        },
+        {
+          "taskDescription": "STAGE IV: Full Construction",
+          "taskType": "",
+          "startDate": 1796371200,
+          "endDate": 1796371200
         }
       ],
       "documents": [],
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Vancouver",
-      "lastUpdated": 1790333800,
+      "lastUpdated": 1796814338,
       "relatedPermits": [
         {
           "relatedPermitID": "BP-2024-01340",
@@ -344073,14 +344192,14 @@
           "endDate": 1796281200
         },
         {
-          "taskDescription": "This task tracks the time an application is being reviewed by staff.\nSTART DATE: Should indicate day 1 of staff review (mark as IN-PROGRESS).\nEND DATE: Should indicate the day review comments were sent to the applicant (COMPLETED).",
-          "taskType": "Staff Review Application",
-          "startDate": null,
+          "taskDescription": "Updated information and plans are recirculated for staff review\nReview Start and End Date on the permit tracker is based on this task start and end date.\nStatus - In-Progress - Admin - email is sent out for staff reviews to be done\nStatus - Complete - Admin / Planner - full review is complete",
+          "taskType": "Staff Review of Revised Plans",
+          "startDate": 1796626800,
           "endDate": null
         },
         {
-          "taskDescription": "Updated information and plans are recirculated for staff review\nReview Start and End Date on the permit tracker is based on this task start and end date.\nStatus - In-Progress - Admin - email is sent out for staff reviews to be done\nStatus - Complete - Admin / Planner - full review is complete",
-          "taskType": "Staff Review of Revised Plans",
+          "taskDescription": "This task tracks the time an application is being reviewed by staff.\nSTART DATE: Should indicate day 1 of staff review (mark as IN-PROGRESS).\nEND DATE: Should indicate the day review comments were sent to the applicant (COMPLETED).",
+          "taskType": "Staff Review Application",
           "startDate": null,
           "endDate": null
         },
@@ -344118,7 +344237,7 @@
         }
       ],
       "city": "Victoria",
-      "lastUpdated": 1796727147,
+      "lastUpdated": 1796813516,
       "relatedPermits": [
         {
           "relatedPermitID": "DPV00305",
@@ -344803,7 +344922,7 @@
         "1830 OAK BAY AVE"
       ],
       "status": "ACTIVE",
-      "purpose": "Terrion is proposing Nine (9) antennas and two equipment cabinets to be installed on the rooftop, with the antennas shrouded to screen them from street view.\n\nUnder the site’s existing zoning, the application may be permitted; however, it requires staff review against city policy/guidelines and a decision of the Director of Planning. This information is being shared to keep the community informed.",
+      "purpose": "The City is considering a Delegated Development Permit application for rooftop antennae.\n\nUnder the site’s existing zoning, the application may be permitted; however, it requires staff review against city policy/guidelines and a decision of the Director of Planning. This information is being shared to keep the community informed.",
       "progressSections": [
         {
           "taskDescription": "This task tracks the time an application is being reviewed by staff.\nSTART DATE: Should indicate day 1 of staff review (mark as IN-PROGRESS).\nEND DATE: Should indicate the day review comments were sent to the applicant (COMPLETED).",
@@ -344825,7 +344944,7 @@
         }
       ],
       "city": "Victoria",
-      "lastUpdated": 1796367600,
+      "lastUpdated": 1796813516,
       "relatedPermits": []
     },
     {
@@ -344918,7 +345037,7 @@
         "50 DOUGLAS ST"
       ],
       "status": "ACTIVE",
-      "purpose": "The City is reviewing a Delegated Development Permit application to make revisions for the approved DPV 00309.\n\nUnder the site’s existing zoning, the application may be permitted; however, it requires staff review against city policy/guidelines and a decision of the Director of Planning. This information is being shared to keep the community informed. Design changes to DPV 00309 – 50 Douglas Street, in response to comments received from city staff during BP application and suite revisions.",
+      "purpose": "The City is reviewing a Delegated Development Permit application to make revisions for the approved DPV 00309.\n\nUnder the site’s existing zoning, the application may be permitted; however, it requires staff review against city policy/guidelines and a decision of the Director of Planning. This information is being shared to keep the community informed.",
       "progressSections": [
         {
           "taskDescription": "This task tracks the time an application is being reviewed by staff.\nSTART DATE: Should indicate day 1 of staff review (mark as IN-PROGRESS).\nEND DATE: Should indicate the day review comments were sent to the applicant (COMPLETED).",
@@ -344948,7 +345067,7 @@
         }
       ],
       "city": "Victoria",
-      "lastUpdated": 1796194800,
+      "lastUpdated": 1796813516,
       "relatedPermits": [
         {
           "relatedPermitID": "DPV00309",
