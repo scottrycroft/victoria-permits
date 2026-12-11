@@ -1,5 +1,5 @@
 {
-  "dateRetrieved": 1796899920,
+  "dateRetrieved": 1796986322,
   "permits": [
     {
       "primaryStreetName": "7103 BRENTWOOD DR",
@@ -5849,6 +5849,12 @@
         },
         {
           "taskDescription": "",
+          "taskType": "COUNCIL MEETING",
+          "startDate": 1797231600,
+          "endDate": null
+        },
+        {
+          "taskDescription": "",
           "taskType": "PERMIT AUTHORIZED FOR ISSUANCE BY COUNCIL",
           "startDate": 1797231600,
           "endDate": null
@@ -5862,7 +5868,7 @@
       ],
       "documents": [],
       "city": "Central Saanich",
-      "lastUpdated": 1794307961,
+      "lastUpdated": 1796986325,
       "relatedPermits": []
     },
     {
@@ -6490,6 +6496,12 @@
         },
         {
           "taskDescription": "",
+          "taskType": "COUNCIL MEETING",
+          "startDate": 1797231600,
+          "endDate": null
+        },
+        {
+          "taskDescription": "",
           "taskType": "PERMIT AUTHORIZED FOR ISSUANCE BY COUNCIL",
           "startDate": 1797231600,
           "endDate": null
@@ -6503,7 +6515,7 @@
       ],
       "documents": [],
       "city": "Central Saanich",
-      "lastUpdated": 1794307961,
+      "lastUpdated": 1796986325,
       "relatedPermits": []
     },
     {
@@ -8960,6 +8972,66 @@
           "relatedPermitDescription": "This application proposes an OCP Amendment to 3698 Metchosin Road"
         }
       ]
+    },
+    {
+      "primaryStreetName": "85 BELMONT RD",
+      "applicant": "AUTHORIZED AGENT/OWNER",
+      "cityApplicationType": "DEVELOPMENT PERMIT",
+      "applicationType": "Development Permit",
+      "folderNumber": "DP000067",
+      "applicationDate": 1795762800,
+      "addresses": [
+        "85 BELMONT RD"
+      ],
+      "status": "ACTIVE",
+      "purpose": "This Form & Character DP application proposes a 6-storey apartment with 139 affordable rental units.",
+      "progressSections": [
+        {
+          "taskDescription": "Set Task Resource. Add documents to Attachments. Use Checklist to review for complete submission. Prepare Fee Slip and send to applicant. \n\nOnce paid, confirm Checklist complete.\n\nIf there is an Outstanding Fee Balance, the task will show as an error. \n\nIf CANCELLED, the folder is set as Cancelled. \n\nWhen COMPLETE, the folder is set as Active.\n\nOnce complete, go to next task (Planner Review) add Task Resource (Specific Planner) and drop down to IN PROGRESS. This will send a referral to the Planner for review. Ensure that the Planner assigned is also set as the Folder Manager.",
+          "taskType": "APPLICATION INTAKE",
+          "startDate": 1795762800,
+          "endDate": 1796886000
+        },
+        {
+          "taskDescription": "When IN PROGRESS, email will be to the Task Resource. \n\nReview documents in Attachments and add comments to the Deficiencies tab.\n\nAssign Task Resources and set Internal Referral tasks to IN PROGRESS. \nAssign Task Resource and set External Referral task to IN PROGRESS.\n\nIf no deficiencies, set to COMPLETE. \n\nIf REJECTED, new PLANNER REVIEW and ADDRESS REVIEW tasks will be added.",
+          "taskType": "APPLICATION REVIEW",
+          "startDate": 1796886000,
+          "endDate": null
+        },
+        {
+          "taskDescription": "Once meeting agenda posted, add link to OurCity. \n\nSet Task Status to SCHEDULED when scheduled for Planning and Land Use Committee Meeting. \n\nAfter meeting, set to COMPLETE.",
+          "taskType": "PLANNING AND LAND USE COMMITTEE",
+          "startDate": null,
+          "endDate": null
+        },
+        {
+          "taskDescription": "Once meeting agenda posted, add link to OurCity. \n\nSet Task Status to SCHEDULED when scheduled to go to Council. \n\nIf denied, drop down to FAILED, the entire Folder will be set to DENIED.\n\nIf passed, drop down to COMPLETE.",
+          "taskType": "COUNCIL",
+          "startDate": null,
+          "endDate": null
+        },
+        {
+          "taskDescription": "This Task is a placeholder for OurCity and will be replaced with either the Permit Issuance (Council Approval) or Permit Issuance (Staff Delegated Authority) task once the Confirm Delegated Authority Task is updated.",
+          "taskType": "PERMIT ISSUANCE",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "documents": [
+        {
+          "docName": "Landscape & Lighting Plan",
+          "docURL": "https://services.colwood.ca/TLive/OurCity/Prospero/FileDownload.aspx?fileId=FF8BE186-2966-4802-A31B-2BD27512A70B&folderId=04790C261127115825585603"
+        },
+        {
+          "docName": "Redacted Architectural plans",
+          "docURL": "https://services.colwood.ca/TLive/OurCity/Prospero/FileDownload.aspx?fileId=9D04ED4C-461C-4075-99FD-F0AA6EEB6D5C&folderId=04790C261127115825585603"
+        }
+      ],
+      "city": "Colwood",
+      "lastUpdated": 1796886000,
+      "relatedPermits": [],
+      "major": true,
+      "storeys": 6
     },
     {
       "primaryStreetName": "532 LATORIA RD",
@@ -22080,6 +22152,28 @@
       "minor": true
     },
     {
+      "primaryStreetName": "1543 BRAID RD",
+      "applicant": "",
+      "cityApplicationType": "Residential",
+      "applicationType": "Development Permit",
+      "folderNumber": "BP023237",
+      "applicationDate": 1796986643,
+      "addresses": [
+        "1543 BRAID RD"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Residential - New Construction - Single Detached Dwelling",
+      "progressSections": [],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Delta",
+      "lastUpdated": 1796986643,
+      "relatedPermits": [],
+      "latitude": 49.030993,
+      "longitude": -123.060063
+    },
+    {
       "primaryStreetName": "5105 8A AVE",
       "applicant": "",
       "cityApplicationType": "Residential",
@@ -23286,6 +23380,28 @@
       "relatedPermits": [],
       "latitude": 49.009432,
       "longitude": -123.073294
+    },
+    {
+      "primaryStreetName": "5004 56 ST",
+      "applicant": "",
+      "cityApplicationType": "Residential",
+      "applicationType": "Development Permit",
+      "folderNumber": "BP023536",
+      "applicationDate": 1796986643,
+      "addresses": [
+        "5004 56 ST"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Residential - secondary suites",
+      "progressSections": [],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Delta",
+      "lastUpdated": 1796986643,
+      "relatedPermits": [],
+      "latitude": 49.093905,
+      "longitude": -123.067001
     },
     {
       "primaryStreetName": "6291 RIVER RD",
@@ -119586,10 +119702,6 @@
           "docURL": "https://onlineservice.oakbay.ca/WebApps/OurCity/Prospero/FileDownload.aspx?fileId=155AAD84-8D70-43AA-8EC1-82D841626758&folderId=78093C260819142640571296"
         },
         {
-          "docName": "ZON00073 - 2130 Central Ave - Draft Bylaw.docx",
-          "docURL": "https://onlineservice.oakbay.ca/WebApps/OurCity/Prospero/FileDownload.aspx?fileId=82798C261005091957227085&folderId=78093C260819142640571296"
-        },
-        {
           "docName": "ZON00073 - 2130 Central Ave - Example Home Siting.pdf",
           "docURL": "https://onlineservice.oakbay.ca/WebApps/OurCity/Prospero/FileDownload.aspx?fileId=6283B10A-6B19-4AFF-9363-3F7003BFF309&folderId=78093C260819142640571296"
         },
@@ -119627,7 +119739,7 @@
         }
       ],
       "city": "Oak Bay",
-      "lastUpdated": 1795690316,
+      "lastUpdated": 1796986325,
       "relatedPermits": []
     },
     {
@@ -133493,7 +133605,7 @@
         {
           "taskDescription": "Council meeting scheduled to review application.  Agenda can be viewed at www.saanich.ca/agendas",
           "taskType": "COUNCIL MEETING",
-          "startDate": null,
+          "startDate": 1799650800,
           "endDate": null
         }
       ],
@@ -133504,7 +133616,7 @@
         }
       ],
       "city": "Saanich",
-      "lastUpdated": 1796295122,
+      "lastUpdated": 1796986325,
       "relatedPermits": []
     },
     {
@@ -133559,15 +133671,33 @@
           "endDate": 1796281200
         },
         {
+          "taskDescription": "Revised information and/or plans received for review by District",
+          "taskType": "DISTRICT REVIEW OF SUBMITTED REVISIONS",
+          "startDate": 1796367600,
+          "endDate": 1796886000
+        },
+        {
           "taskDescription": "Review of referrals by File Manager",
           "taskType": "REFERRALS REVIEW",
           "startDate": 1796281200,
+          "endDate": null
+        },
+        {
+          "taskDescription": "File Manager review of application for completeness",
+          "taskType": "FILE MANAGER REV INTAKE",
+          "startDate": 1796886000,
+          "endDate": null
+        },
+        {
+          "taskDescription": "Application circulated internally to District Departments and to external agencies for review and comment",
+          "taskType": "INTERNAL REFERRALS",
+          "startDate": 1796886000,
           "endDate": null
         }
       ],
       "documents": [],
       "city": "Saanich",
-      "lastUpdated": 1796899922,
+      "lastUpdated": 1796986325,
       "relatedPermits": []
     },
     {
@@ -143620,13 +143750,15 @@
       "approvalStatus": "Approved"
     },
     {
-      "primaryStreetName": "3224 SHELBOURNE ST",
+      "primaryStreetName": "3216 SHELBOURNE ST",
       "applicant": "3224 SHELBOURNE DEVELOPMENTS",
       "cityApplicationType": "DEVELOPMENT PERMIT",
       "applicationType": "Development Permit",
       "folderNumber": "DPR01081",
       "applicationDate": 1736406000,
       "addresses": [
+        "3216 SHELBOURNE ST",
+        "3220 SHELBOURNE ST",
         "3224 SHELBOURNE ST"
       ],
       "status": "ACTIVE",
@@ -143736,7 +143868,7 @@
         }
       ],
       "city": "Saanich",
-      "lastUpdated": 1793703162,
+      "lastUpdated": 1796986325,
       "relatedPermits": [
         {
           "relatedPermitID": "REZ00783",
@@ -144090,6 +144222,18 @@
         {
           "taskDescription": "Council meeting scheduled to review application.  Agenda can be viewed at www.saanich.ca/agendas",
           "taskType": "COUNCIL MEETING",
+          "startDate": 1796886000,
+          "endDate": 1796886000
+        },
+        {
+          "taskDescription": "Public Hearing scheduled to hear presentations for application.  Agenda can be viewed at www.saanich.ca/agendas",
+          "taskType": "PUBLIC HEARING",
+          "startDate": 1800342000,
+          "endDate": null
+        },
+        {
+          "taskDescription": "Council meeting scheduled to review application.  Agenda can be viewed at www.saanich.ca/agendas",
+          "taskType": "COUNCIL MEETING",
           "startDate": null,
           "endDate": null
         }
@@ -144113,7 +144257,7 @@
         }
       ],
       "city": "Saanich",
-      "lastUpdated": 1787655192,
+      "lastUpdated": 1796986325,
       "relatedPermits": [
         {
           "relatedPermitID": "REZ00789",
@@ -145278,14 +145422,16 @@
       "storeys": 6
     },
     {
-      "primaryStreetName": "755 CORDOVA BAY RD",
+      "primaryStreetName": "5371 ALDERLEY RD",
       "applicant": "ARAGON (CORDOVA BAY) PROP. LTD",
       "cityApplicationType": "DEVELOPMENT PERMIT",
       "applicationType": "Development Permit",
       "folderNumber": "DPR01092",
       "applicationDate": 1753167600,
       "addresses": [
-        "755 CORDOVA BAY RD"
+        "5371 ALDERLEY RD",
+        "755 CORDOVA BAY RD",
+        "773 CORDOVA BAY RD"
       ],
       "status": "ACTIVE",
       "purpose": "TO REZONE FROM M-2, P-4 AND RM-3T TO A COMPREHENSIVE DEVELOPMENT ZONE FOR A MULTI-PHASED COMPREHENSIVE DEVELOPMENT WITH A MIX OF LOW-RISE TOWNHOUSES AND ROW HOUSES AND MID-RISE MULTI-FAMILY RESIDENTIAL BUILDINGS WITH COMMERCIAL RETAIL, OFFICE AND DAYCARE USES.",
@@ -145390,7 +145536,7 @@
         }
       ],
       "city": "Saanich",
-      "lastUpdated": 1769082988,
+      "lastUpdated": 1796986325,
       "relatedPermits": [
         {
           "relatedPermitID": "SUB00972",
@@ -145416,7 +145562,8 @@
       "folderNumber": "DPR01093",
       "applicationDate": 1753945200,
       "addresses": [
-        "4090 TORQUAY DR"
+        "4090 TORQUAY DR",
+        "4094 TORQUAY DR"
       ],
       "status": "ACTIVE",
       "purpose": "TO REZONE FROM RS-6 TO RM-7 TO CONSTRUCT 18 ATTACHED HOUSING UNITS IN TWO BUILDINGS.",
@@ -145555,7 +145702,7 @@
         }
       ],
       "city": "Saanich",
-      "lastUpdated": 1796467951,
+      "lastUpdated": 1796986325,
       "relatedPermits": [
         {
           "relatedPermitID": "REZ00799",
@@ -146551,13 +146698,14 @@
       "approvalStatus": "Approved"
     },
     {
-      "primaryStreetName": "4085 QUADRA ST",
+      "primaryStreetName": "945 NICHOLSON ST",
       "applicant": "CHRISTINE LINTOTT ARCHITECTS",
       "cityApplicationType": "DEVELOPMENT PERMIT",
       "applicationType": "Development Permit",
       "folderNumber": "DPR01104",
       "applicationDate": 1766041200,
       "addresses": [
+        "945 NICHOLSON ST",
         "4085 QUADRA ST"
       ],
       "status": "ACTIVE",
@@ -146673,7 +146821,7 @@
         }
       ],
       "city": "Saanich",
-      "lastUpdated": 1793875976,
+      "lastUpdated": 1796986325,
       "relatedPermits": [
         {
           "relatedPermitID": "REZ00807",
@@ -146708,7 +146856,8 @@
       "folderNumber": "DPR01105",
       "applicationDate": 1767337200,
       "addresses": [
-        "927 DALE ST"
+        "927 DALE ST",
+        "3478 LOVAT AVE"
       ],
       "status": "ACTIVE",
       "purpose": "TO REZONE FROM RS-6 TO RM-7 TO CONSTRUCT TWO BUILDINGS WITH 20 TOWN HOME UNITS IN TOTAL.",
@@ -146817,7 +146966,7 @@
         }
       ],
       "city": "Saanich",
-      "lastUpdated": 1796813516,
+      "lastUpdated": 1796986325,
       "relatedPermits": [
         {
           "relatedPermitID": "REZ00808",
@@ -147989,7 +148138,8 @@
       "folderNumber": "DPR01118",
       "applicationDate": 1778742000,
       "addresses": [
-        "68 CADILLAC AVE"
+        "68 CADILLAC AVE",
+        "72 CADILLAC AVE"
       ],
       "status": "ACTIVE",
       "purpose": "TO REZONE FROM RS-6 (SINGLE FAMILY DWELLING) ZONE TO A NEW ZONE TO CONSTRUCT 12 TOWN HOME UNITS AND 11 SECONDARY SUITES.",
@@ -148046,7 +148196,7 @@
         }
       ],
       "city": "Saanich",
-      "lastUpdated": 1787741604,
+      "lastUpdated": 1796986325,
       "relatedPermits": [
         {
           "relatedPermitID": "REZ00812",
@@ -148965,7 +149115,11 @@
       "folderNumber": "DPR01128",
       "applicationDate": 1783580400,
       "addresses": [
-        "1514 CEDAR HILL CROSS RD"
+        "1514 CEDAR HILL CROSS RD",
+        "1520 CEDAR HILL CROSS RD",
+        "1538 CEDAR HILL CROSS RD",
+        "3801 CEDAR HILL RD",
+        "3811 CEDAR HILL RD"
       ],
       "status": "ACTIVE",
       "purpose": "TO REZONE TO C-17 (Neighbourhood Mixed Use) Zone to ALLOW THE CONSTRUCTION OF A 6 STOREY MIXED USE DEVELOPMENT CONTAINING 114 SENIORS HOUSING UNITS AND MEDICAL SERVICES.",
@@ -149068,7 +149222,7 @@
         }
       ],
       "city": "Saanich",
-      "lastUpdated": 1794912769,
+      "lastUpdated": 1796986325,
       "relatedPermits": [
         {
           "relatedPermitID": "REZ00819",
@@ -149875,19 +150029,19 @@
         {
           "taskDescription": "File Manager review of application for completeness",
           "taskType": "FILE MANAGER INTAKE",
-          "startDate": null,
-          "endDate": null
+          "startDate": 1796886000,
+          "endDate": 1796886000
         },
         {
           "taskDescription": "Application circulated internally to District Departments and to external agencies for review and comment",
           "taskType": "REFERRALS",
-          "startDate": null,
+          "startDate": 1796886000,
           "endDate": null
         }
       ],
       "documents": [],
       "city": "Saanich",
-      "lastUpdated": 1796899922,
+      "lastUpdated": 1796986325,
       "relatedPermits": [
         {
           "relatedPermitID": "REZ00826",
@@ -158287,7 +158441,25 @@
           "taskDescription": "Revised information and/or plans received for review by District",
           "taskType": "DISTRICT REVIEW OF SUBMITTED REVISIONS",
           "startDate": 1790233200,
-          "endDate": null
+          "endDate": 1793170800
+        },
+        {
+          "taskDescription": "File Manager review of application for completeness",
+          "taskType": "FILE MANAGER REV INTAKE",
+          "startDate": 1793170800,
+          "endDate": 1793948400
+        },
+        {
+          "taskDescription": "Application circulated internally to District Departments and to external agencies for review and comment",
+          "taskType": "INTERNAL REFERRALS",
+          "startDate": 1793948400,
+          "endDate": 1796108400
+        },
+        {
+          "taskDescription": "Review of referrals by File Manager",
+          "taskType": "REFERRALS REVIEW",
+          "startDate": 1796108400,
+          "endDate": 1796886000
         }
       ],
       "documents": [
@@ -158297,7 +158469,7 @@
         }
       ],
       "city": "Saanich",
-      "lastUpdated": 1790333537,
+      "lastUpdated": 1796986325,
       "relatedPermits": [
         {
           "relatedPermitID": "DVP00561",
@@ -173491,7 +173663,7 @@
         "1290 HORNBY STREET"
       ],
       "status": "ACTIVE",
-      "purpose": "Certified Professional Program - New Building - To construct a 35-storey mixed-use building consisting of:\n  1st storey - 3 CRUs (shell only); residential lobby, rental office & storage room\n  2nd storey - 2 dwelling units; storage rooms; indoor amenity rooms\n  3rd to 35th storeys - 222 dwelling units; outdoor amenity on Level 7\n\nall over 6 levels of underground parking accessed from the lane.\n\nNotes:\n1. This permit has been reviewed under the provisions of the VBBL 2019.\n2. A radio antenna system is required.\n3. No pre-shaft is proposed as part of the base building. The Owner shall inform all future restaurant or retail food tenants that no pre-shaft has been provided and that they will be required to install a kitchen exhaust system that complies with all applicable City regulations.\n\nSTAGED CONSTRUCTION\nSTAGE I: Excavation & Shoring - BP before DP (S.Yoo)\nISSUED: Mar. 13, 2025\n\nSTAGE II: Foundations to Grade, excluding Level 1 Floor Slab, but including Deletion of One Parking Level per DPMA DP-2025-00657 (S.Yoo)\nISSUED: Dec. 5, 2025\n\nSTAGE III: Full Structure from Level 1 Floor Slab (Structural Only); Revisions to the building, including deletion of Cultural Amenity Space, per DPMA DP-2025-01042 (S.Yoo)\nISSUED: Sept. 4, 2026\n\nREVISION I: Revisions to Stage 2 BP Structural Drawings (S.Yoo)\nISSUED: Sept. 22, 2026\n\nSTAGE IV: Full Construction (S.Yoo)\nISSUED: Dec. 7, 2026\nProject Value: $63,730,000.00\nProperty Use: Dwelling Uses, Retail Uses\nSpecific Use: Mixed-Use Residential Building, Retail Store\nNeighbourhood: Downtown\nContractor: WFC Construction Ltd.",
+      "purpose": "Certified Professional Program - New Building - To construct a 35-storey mixed-use building consisting of:\n  1st storey - 3 CRUs (shell only); residential lobby, rental office & storage room\n  2nd storey - 2 dwelling units; storage rooms; indoor amenity rooms\n  3rd to 35th storeys - 222 dwelling units; outdoor amenity on Level 7\n\nall over 6 levels of underground parking accessed from the lane.\n\nNotes:\n1. This permit has been reviewed under the provisions of the VBBL 2019.\n2. A radio antenna system is required.\n3. No pre-shaft is proposed as part of the base building. The Owner shall inform all future restaurant or retail food tenants that no pre-shaft has been provided and that they will be required to install a kitchen exhaust system that complies with all applicable City regulations.\n\nSTAGED CONSTRUCTION\nSTAGE I: Excavation & Shoring - BP before DP (S.Yoo)\nISSUED: Mar. 13, 2025\n\nSTAGE II: Foundations to Grade, excluding Level 1 Floor Slab, but including Deletion of One Parking Level per DPMA DP-2025-00657 (S.Yoo)\nISSUED: Dec. 5, 2025\n\nSTAGE III: Full Structure from Level 1 Floor Slab (Structural Only); Revisions to the building, including deletion of Cultural Amenity Space, per DPMA DP-2025-01042 (S.Yoo)\nISSUED: Sept. 4, 2026\n\nREVISION I: Revisions to Stage 2 BP Structural Drawings (S.Yoo)\nISSUED: Sept. 22, 2026\n\nSTAGE IV: Full Construction (S.Yoo)\nISSUED: Dec. 8, 2026\nProject Value: $63,730,000.00\nProperty Use: Dwelling Uses, Retail Uses\nSpecific Use: Mixed-Use Residential Building, Retail Store\nNeighbourhood: Downtown\nContractor: WFC Construction Ltd.",
       "progressSections": [
         {
           "taskDescription": "Application Created",
@@ -173526,15 +173698,15 @@
         {
           "taskDescription": "STAGE IV: Full Construction",
           "taskType": "",
-          "startDate": 1796630400,
-          "endDate": 1796630400
+          "startDate": 1796716800,
+          "endDate": 1796716800
         }
       ],
       "documents": [],
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Vancouver",
-      "lastUpdated": 1796900254,
+      "lastUpdated": 1796986664,
       "relatedPermits": [
         {
           "relatedPermitID": "BP-2024-01340",
@@ -207068,7 +207240,7 @@
         "2175 W 7TH AVENUE"
       ],
       "status": "ACTIVE",
-      "purpose": "Certified Professional Program - New Building - To construct  a 21- storey rental tower containing 182 residential units all over 3 levels of underground parking having vehicle access through a future  lane  from W 7th Ave. \n\nNOTES:\n1. Radio antenna system to be installed in this building.\n2. This Permit was reviewed under the  VBBL 2019.\n3. This Building Permit has been issued based on the adjacent owner's acknowledgment letter(s) for the proposed encroachment. Legal agreements must be executed and registered on Land Title prior to the commencement of any encroachment work.\n\nSTAGED CONSTRUCTION: \n19-Mar-2026 - Stage 1 (E &S) issued.\n\n\nStage 2 Full Permit - In Review \n\nREVISION #1 - IN REVIEW \nREVISION TO E & S drawings\nProject Value: $67,586,956.00\nProperty Use: Dwelling Uses, Parking Uses\nSpecific Use: Apartment, Dwelling Unit, Parking Garage\nNeighbourhood: Kitsilano\nContractor: Graham Construction and Engineering LP",
+      "purpose": "Certified Professional Program - New Building - To construct  a 21- storey rental tower containing 182 residential units all over 3 levels of underground parking having vehicle access through a future  lane  from W 7th Ave. \n\nNOTES:\n1. Radio antenna system to be installed in this building.\n2. This Permit was reviewed under the  VBBL 2019.\n3. This Building Permit has been issued based on the adjacent owner's acknowledgment letter(s) for the proposed encroachments. Legal agreements must be executed and registered on Land Title prior to the commencement of any encroachment work.\n\nSTAGED CONSTRUCTION: \n19-Mar-2026 - Stage 1 (E &S) issued.\n\n\nStage 2 Full Permit - In Review \n\nREVISION #1 - IN REVIEW \nREVISION TO E & S drawings\nProject Value: $67,586,956.00\nProperty Use: Dwelling Uses, Parking Uses\nSpecific Use: Apartment, Dwelling Unit, Parking Garage\nNeighbourhood: Kitsilano\nContractor: Graham Construction and Engineering LP",
       "progressSections": [
         {
           "taskDescription": "Application Created",
@@ -207093,7 +207265,7 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Vancouver",
-      "lastUpdated": 1796122616,
+      "lastUpdated": 1796986664,
       "relatedPermits": [
         {
           "relatedPermitID": "DB-2025-02695",
@@ -209892,7 +210064,7 @@
         "2231 E 41ST AVENUE"
       ],
       "status": "ACTIVE",
-      "purpose": "Certified Professional Program - New Building - To construct two (2) five-storey combustible residential apartment buildings, containing 74 secured market-rental units, all over one level of underground parking having vehicular access from the rear lane for each building (the parkades are not connected to each building. Buildings A & B will have a building area of 600 m2 and contain 37 dwelling units.) \n\nEngineer of Judgment letter for 3.4.2.3. (5) is approved - see document tab.\nEngineer of Judgment letter for 3.3.7.7. (2) is approved - see document tab. \n\nVBBL 2019- NFPA 13 \n\nThis permit is for project site work, common facilities, and Building A (5-storey, 37 DU, apartment with one level of parkade).\n\nBuilding B - BP-2025-04365 - 5-storey, 37 DU apartment with one level of parkade.\n\nStage 1 - Excavation and Shoring issued on Sept. 24, 2026.\nStage 2 - Foundation to Grade issued on ________.\nProject Value: $19,400,000.00\nProperty Use: Dwelling Uses\nSpecific Use: Multiple Dwelling\nNeighbourhood: Kensington-Cedar Cottage\nContractor: DAVA DEVELOPMENTS LTD",
+      "purpose": "Certified Professional Program - New Building - To construct two (2) five-storey combustible residential apartment buildings, containing 74 secured market-rental units, all over one level of underground parking having vehicular access from the rear lane for each building (the parkades are not connected to each building. Buildings A & B will have a building area of 600 m2 and contain 37 dwelling units.) \n\nEngineer of Judgment letter for 3.4.2.3. (5) is approved - see document tab.\nEngineer of Judgment letter for 3.3.7.7. (2) is approved - see document tab. \n\nVBBL 2019- NFPA 13 \n\nThis permit is for project site work, common facilities, and Building A (5-storey, 37 DU, apartment with one level of parkade).\n\nBuilding B - BP-2025-04365 - 5-storey, 37 DU apartment with one level of parkade.\n\nStage 1 - Excavation and Shoring issued on Sept. 24, 2026.\nStage 2 - Foundation to Grade issued on Dec. 8, 2026.\nProject Value: $19,400,000.00\nProperty Use: Dwelling Uses\nSpecific Use: Multiple Dwelling\nNeighbourhood: Kensington-Cedar Cottage\nContractor: DAVA DEVELOPMENTS LTD",
       "progressSections": [
         {
           "taskDescription": "Application Created",
@@ -209911,13 +210083,19 @@
           "taskType": "",
           "startDate": 1790236800,
           "endDate": 1790236800
+        },
+        {
+          "taskDescription": "Stage 2: Foundation to Grade",
+          "taskType": "",
+          "startDate": 1796716800,
+          "endDate": 1796716800
         }
       ],
       "documents": [],
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Vancouver",
-      "lastUpdated": 1795690594,
+      "lastUpdated": 1796986664,
       "relatedPermits": [
         {
           "relatedPermitID": "BP-2025-04365",
@@ -235448,6 +235626,102 @@
       "projectValue": 1680000,
       "latitude": 49.269779,
       "longitude": -123.186066,
+      "minor": true,
+      "approvalStatus": "Approved",
+      "storeys": 3
+    },
+    {
+      "primaryStreetName": "3904 W 22ND AVENUE",
+      "applicant": "Jeff Yang",
+      "cityApplicationType": "New Building",
+      "applicationType": "Building Permit",
+      "folderNumber": "BP-2026-02438",
+      "applicationDate": 1784534400,
+      "addresses": [
+        "3904 W 22ND AVENUE"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Low Density Housing - New Building - To construct a Multiple Dwelling \"Multiplex\" with a three-storey two-unit front building and a two-storey two-unit rear building with a carport providing 4 parking spaces having vehicular access from the lane.\n\n1. Mechanical unit proposed – Exterior component located in court yard lawn. Interior component located in mech. room under stairs to second floor.\n2. Schedule B: (Z. Y. YOU) P.Eng (778.302.2155) Architectural item 1.5, Structural, and Geotechnical\n3. HPO: Residential Builder - Luso Development Corp.\n\nNote: This 3 storey building is pursuant to the Zoning and Development By-Law\n\nNote: The entire building to be sprinklered to 2 X NFPA 13D\n\nAddress Information:\n\nBuilding 1 (North)   \n#1-3904 W 22nd Av  - One Dwelling Unit (east side, Levels 1-3)\n#2-3904 W 22nd Av  - One Dwelling Unit (west side, Levels 1-3)\n\nAddress and suite numbers assigned as per approved plans for Fire and Emergency response. The address number is to be posted on the building to be visible from the street and the suite numbers are to be posted at the suite entries in accordance with the Building By-law prior to final inspection.\n\n***This permit is issued under the 2025 Vancouver Building By-law #14343 effective September 15, 2025.***\nProject Value: $1,250,000.00\nProperty Use: Dwelling Uses\nSpecific Use: Multiple Dwelling\nPermit Category: New Build - Low Density Housing\nNeighbourhood: Dunbar-Southlands\nContractor: Luso Development Corp",
+      "progressSections": [
+        {
+          "taskDescription": "Application Created",
+          "taskType": "",
+          "startDate": 1784534400,
+          "endDate": 1784534400
+        },
+        {
+          "taskDescription": "Permit Issued",
+          "taskType": "Approved",
+          "startDate": 1784534400,
+          "endDate": 1784534400
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Vancouver",
+      "lastUpdated": 1784534400,
+      "relatedPermits": [
+        {
+          "relatedPermitID": "DB-2026-02440",
+          "relatedPermitType": "Demolition"
+        },
+        {
+          "relatedPermitID": "DB-2026-04023",
+          "relatedPermitType": "Demolition"
+        }
+      ],
+      "projectValue": 1250000,
+      "latitude": 49.252634,
+      "longitude": -123.191061,
+      "minor": true,
+      "approvalStatus": "Approved",
+      "storeys": 3
+    },
+    {
+      "primaryStreetName": "3833 WALLACE STREET",
+      "applicant": "Jeff Yang",
+      "cityApplicationType": "New Building",
+      "applicationType": "Building Permit",
+      "folderNumber": "BP-2026-02439",
+      "applicationDate": 1784534400,
+      "addresses": [
+        "3833 WALLACE STREET"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Low Density Housing - New Building - To construct a Multiple Dwelling \"Multiplex\" with a three-storey two-unit front building and a two-storey two-unit rear building with a carport providing 4 parking spaces having vehicular access from the lane.\n\n1. Mechanical unit proposed – Exterior component located in court yard lawn. Interior component located in mech. room under stairs to second floor.\n2. Schedule B: (Z. Y. YOU) P.Eng (778.302.2155) Architectural item 1.5, Structural, and Geotechnical\n3. HPO: Residential Builder - Luso Development Corp.\n\nNote: This 2 storey building is pursuant to the Zoning and Development By-Law\n\nNote: The entire building to be sprinklered to 2 X NFPA 13D\n\nAddress Information:\n\nBuilding 2 (South)\n3833 Wallace St - One Dwelling Unit (east side, Levels 1-2) \n3906 W 22nd Av - One Dwelling Unit (west side, Levels 1-2)\n\nAddress numbers assigned as per approved plans for Fire and Emergency response. The address numbers are to be posted to the building to be visible from the street and in accordance with the Building By-law prior to final inspection.\n\n***This permit is issued under the 2025 Vancouver Building By-law #14343 effective September 15, 2025.***\nProject Value: $900,000.00\nProperty Use: Dwelling Uses\nSpecific Use: Multiple Dwelling\nPermit Category: New Build - Low Density Housing\nNeighbourhood: Dunbar-Southlands\nContractor: Luso Development Corp",
+      "progressSections": [
+        {
+          "taskDescription": "Application Created",
+          "taskType": "",
+          "startDate": 1784534400,
+          "endDate": 1784534400
+        },
+        {
+          "taskDescription": "Permit Issued",
+          "taskType": "Approved",
+          "startDate": 1784534400,
+          "endDate": 1784534400
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Vancouver",
+      "lastUpdated": 1784534400,
+      "relatedPermits": [
+        {
+          "relatedPermitID": "DB-2026-02440",
+          "relatedPermitType": "Demolition"
+        },
+        {
+          "relatedPermitID": "DB-2026-04023",
+          "relatedPermitType": "Demolition"
+        }
+      ],
+      "projectValue": 900000,
+      "latitude": 49.252606,
+      "longitude": -123.190878,
       "minor": true,
       "approvalStatus": "Approved",
       "storeys": 3
@@ -309333,6 +309607,57 @@
       "approvalStatus": "Approved"
     },
     {
+      "primaryStreetName": "3904 W 22ND AVENUE",
+      "applicant": "Jeff Yang",
+      "cityApplicationType": "Demolition / Deconstruction",
+      "applicationType": "Demolition",
+      "folderNumber": "DB-2026-02440",
+      "applicationDate": 1784534400,
+      "addresses": [
+        "3904 W 22ND AVENUE"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Low Density Housing - Demolition / Deconstruction - To demolish a existing single detached house (1929)(40,000.00) on this site (declared rental) and a existing single detached laneway house (2012) on this site (declared rental)\n\nThis demolition permit also permits abatement work to be completed to WorkSafe standards.\n\nRelated permit(s): DP-2026-00598, BP-2026-02438, BP-2026-02439, and DB-2026-04023\n\n•\\tThis permit is subject to the Green Demolition Bylaw (11023). Pre-1950 homes require recycling of a minimum 75 percent of non-hazardous construction materials, and pre-1940 homes with character will require a minimum 90% recycling of non-hazardous construction materials. In addition, pre-1910 homes or pre-1950 heritage listed homes, require deconstruction and salvage of a minimum of three metric tonnes of wood.\n\n***This permit is issued under the 2025 Vancouver Building By-law #14343 effective September 15, 2025.***\n\nQP: Pacific Ark Environmental Consulting Ltd. (Xiaoqiang (David) Yang)\nProject Value: $40,000.00\nProperty Use: Dwelling Uses\nSpecific Use: Not Applicable\nNeighbourhood: Dunbar-Southlands\nContractor: Bhullar Excavating and Demolition",
+      "progressSections": [
+        {
+          "taskDescription": "Application Created",
+          "taskType": "",
+          "startDate": 1784534400,
+          "endDate": 1784534400
+        },
+        {
+          "taskDescription": "Permit Issued",
+          "taskType": "Approved",
+          "startDate": 1784534400,
+          "endDate": 1784534400
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Vancouver",
+      "lastUpdated": 1784534400,
+      "relatedPermits": [
+        {
+          "relatedPermitID": "BP-2026-02438",
+          "relatedPermitType": "Building Permit"
+        },
+        {
+          "relatedPermitID": "BP-2026-02439",
+          "relatedPermitType": "Building Permit"
+        },
+        {
+          "relatedPermitID": "DB-2026-04023",
+          "relatedPermitType": "Demolition"
+        }
+      ],
+      "projectValue": 40000,
+      "latitude": 49.252634,
+      "longitude": -123.191061,
+      "minor": true,
+      "approvalStatus": "Approved"
+    },
+    {
       "primaryStreetName": "6621 NANAIMO STREET #3",
       "applicant": "DALJIT SHERGILL",
       "cityApplicationType": "New Building",
@@ -309692,6 +310017,57 @@
       "projectValue": 40000,
       "latitude": 49.257287,
       "longitude": -123.130013,
+      "minor": true,
+      "approvalStatus": "Approved"
+    },
+    {
+      "primaryStreetName": "3904 W 22ND AVENUE",
+      "applicant": "Jeff Yang",
+      "cityApplicationType": "Demolition / Deconstruction",
+      "applicationType": "Demolition",
+      "folderNumber": "DB-2026-04023",
+      "applicationDate": 1796716800,
+      "addresses": [
+        "3904 W 22ND AVENUE"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Low Density Housing - Demolition / Deconstruction - To demolish a existing  laneway house (2012)(40,000.00) on this site (declared rental)\n\nThis demolition permit also permits abatement work to be completed to WorkSafe standards.\n\nRelated permit(s): DP-2026-00598, BP-2026-02438, BP-2026-02439, and DB-2026-02440\n\n***This permit is issued under the 2025 Vancouver Building By-law #14343 effective September 15, 2025.***\n\nQP: Pacific Ark Environmental Consulting Ltd. (Xiaoqiang (David) Yang)\nProject Value: $4,000.00\nProperty Use: Dwelling Uses\nSpecific Use: Not Applicable\nNeighbourhood: Dunbar-Southlands\nContractor: Bhullar Excavating and Demolition",
+      "progressSections": [
+        {
+          "taskDescription": "Application Created",
+          "taskType": "",
+          "startDate": 1796716800,
+          "endDate": 1796716800
+        },
+        {
+          "taskDescription": "Permit Issued",
+          "taskType": "Approved",
+          "startDate": 1796716800,
+          "endDate": 1796716800
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Vancouver",
+      "lastUpdated": 1796716800,
+      "relatedPermits": [
+        {
+          "relatedPermitID": "BP-2026-02438",
+          "relatedPermitType": "Building Permit"
+        },
+        {
+          "relatedPermitID": "BP-2026-02439",
+          "relatedPermitType": "Building Permit"
+        },
+        {
+          "relatedPermitID": "DB-2026-02440",
+          "relatedPermitType": "Demolition"
+        }
+      ],
+      "projectValue": 4000,
+      "latitude": 49.252634,
+      "longitude": -123.191061,
       "minor": true,
       "approvalStatus": "Approved"
     },
@@ -340065,6 +340441,12 @@
           "endDate": null
         },
         {
+          "taskDescription": "Updated information and plans are recirculated for staff review\nReview Start and End Date on the permit tracker is based on this task start and end date.\nStatus - In-Progress - Admin - email is sent out for staff reviews to be done\nStatus - Complete - Admin / Planner - full review is complete",
+          "taskType": "Staff Review of Revised Plans",
+          "startDate": null,
+          "endDate": null
+        },
+        {
           "taskDescription": "Applicant receives written confirmation signed by staff that delegated development permit has been approved and registered on Title\n\nStatus - Complete - Admin",
           "taskType": "Development Permit Issued",
           "startDate": null,
@@ -340073,7 +340455,7 @@
       ],
       "documents": [],
       "city": "Victoria",
-      "lastUpdated": 1786013565,
+      "lastUpdated": 1796986325,
       "relatedPermits": [
         {
           "relatedPermitID": "REZ00886",
@@ -342408,6 +342790,12 @@
           "taskDescription": "This task tracks the time an application is being reviewed by staff.\nSTART DATE: Should indicate day 1 of staff review (mark as IN-PROGRESS).\nEND DATE: Should indicate the day review comments were sent to the applicant (COMPLETED).",
           "taskType": "Staff Review Application",
           "startDate": 1774594800,
+          "endDate": 1791183600
+        },
+        {
+          "taskDescription": "City requires further information, revisions or documentation from the Applicant\n\nStatus - In Progress - Planner / Admin - email is attached and events updated \nStatus - Complete - Planner / Admin - updated when plans are received",
+          "taskType": "With Applicant",
+          "startDate": 1791183600,
           "endDate": null
         },
         {
@@ -342424,7 +342812,7 @@
         }
       ],
       "city": "Victoria",
-      "lastUpdated": 1775127520,
+      "lastUpdated": 1796986325,
       "relatedPermits": []
     },
     {
@@ -344823,12 +345211,12 @@
           "taskDescription": "City requires further information, revisions or documentation from the Applicant\n\nStatus - In Progress - Planner / Admin - email is attached and events updated \nStatus - Complete - Planner / Admin - updated when plans are received",
           "taskType": "With Applicant",
           "startDate": 1794985200,
-          "endDate": null
+          "endDate": 1796799600
         },
         {
           "taskDescription": "Updated information and plans are recirculated for staff review\nReview Start and End Date on the permit tracker is based on this task start and end date.\nStatus - In-Progress - Admin - email is sent out for staff reviews to be done\nStatus - Complete - Admin / Planner - full review is complete",
           "taskType": "Staff Review of Revised Plans",
-          "startDate": null,
+          "startDate": 1796799600,
           "endDate": null
         },
         {
@@ -344857,7 +345245,7 @@
         }
       ],
       "city": "Victoria",
-      "lastUpdated": 1796899922,
+      "lastUpdated": 1796986325,
       "relatedPermits": []
     },
     {
@@ -369942,6 +370330,18 @@
           "endDate": null
         },
         {
+          "taskDescription": "City receives updated plans from the applicant",
+          "taskType": "Received Revised Plans",
+          "startDate": 1796886000,
+          "endDate": null
+        },
+        {
+          "taskDescription": "Updated information and plans are recirculated for staff review\nReview Start and End Date on the permit tracker is based on this task start and end date.",
+          "taskType": "Staff Review of Revised Plans",
+          "startDate": null,
+          "endDate": null
+        },
+        {
           "taskDescription": "Meeting date of the Committee of the Whole (COTW)\n\nSetting to SCHEDULED:\n1. Enter the actual start date as the date of scheduled COTW meeting\n2. Enter your name as the resource\n3. Mark task as SCHEDULED\n\nMarking the task as SCHEDULED triggers:\n1. Auto email to OurCity Subscribers\n2. Auto email to applicant notifying them of the meeting\n(see events)\n\nSetting to COMPLETED:\n1. Enter the end date as the date of the completed COTW meeting\n2. Mark task as COMPLETED",
           "taskType": "Committee of the Whole Meeting (COTW)",
           "startDate": null,
@@ -369965,7 +370365,7 @@
         }
       ],
       "city": "Victoria",
-      "lastUpdated": 1792752716,
+      "lastUpdated": 1796986325,
       "relatedPermits": [
         {
           "relatedPermitID": "REZ00909",
@@ -413469,6 +413869,79 @@
           "relatedPermitApplicationDate": 1777622400,
           "relatedPermitStatus": "ACTIVE",
           "relatedPermitDescription": "The City is considering a Development Permit application for a purpose-built auto dealership, services facility and car storage across four buildings.\n\n\nConcurrent with Rezoning No. 00912."
+        }
+      ],
+      "major": true
+    },
+    {
+      "primaryStreetName": "731 VANCOUVER ST",
+      "applicant": "TOBIN STOKES",
+      "cityApplicationType": "Rezoning Application",
+      "applicationType": "Rezoning",
+      "folderNumber": "REZ00913",
+      "applicationDate": 1796713200,
+      "addresses": [
+        "731 VANCOUVER ST"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Change of use at 731 Vancouver St, a heritage home built in 1892, from a Bed and Breakfast use (3 rooms of transient accommodation with breakfast) to Neighbourhood Hotel use, (4 rooms of transient accommodation, no breakfast). There are no renovations for this zoning change. The City is considering a Rezoning application to",
+      "progressSections": [
+        {
+          "taskDescription": "Application is received by the City",
+          "taskType": "Application Received",
+          "startDate": 1796713200,
+          "endDate": 1796713200
+        },
+        {
+          "taskDescription": "Application is circulated to City departments for review and comment",
+          "taskType": "Application Review by City",
+          "startDate": 1796713200,
+          "endDate": null
+        },
+        {
+          "taskDescription": "All City comments provided to the applicant",
+          "taskType": "City Provides Comments to Applicant",
+          "startDate": null,
+          "endDate": null
+        },
+        {
+          "taskDescription": "Meeting date of the Committee of the Whole (COTW)\n\nSetting to SCHEDULED:\n1. Enter the actual start date as the date of scheduled COTW meeting\n2. Enter your name as the resource\n3. Mark task as SCHEDULED\n\nMarking the task as SCHEDULED triggers:\n1. Auto email to OurCity Subscribers\n2. Auto email to applicant notifying them of the meeting\n(see events)\n\nSetting to COMPLETED:\n1. Enter the end date as the date of the completed COTW meeting\n2. Mark task as COMPLETED",
+          "taskType": "Committee of the Whole Meeting (COTW)",
+          "startDate": null,
+          "endDate": null
+        },
+        {
+          "taskDescription": "Meeting date for Council to Introduce Bylaw for 1st and 2nd Reading of Proposed Bylaw.\n\nSetting to SCHEDULED:\n1. Enter the actual start date as the date of scheduled Council meeting\n2. Enter your name as the resource\n3. Mark task as SCHEDULED\n\nMarking the task as SCHEDULED triggers:\n1. Auto email to OurCity Subscribers\n2. Auto email to applicant notifying them of the meeting\n(see events)\n\nSetting to COMPLETED:\n1. Enter the end date as the date of the completed Council meeting\n2. Mark task as COMPLETED",
+          "taskType": "Council Meeting - Bylaw Introduction",
+          "startDate": null,
+          "endDate": null
+        },
+        {
+          "taskDescription": "Meeting date for Council to consider approving the application.\nSetting to SCHEDULED:\n1. Enter the actual start date as the date of scheduled Council meeting\n2. Enter your name as the resource\n3. Mark task as SCHEDULED\n\nMarking the task as SCHEDULED triggers:\n1. Auto email to OurCity Subscribers\n2. Auto email to applicant notifying them of the meeting\n(see events)\n\nSetting to COMPLETED:\n1. Enter the end date as the date of the completed Council meeting\n2. Mark task as COMPLETED",
+          "taskType": "Council Meeting",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "documents": [
+        {
+          "docName": "2026-12-08 - Letter to Mayor and Council.pdf",
+          "docURL": "https://tender.victoria.ca/webapps/ourcity/Prospero/FileDownload.aspx?fileId=25628C261208120047036861&folderId=Nssp3iL3VEO8wN5iH2uXAg"
+        },
+        {
+          "docName": "2026-12-08 - Plans_Submission.pdf",
+          "docURL": "https://tender.victoria.ca/webapps/ourcity/Prospero/FileDownload.aspx?fileId=25899C261208153623113470&folderId=Nssp3iL3VEO8wN5iH2uXAg"
+        }
+      ],
+      "city": "Victoria",
+      "lastUpdated": 1796713200,
+      "relatedPermits": [
+        {
+          "relatedPermitID": "CLC00488",
+          "relatedPermitType": "Pre-Application (CALUC)",
+          "relatedPermitApplicationDate": 1791273600,
+          "relatedPermitStatus": "ARCHIVED",
+          "relatedPermitDescription": "Applicants are required to complete Pre-Application Consultation with the neighbourhood Community Association Land Use Committee (CALUC) in advance of submitting a rezoning or OCP amendment application to the City.\n\nLooking for details?\n\nView the plans\nContact the applicant\nContact the appropriate CALUC\nContact City staff\n\nPlease note that the preliminary comment period for this proposal is now closed. You may submit feedback about this proposal directly to Mayor and Council at  mayorandcouncil@victoria.ca"
         }
       ],
       "major": true
