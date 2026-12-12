@@ -1,5 +1,5 @@
 {
-  "dateRetrieved": 1796986322,
+  "dateRetrieved": 1797072713,
   "permits": [
     {
       "primaryStreetName": "7103 BRENTWOOD DR",
@@ -23649,6 +23649,28 @@
       "minor": true
     },
     {
+      "primaryStreetName": "8203 109B ST",
+      "applicant": "",
+      "cityApplicationType": "Residential",
+      "applicationType": "Development Permit",
+      "folderNumber": "BP023552",
+      "applicationDate": 1797073085,
+      "addresses": [
+        "8203 109B ST"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Residential - New Construction - Duplex",
+      "progressSections": [],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Delta",
+      "lastUpdated": 1797073085,
+      "relatedPermits": [],
+      "latitude": 49.152453,
+      "longitude": -122.919568
+    },
+    {
       "primaryStreetName": "1702 57 ST",
       "applicant": "",
       "cityApplicationType": "Residential",
@@ -23753,6 +23775,28 @@
       "latitude": 49.147901,
       "longitude": -122.911858,
       "minor": true
+    },
+    {
+      "primaryStreetName": "11314 KENDALE WAY",
+      "applicant": "",
+      "cityApplicationType": "Residential",
+      "applicationType": "Development Permit",
+      "folderNumber": "BP023563",
+      "applicationDate": 1797073085,
+      "addresses": [
+        "11314 KENDALE WAY"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Residential - New Construction - Single Detached Dwelling",
+      "progressSections": [],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Delta",
+      "lastUpdated": 1797073085,
+      "relatedPermits": [],
+      "latitude": 49.172776,
+      "longitude": -122.909273
     },
     {
       "primaryStreetName": "429 Lampson Street",
@@ -140956,12 +141000,12 @@
           "taskDescription": "File Manager re-review of application for completeness",
           "taskType": "FILE MANAGER REV INTAKE",
           "startDate": 1796367600,
-          "endDate": null
+          "endDate": 1796972400
         },
         {
-          "taskDescription": "Application circulated internally to District Departments and to external agencies for review and comment",
-          "taskType": "REFERRALS",
-          "startDate": null,
+          "taskDescription": "District departments require further information, revisions, or documentation from applicant",
+          "taskType": "APPLICANT TO PROVIDE ADDITIONAL INFORMATION",
+          "startDate": 1796972400,
           "endDate": null
         }
       ],
@@ -140980,7 +141024,7 @@
         }
       ],
       "city": "Saanich",
-      "lastUpdated": 1796467951,
+      "lastUpdated": 1797072715,
       "relatedPermits": [
         {
           "relatedPermitID": "TRP22168",
@@ -145681,6 +145725,12 @@
           "taskType": "REFERRALS REVIEW",
           "startDate": 1795417200,
           "endDate": 1796367600
+        },
+        {
+          "taskDescription": "Council meeting scheduled to review application.  Agenda can be viewed at www.saanich.ca/agendas",
+          "taskType": "COUNCIL MEETING",
+          "startDate": null,
+          "endDate": null
         }
       ],
       "documents": [
@@ -145702,7 +145752,7 @@
         }
       ],
       "city": "Saanich",
-      "lastUpdated": 1796986325,
+      "lastUpdated": 1797072715,
       "relatedPermits": [
         {
           "relatedPermitID": "REZ00799",
@@ -147145,12 +147195,12 @@
           "taskDescription": "File Manager re-review of application for completeness",
           "taskType": "FILE MANAGER REV INTAKE",
           "startDate": 1796799600,
-          "endDate": null
+          "endDate": 1796972400
         },
         {
           "taskDescription": "Application circulated internally to District Departments and to external agencies for review and comment",
           "taskType": "REFERRALS",
-          "startDate": null,
+          "startDate": 1796972400,
           "endDate": null
         }
       ],
@@ -147169,7 +147219,7 @@
         }
       ],
       "city": "Saanich",
-      "lastUpdated": 1796899922,
+      "lastUpdated": 1797072715,
       "relatedPermits": [],
       "storeys": 4
     },
@@ -150039,9 +150089,22 @@
           "endDate": null
         }
       ],
-      "documents": [],
+      "documents": [
+        {
+          "docName": "PLAN_ELEVATION_DEC 8 2026",
+          "docURL": "https://online.saanich.ca/Tempest/OurCity/Prospero/FileDownload.aspx?fileId=499703CB-704F-4410-BAEB-5E2345629AFC&folderId=50917C261208093101435996"
+        },
+        {
+          "docName": "PLAN_LANDSCAPE_DEC 8 2026",
+          "docURL": "https://online.saanich.ca/Tempest/OurCity/Prospero/FileDownload.aspx?fileId=84940989-C78E-486A-B3A6-4D4F2D15E02D&folderId=50917C261208093101435996"
+        },
+        {
+          "docName": "PLAN_SITE_DEC 8 2026",
+          "docURL": "https://online.saanich.ca/Tempest/OurCity/Prospero/FileDownload.aspx?fileId=FC0E6FE7-EC21-4655-909D-74522A330C66&folderId=50917C261208093101435996"
+        }
+      ],
       "city": "Saanich",
-      "lastUpdated": 1796986325,
+      "lastUpdated": 1797072715,
       "relatedPermits": [
         {
           "relatedPermitID": "REZ00826",
@@ -158552,12 +158615,30 @@
           "taskDescription": "Council meeting scheduled to review application.  Agenda can be viewed at www.saanich.ca/agendas",
           "taskType": "COUNCIL MEETING",
           "startDate": 1795417200,
+          "endDate": 1796972400
+        },
+        {
+          "taskDescription": "District departments require further information, revisions, or documentation from applicant",
+          "taskType": "APPLICANT TO PROVIDE ADDITIONAL INFORMATION",
+          "startDate": 1795503600,
+          "endDate": null
+        },
+        {
+          "taskDescription": "Council meeting scheduled to review application.  Agenda can be viewed at www.saanich.ca/agendas",
+          "taskType": "COUNCIL MEETING",
+          "startDate": null,
+          "endDate": null
+        },
+        {
+          "taskDescription": "Application has been approved by Council",
+          "taskType": "APPLICATION APPROVED BY COUNCIL",
+          "startDate": null,
           "endDate": null
         }
       ],
       "documents": [],
       "city": "Saanich",
-      "lastUpdated": 1793357535,
+      "lastUpdated": 1797072715,
       "relatedPermits": [
         {
           "relatedPermitID": "CAN00014",
@@ -165866,7 +165947,7 @@
         "1406 E 28TH AVENUE"
       ],
       "status": "ACTIVE",
-      "purpose": "Certified Professional Program - New Building - To construct a multi-family dwelling building consisting of one combustible 6-storey building on top of a 1-level non-combustible underground parkade with 69 single-level dwelling units from Levels 1-6 and 10 two-storey Live-Work units on Levels 1-2 separated from multi-family dwellings with a green roof. An outdoor amenity is provided on the occupied roof.\n\nVBBL 2019 - NFPA 13 -  Radio antenna is required. \n\nStage 1 - Excavation, Shoring & Plies/Shotcretes issued on Dec. 3, 2025.\nRev# 1 (July 17, 2026) - Shoring changes with two Geotechnical Engineers (see letters for their work).\n\nStage 2 - Foundation to Grade issued on July 24, 2026. \nRev# 2 (Oct. 9, 2026) - Arch/CRP change from Amela Brudar (outgoing - Aug. 11, 2026) to Thomas Lee ( incoming - Aug. 11, 2026). \n\nStage 3 - Full Construction issued on _________.\nProject Value: $17,500,000.00\nProperty Use: Dwelling Uses\nSpecific Use: Multiple Dwelling\nNeighbourhood: Kensington-Cedar Cottage\nContractor: ORION COMMERCIAL CONSTRUCTION LTD.",
+      "purpose": "Certified Professional Program - New Building - To construct a multi-family dwelling building consisting of one combustible 6-storey building on top of a 1-level non-combustible underground parkade with 69 single-level dwelling units from Levels 1-6 and 10 two-storey Live-Work units on Levels 1-2 separated from multi-family dwellings with a green roof. An outdoor amenity is provided on the occupied roof.\n\nVBBL 2019 - NFPA 13 -  Radio antenna is required. \n\nStage 1 - Excavation, Shoring & Plies/Shotcretes issued on Dec. 3, 2025.\nRev# 1 (July 17, 2026) - Shoring changes with two Geotechnical Engineers (see letters for their work).\n\nStage 2 - Foundation to Grade issued on July 24, 2026. \nRev# 2 (Oct. 9, 2026) - Arch/CRP change from Amela Brudar (outgoing - Aug. 11, 2026) to Thomas Lee ( incoming - Aug. 11, 2026). \n\nStage 3 - Full Construction issued on Dec. 9, 2026.\nProject Value: $17,500,000.00\nProperty Use: Dwelling Uses\nSpecific Use: Multiple Dwelling\nNeighbourhood: Kensington-Cedar Cottage\nContractor: ORION COMMERCIAL CONSTRUCTION LTD.",
       "progressSections": [
         {
           "taskDescription": "Application Created",
@@ -165891,13 +165972,19 @@
           "taskType": "",
           "startDate": 1784880000,
           "endDate": 1784880000
+        },
+        {
+          "taskDescription": "Stage 3: Full Construction",
+          "taskType": "",
+          "startDate": 1796803200,
+          "endDate": 1796803200
         }
       ],
       "documents": [],
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Vancouver",
-      "lastUpdated": 1791716283,
+      "lastUpdated": 1797073105,
       "relatedPermits": [
         {
           "relatedPermitID": "DB-2025-05001",
@@ -214613,17 +214700,17 @@
       "approvalStatus": "Approved"
     },
     {
-      "primaryStreetName": "5969 ORMIDALE STREET",
+      "primaryStreetName": "5965 ORMIDALE STREET",
       "applicant": "Merry Gao DBA: Yan Building Design Studio Ltd.",
       "cityApplicationType": "New Building",
       "applicationType": "Building Permit",
       "folderNumber": "BP-2025-03263",
       "applicationDate": 1753084800,
       "addresses": [
-        "5969 ORMIDALE STREET"
+        "5965 ORMIDALE STREET"
       ],
       "status": "ACTIVE",
-      "purpose": "Low Density Housing - New Building - To construct a Multiple Dwelling \"Multiplex\" with a three-storey two-unit front building with two parking spaces having vehicular access from the lane. \n\n1. Mechanical unit proposed – Exterior component located in front and rear yard, interior component located in mechanical closet\n2. HRV unit proposed - located in mechanical closet\n3. Schedule B: Dr.Ning (Alex) Liu P.Eng (778-323-2555) Structural & Geotechnical\n4. HPO: Residential Builder - PBW Development Ltd.\n\nNote: This is a 3-storey building pursuant to the Zoning and Development By-Law\n\nNote: The entire building to be sprinklered to NFPA 13D \n\nAddress Information:\nBuilding 1 (Front/East)\n#1-5969 Ormidale St - One Dwelling Unit (1st - 3rd Level)\n#2-5969 Ormidale St - One Dwelling Unit (1st - 3rd Level)\n\nAddress and suite numbers assigned as per approved plans for Fire and Emergency response. The address numbers are to be posted on the building to be visible from the street and the suite numbers are to be posted at the suite entries in accordance with the Building By-law prior to final inspection.\n\n***This permit is issued under the VBBL 2019, with updated energy requirements as per bylaw # 12997 effective Jan 01, 2022.**\nProject Value: $1,060,000.00\nProperty Use: Dwelling Uses\nSpecific Use: Multiple Dwelling\nPermit Category: New Build - Low Density Housing\nNeighbourhood: Killarney\nContractor: PBW Contracting",
+      "purpose": "Low Density Housing - New Building - To construct a Multiple Dwelling \"Multiplex\" with a three-storey two-unit front building with two parking spaces having vehicular access from the lane. \n\n1. Mechanical unit proposed – Exterior component located in front and rear yard, interior component located in mechanical closet\n2. HRV unit proposed - located in mechanical closet\n3. Schedule B: Dr.Ning (Alex) Liu P.Eng (778-323-2555) Structural & Geotechnical\n4. HPO: Residential Builder - PBW Development Ltd.\n\nNote: This is a 3-storey building pursuant to the Zoning and Development By-Law\n\nNote: The entire building to be sprinklered to NFPA 13D \n\nAddress Information:\nBuilding 1 (Front/East)\n#1-5969 Ormidale St - One Dwelling Unit (1st - 3rd Level)\n#2-5969 Ormidale St - One Dwelling Unit (1st - 3rd Level)\n\nAddress and suite numbers assigned as per approved plans for Fire and Emergency response. The address numbers are to be posted on the building to be visible from the street and the suite numbers are to be posted at the suite entries in accordance with the Building By-law prior to final inspection.\n\n***This permit is issued under the VBBL 2019, with updated energy requirements as per bylaw # 12997 effective Jan 01, 2022.**\nProject Value: $1,060,000.00\nProperty Use: Dwelling Uses\nSpecific Use: Multiple Dwelling\nPermit Category: New Build - Low Density Housing\nContractor: PBW Contracting",
       "progressSections": [
         {
           "taskDescription": "Application Created",
@@ -214642,31 +214729,24 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Vancouver",
-      "lastUpdated": 1789556235,
-      "relatedPermits": [
-        {
-          "relatedPermitID": "BP-2025-03701",
-          "relatedPermitType": "Demolition"
-        }
-      ],
+      "lastUpdated": 1797073105,
+      "relatedPermits": [],
       "projectValue": 1060000,
-      "latitude": 49.229739,
-      "longitude": -123.025529,
       "approvalStatus": "Approved",
       "storeys": 3
     },
     {
-      "primaryStreetName": "5971 ORMIDALE STREET",
+      "primaryStreetName": "5967 ORMIDALE STREET",
       "applicant": "Merry Gao DBA: Yan Building Design Studio Ltd.",
       "cityApplicationType": "New Building",
       "applicationType": "Building Permit",
       "folderNumber": "BP-2025-03264",
       "applicationDate": 1753084800,
       "addresses": [
-        "5971 ORMIDALE STREET"
+        "5967 ORMIDALE STREET"
       ],
       "status": "ACTIVE",
-      "purpose": "Low Density Housing - New Building - To construct a Multiple Dwelling \"Multiplex\" with a two-storey two-unit rear building with two parking spaces having vehicular access from the lane. \n\n1. Mechanical unit proposed – Exterior component located in front and rear yard, interior component located in mechanical closet\n2. HRV unit proposed - located in mechanical closet\n3. Schedule B: Dr.Ning (Alex) Liu P.Eng (778-323-2555) Structural & Geotechnical\n4. HPO: Residential Builder - PBW Development Ltd.\n\nNote: This is a 2-storey building pursuant to the Zoning and Development By-Law\n\nNote: The entire building to be sprinklered to NFPA 13D \n\nAddress Information:\nBuilding 2 (Rear/West)\n#1-5971 Ormidale St - One Dwelling Unit (1st - 2nd Level)\n#2-5971 Ormidale St - One Dwelling Unit (1st - 2nd Level)\n\nAddress and suite numbers assigned as per approved plans for Fire and Emergency response. The address numbers are to be posted on the building to be visible from the street and the suite numbers are to be posted at the suite entries in accordance with the Building By-law prior to final inspection.\n\n***This permit is issued under the VBBL 2019, with updated energy requirements as per bylaw # 12997 effective Jan 01, 2022.**\nProject Value: $1,060,000.00\nProperty Use: Dwelling Uses\nSpecific Use: Multiple Dwelling\nPermit Category: New Build - Low Density Housing\nNeighbourhood: Killarney\nContractor: PBW Contracting",
+      "purpose": "Low Density Housing - New Building - To construct a Multiple Dwelling \"Multiplex\" with a two-storey two-unit rear building with two parking spaces having vehicular access from the lane. \n\n1. Mechanical unit proposed – Exterior component located in front and rear yard, interior component located in mechanical closet\n2. HRV unit proposed - located in mechanical closet\n3. Schedule B: Dr.Ning (Alex) Liu P.Eng (778-323-2555) Structural & Geotechnical\n4. HPO: Residential Builder - PBW Development Ltd.\n\nNote: This is a 2-storey building pursuant to the Zoning and Development By-Law\n\nNote: The entire building to be sprinklered to NFPA 13D \n\nAddress Information:\nBuilding 2 (Rear/West)\n#1-5971 Ormidale St - One Dwelling Unit (1st - 2nd Level)\n#2-5971 Ormidale St - One Dwelling Unit (1st - 2nd Level)\n\nAddress and suite numbers assigned as per approved plans for Fire and Emergency response. The address numbers are to be posted on the building to be visible from the street and the suite numbers are to be posted at the suite entries in accordance with the Building By-law prior to final inspection.\n\n***This permit is issued under the VBBL 2019, with updated energy requirements as per bylaw # 12997 effective Jan 01, 2022.**\nProject Value: $1,060,000.00\nProperty Use: Dwelling Uses\nSpecific Use: Multiple Dwelling\nPermit Category: New Build - Low Density Housing\nContractor: PBW Contracting",
       "progressSections": [
         {
           "taskDescription": "Application Created",
@@ -214685,11 +214765,9 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Vancouver",
-      "lastUpdated": 1789556235,
+      "lastUpdated": 1797073105,
       "relatedPermits": [],
       "projectValue": 1060000,
-      "latitude": 49.22948,
-      "longitude": -123.025299,
       "approvalStatus": "Approved",
       "storeys": 2
     },
@@ -217954,13 +218032,8 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Vancouver",
-      "lastUpdated": 1755590400,
-      "relatedPermits": [
-        {
-          "relatedPermitID": "BP-2025-03263",
-          "relatedPermitType": "Building Permit"
-        }
-      ],
+      "lastUpdated": 1797073105,
+      "relatedPermits": [],
       "projectValue": 40000,
       "latitude": 49.229739,
       "longitude": -123.025529,
@@ -219256,7 +219329,7 @@
         "522 MALKIN AVENUE"
       ],
       "status": "ACTIVE",
-      "purpose": "Certified Professional Program - New Building - To construct a 21-storey mixed use residential building with 14 CRUs Level 1, 319 secured market rental dwelling units on Levels 2 to 20, indoor and outdoor amenity on Levels 7 and 21, all over 2 levels of underground parking, with vehicular access from Malkin Avenue.\n\nThis is a CP Process Permit and the applicant is Jun Kim, P.Eng., CP\n\nNOTES\n1. This permit has been reviewed under the 2019 Vancouver Building By-law (#12511) with amendments effective on July 1, 2025.\n2. Radio Antenna System is required.\n3. Ground floor CRUs are provided with horizontal kitchen exhaust duct and/or louver rough-ins. All future kitchen exhaust will require an ecology unit to be provided.\n\nSTAGED CONSTRUCTION\nStage 1 - Excavation & Shoring (Issued March 19, 2026)\n\nRevision 1 - Change of CP from Jason Hui to Jun Kim, effective March 24, 2026 (Issued April 8, 2026)\n\nStage 2 - Foundation to Grade (Issued July 22, 2026)\n\nRevision 2 - Updated project description to match DPMA DP-2026-00329. Reduced number of dwelling units from 321 to 319 and converted previous L1 Cultural Amenity Space to CRUs (Issued August 10, 2026)\n\nStage 3 - Full Construction (Pending DCL payment for DPMA)\nProject Value: $99,910,000.00\nProperty Use: Dwelling Uses, Parking Uses, Retail Uses\nSpecific Use: Parking Garage, Apartment, Retail Store\nNeighbourhood: Strathcona\nContractor: Axiom Builders Inc",
+      "purpose": "Certified Professional Program - New Building - To construct a 21-storey mixed use residential building with 14 CRUs Level 1, 319 secured market rental dwelling units on Levels 2 to 20, indoor and outdoor amenity on Levels 7 and 21, all over 2 levels of underground parking, with vehicular access from Malkin Avenue.\n\nThis is a CP Process Permit and the applicant is Jun Kim, P.Eng., CP\n\nNOTES\n1. This permit has been reviewed under the 2019 Vancouver Building By-law (#12511) with amendments effective on July 1, 2025.\n2. Radio Antenna System is required.\n3. Ground floor CRUs are provided with horizontal kitchen exhaust duct and/or louver rough-ins. All future kitchen exhaust will require an ecology unit to be provided.\n\nSTAGED CONSTRUCTION\nStage 1 - Excavation & Shoring (Issued March 19, 2026)\n\nRevision 1 - Change of CP from Jason Hui to Jun Kim, effective March 24, 2026 (Issued April 8, 2026)\n\nStage 2 - Foundation to Grade (Issued July 22, 2026)\n\nRevision 2 - Updated project description to match DPMA DP-2026-00329. Reduced number of dwelling units from 321 to 319 and converted previous L1 Cultural Amenity Space to CRUs (Issued August 10, 2026)\n\nStage 3 - Full Construction (Issued December 9, 2026)\nProject Value: $99,910,000.00\nProperty Use: Dwelling Uses, Parking Uses, Retail Uses\nSpecific Use: Parking Garage, Apartment, Retail Store\nNeighbourhood: Strathcona\nContractor: Axiom Builders Inc",
       "progressSections": [
         {
           "taskDescription": "Application Created",
@@ -219281,13 +219354,19 @@
           "taskType": "",
           "startDate": 1784707200,
           "endDate": 1784707200
+        },
+        {
+          "taskDescription": "Stage 3: Full Construction",
+          "taskType": "",
+          "startDate": 1796803200,
+          "endDate": 1796803200
         }
       ],
       "documents": [],
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Vancouver",
-      "lastUpdated": 1796036230,
+      "lastUpdated": 1797073105,
       "relatedPermits": [],
       "projectValue": 99910000,
       "latitude": 49.276217,
@@ -233022,6 +233101,60 @@
       "approvalStatus": "Approved"
     },
     {
+      "primaryStreetName": "850 W 13TH AVENUE",
+      "applicant": "Tavis McAuley DBA: McAuley Consulting",
+      "cityApplicationType": "New Building",
+      "applicationType": "Building Permit",
+      "folderNumber": "BP-2026-01338",
+      "applicationDate": 1776844800,
+      "addresses": [
+        "850 W 13TH AVENUE"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Certified Professional Program - New Building - To construct two 22-storey mixed-use residential buildings with 507 rental units and a Child Day Care Facility SHELL space on level 1 and 2, all over three levels of below grade parking, having vehicular access from the lane.\n\nThis permit is for the site work and construction of a basement storage garage for the following residential development:\nLevel P3: parking, storage, services, bike wash \nLevel P2: parking, storage, services\nLevel P1: parking, bike rooms, residential and childcare garbage room, washroom and shower, services\n\nBuilding 1 (West Tower): 850 W 13th Ave - BP-2026-01772\nLevel 1: Residential lobby, residential amenities, service rooms, outdoor children’s play area \nLevels 2 - 21: Residential suites\nLevel 22: Indoor/outdoor amenity spaces, service spaces \n\nBuilding 2 (East Tower): 830 W 13th Ave - BP-2026-01773\nLevel 1: Residential lobby, service rooms, childcare CRU, outdoor childcare play area \nLevel 2: Childcare CRU (Interconnected with level 1), service rooms. \nLevels 3 – 21: Residential suites\nLevel 22: Indoor/outdoor amenity spaces, service spaces \n\nThis is a CP Process Permit, and the applicant is Tavis McAuley, AIBC. CP\n\n**Staged Construction**\nStage 1: Excavation/Shoring - Issued Dec 9, 2026\n\nNotes: \n- Reviewed per requirements of the 2025 VBBL.\n- Radio antenna system is required. \n- Separate DP/BP is required for Child Care Facility.\nProject Value: $108,586,822.00\nProperty Use: Dwelling Uses, Institutional Uses\nSpecific Use: Child Day Care Facility, Mixed-Use Residential Building, Multiple Dwelling\nNeighbourhood: Fairview\nContractor: MARCON PROJECT (504) LTD.",
+      "progressSections": [
+        {
+          "taskDescription": "Application Created",
+          "taskType": "",
+          "startDate": 1776844800,
+          "endDate": 1776844800
+        },
+        {
+          "taskDescription": "Permit Issued",
+          "taskType": "Approved",
+          "startDate": 1776844800,
+          "endDate": 1776844800
+        },
+        {
+          "taskDescription": "Stage 1: Excavation/Shoring",
+          "taskType": "",
+          "startDate": 1796803200,
+          "endDate": 1796803200
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Vancouver",
+      "lastUpdated": 1776844800,
+      "relatedPermits": [
+        {
+          "relatedPermitID": "BP-2026-01772",
+          "relatedPermitType": "Building Permit"
+        },
+        {
+          "relatedPermitID": "BP-2026-01773",
+          "relatedPermitType": "Building Permit"
+        }
+      ],
+      "projectValue": 108586822,
+      "latitude": 49.259539,
+      "longitude": -123.123132,
+      "major": true,
+      "approvalStatus": "Approved",
+      "storeys": 22
+    },
+    {
       "primaryStreetName": "158 W KING EDWARD AVENUE",
       "applicant": "Hassan Sayed",
       "cityApplicationType": "New Building",
@@ -236326,6 +236459,49 @@
       "projectValue": 64000,
       "latitude": 49.283729,
       "longitude": -123.093509,
+      "minor": true,
+      "approvalStatus": "Approved"
+    },
+    {
+      "primaryStreetName": "1050 BEACH AVENUE",
+      "applicant": "Marko Krilic DBA: City of Vancouver",
+      "cityApplicationType": "Demolition / Deconstruction",
+      "applicationType": "Demolition",
+      "folderNumber": "BP-2026-03032",
+      "applicationDate": 1789027200,
+      "addresses": [
+        "1050 BEACH AVENUE"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Enquiry Centre - Demolition / Deconstruction - 1050 Beach\nTo Demolish the existing aquatic centre building on this site.\n\nWork includes support berms for below grade foundations.\n\nRelated Permits:\nDP-2025-00685: Response to Conditions \nBP-2026-00878: In Review\n\nQualified Professional: RJ & Associates Environmental Consulting - 604.786.4688\n\nLetters of Assurance: \nSchedule B - Structural & Schedule A: Andrew Boettcher, PENG, 604.568.9373\nSchedule B - Geotechnical - Bo Cheuk Law, PENG, 778.222.1967\nProject Value: $3,366,671.00\nProperty Use: Cultural/Recreational Uses\nSpecific Use: Swimming Pool\nNeighbourhood: Downtown\nContractor: Heatherbrae Builders Co Ltd",
+      "progressSections": [
+        {
+          "taskDescription": "Application Created",
+          "taskType": "",
+          "startDate": 1789027200,
+          "endDate": 1789027200
+        },
+        {
+          "taskDescription": "Permit Issued",
+          "taskType": "Approved",
+          "startDate": 1789027200,
+          "endDate": 1789027200
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Vancouver",
+      "lastUpdated": 1789027200,
+      "relatedPermits": [
+        {
+          "relatedPermitID": "BP-2026-00878",
+          "relatedPermitType": "Building Permit"
+        }
+      ],
+      "projectValue": 3366671,
+      "latitude": 49.275993,
+      "longitude": -123.135355,
       "minor": true,
       "approvalStatus": "Approved"
     },
@@ -345972,6 +346148,80 @@
       ]
     },
     {
+      "primaryStreetName": "1296 RICHARDSON ST",
+      "applicant": "BEN SMITH",
+      "cityApplicationType": "DELEGATED DEVELOPMENT PERMIT",
+      "applicationType": "Development Permit",
+      "folderNumber": "DDP01200",
+      "applicationDate": 1796886000,
+      "addresses": [
+        "1296 RICHARDSON ST"
+      ],
+      "status": "ACTIVE",
+      "purpose": "The City is reviewing a Delegated Development Permit application to construct a three-storey, fourplex with three-bedrooms. The proposal also includes variances to setbacks.\n\nUnder the site’s existing zoning, the application may be permitted; however, it requires staff review against city policy/guidelines and a decision of the Director of Planning. This information is being shared to keep the community informed.",
+      "progressSections": [
+        {
+          "taskDescription": "This task tracks the time an application is being reviewed by staff.\nSTART DATE: Should indicate day 1 of staff review (mark as IN-PROGRESS).\nEND DATE: Should indicate the day review comments were sent to the applicant (COMPLETED).",
+          "taskType": "Staff Review Application",
+          "startDate": 1796886000,
+          "endDate": null
+        },
+        {
+          "taskDescription": "Applicant receives written confirmation signed by staff that delegated development permit has been approved and registered on Title\n\nStatus - Complete - Admin",
+          "taskType": "Development Permit Issued",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "documents": [
+        {
+          "docName": "2026-12-10 - Plans - Submission.pdf",
+          "docURL": "https://tender.victoria.ca/webapps/ourcity/Prospero/FileDownload.aspx?fileId=26471C261210080432408226&folderId=RKbqtr52NU+Gz0GYK3lY9Q"
+        }
+      ],
+      "city": "Victoria",
+      "lastUpdated": 1796886000,
+      "relatedPermits": [],
+      "storeys": 3
+    },
+    {
+      "primaryStreetName": "2 1344 THURLOW RD",
+      "applicant": "HARMAN S BUDWAL",
+      "cityApplicationType": "DELEGATED DEVELOPMENT PERMIT",
+      "applicationType": "Development Permit",
+      "folderNumber": "DDP01201",
+      "applicationDate": 1796886000,
+      "addresses": [
+        "2-1344 THURLOW RD"
+      ],
+      "status": "ACTIVE",
+      "purpose": "The City is reviewing a Delegated Development Permit application to construct a two - three-storey, four unit residential buildings.\n\nUnder the site’s existing zoning, the application may be permitted; however, it requires staff review against city policy/guidelines and a decision of the Director of Planning. This information is being shared to keep the community informed.",
+      "progressSections": [
+        {
+          "taskDescription": "This task tracks the time an application is being reviewed by staff.\nSTART DATE: Should indicate day 1 of staff review (mark as IN-PROGRESS).\nEND DATE: Should indicate the day review comments were sent to the applicant (COMPLETED).",
+          "taskType": "Staff Review Application",
+          "startDate": 1796886000,
+          "endDate": null
+        },
+        {
+          "taskDescription": "Applicant receives written confirmation signed by staff that delegated development permit has been approved and registered on Title\n\nStatus - Complete - Admin",
+          "taskType": "Development Permit Issued",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "documents": [
+        {
+          "docName": "NEW DDP PLANS",
+          "docURL": "https://tender.victoria.ca/webapps/ourcity/Prospero/FileDownload.aspx?fileId=26471C261210081132509091&folderId=26078C261209084755973249"
+        }
+      ],
+      "city": "Victoria",
+      "lastUpdated": 1796886000,
+      "relatedPermits": [],
+      "storeys": 3
+    },
+    {
       "primaryStreetName": "2 PAUL KANE PL",
       "applicant": "",
       "cityApplicationType": "DEVELOPMENT PERMITS",
@@ -370318,27 +370568,27 @@
           "endDate": 1783666800
         },
         {
+          "taskDescription": "City requires further information, revisions or documentation from the Applicant",
+          "taskType": "With Applicant",
+          "startDate": 1788246000,
+          "endDate": 1796886000
+        },
+        {
+          "taskDescription": "City receives updated plans from the applicant",
+          "taskType": "Received Revised Plans",
+          "startDate": 1796886000,
+          "endDate": 1796886000
+        },
+        {
           "taskDescription": "Application is circulated to City departments for review and comment",
           "taskType": "Application Review by City",
           "startDate": 1783666800,
           "endDate": null
         },
         {
-          "taskDescription": "City requires further information, revisions or documentation from the Applicant",
-          "taskType": "With Applicant",
-          "startDate": 1788246000,
-          "endDate": null
-        },
-        {
-          "taskDescription": "City receives updated plans from the applicant",
-          "taskType": "Received Revised Plans",
-          "startDate": 1796886000,
-          "endDate": null
-        },
-        {
           "taskDescription": "Updated information and plans are recirculated for staff review\nReview Start and End Date on the permit tracker is based on this task start and end date.",
           "taskType": "Staff Review of Revised Plans",
-          "startDate": null,
+          "startDate": 1796886000,
           "endDate": null
         },
         {
@@ -370365,7 +370615,7 @@
         }
       ],
       "city": "Victoria",
-      "lastUpdated": 1796986325,
+      "lastUpdated": 1797072715,
       "relatedPermits": [
         {
           "relatedPermitID": "REZ00909",
