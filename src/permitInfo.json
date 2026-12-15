@@ -1,5 +1,5 @@
 {
-  "dateRetrieved": 1797245569,
+  "dateRetrieved": 1797331935,
   "permits": [
     {
       "primaryStreetName": "7103 BRENTWOOD DR",
@@ -8984,7 +8984,7 @@
         "85 BELMONT RD"
       ],
       "status": "ACTIVE",
-      "purpose": "This Form & Character DP application proposes a 6-storey apartment with 139 affordable rental units.",
+      "purpose": "This Form & Character DP application proposes a 6-storey apartment with 139 affordable rental units. This application will go to Council for review and final decision.",
       "progressSections": [
         {
           "taskDescription": "Set Task Resource. Add documents to Attachments. Use Checklist to review for complete submission. Prepare Fee Slip and send to applicant. \n\nOnce paid, confirm Checklist complete.\n\nIf there is an Outstanding Fee Balance, the task will show as an error. \n\nIf CANCELLED, the folder is set as Cancelled. \n\nWhen COMPLETE, the folder is set as Active.\n\nOnce complete, go to next task (Planner Review) add Task Resource (Specific Planner) and drop down to IN PROGRESS. This will send a referral to the Planner for review. Ensure that the Planner assigned is also set as the Folder Manager.",
@@ -9011,24 +9011,20 @@
           "endDate": null
         },
         {
-          "taskDescription": "This Task is a placeholder for OurCity and will be replaced with either the Permit Issuance (Council Approval) or Permit Issuance (Staff Delegated Authority) task once the Confirm Delegated Authority Task is updated.",
-          "taskType": "PERMIT ISSUANCE",
+          "taskDescription": "When IN PROGRESS email will be sent to Task Resource. \n\nReview checklist.\n\nWhen COMPLETE, email will be sent to Folder Manager.\nWhen COMPLETE, the Issued and Approved dates will be set for the entire folder.",
+          "taskType": "PERMIT ISSUANCE (COUNCIL APPROVAL)",
           "startDate": null,
           "endDate": null
         }
       ],
       "documents": [
         {
-          "docName": "Landscape & Lighting Plan",
-          "docURL": "https://services.colwood.ca/TLive/OurCity/Prospero/FileDownload.aspx?fileId=FF8BE186-2966-4802-A31B-2BD27512A70B&folderId=04790C261127115825585603"
-        },
-        {
           "docName": "Redacted Architectural plans",
           "docURL": "https://services.colwood.ca/TLive/OurCity/Prospero/FileDownload.aspx?fileId=9D04ED4C-461C-4075-99FD-F0AA6EEB6D5C&folderId=04790C261127115825585603"
         }
       ],
       "city": "Colwood",
-      "lastUpdated": 1796886000,
+      "lastUpdated": 1797331937,
       "relatedPermits": [],
       "major": true,
       "storeys": 6
@@ -21164,14 +21160,21 @@
       "addresses": [
         "11726 94A AVE"
       ],
-      "status": "ACTIVE",
+      "status": "ARCHIVED",
       "purpose": "Residential - New Construction - Single Detached Dwelling",
-      "progressSections": [],
+      "progressSections": [
+        {
+          "taskDescription": "Completed",
+          "taskType": "",
+          "startDate": 1797206400,
+          "endDate": 1797206400
+        }
+      ],
       "documents": [],
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Delta",
-      "lastUpdated": 1779064457,
+      "lastUpdated": 1797332173,
       "relatedPermits": [],
       "latitude": 49.173909,
       "longitude": -122.897739
@@ -21996,13 +21999,13 @@
         "11129 FULLER CRES N"
       ],
       "status": "ACTIVE",
-      "purpose": "To construct a duplex",
+      "purpose": "To construct a duplex with secondary suites",
       "progressSections": [],
       "documents": [],
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Delta",
-      "lastUpdated": 1787223385,
+      "lastUpdated": 1797332173,
       "relatedPermits": [],
       "latitude": 49.154034,
       "longitude": -122.914382
@@ -22431,13 +22434,13 @@
         "1348 COMPSTON CRES"
       ],
       "status": "ACTIVE",
-      "purpose": "To construc single family dwelling",
+      "purpose": "To construct a single family dwelling",
       "progressSections": [],
       "documents": [],
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Delta",
-      "lastUpdated": 1796468222,
+      "lastUpdated": 1797332173,
       "relatedPermits": [],
       "latitude": 49.027327,
       "longitude": -123.058646
@@ -22789,19 +22792,14 @@
         "4921 44A AVE"
       ],
       "status": "ACTIVE",
-      "purpose": "Residential - New Construction - Duplex",
+      "purpose": "To construct a duplex",
       "progressSections": [],
       "documents": [],
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Delta",
-      "lastUpdated": 1792666536,
-      "relatedPermits": [
-        {
-          "relatedPermitID": "BP023442",
-          "relatedPermitType": "Development Permit"
-        }
-      ],
+      "lastUpdated": 1797332173,
+      "relatedPermits": [],
       "latitude": 49.08393,
       "longitude": -123.087089
     },
@@ -23243,6 +23241,28 @@
       "relatedPermits": [],
       "latitude": 49.156509,
       "longitude": -122.896442
+    },
+    {
+      "primaryStreetName": "11595 75A AVE",
+      "applicant": "",
+      "cityApplicationType": "Residential",
+      "applicationType": "Development Permit",
+      "folderNumber": "BP023483",
+      "applicationDate": 1797332173,
+      "addresses": [
+        "11595 75A AVE"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Residential - New Construction - Duplex",
+      "progressSections": [],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Delta",
+      "lastUpdated": 1797332173,
+      "relatedPermits": [],
+      "latitude": 49.140426,
+      "longitude": -122.901758
     },
     {
       "primaryStreetName": "10906 80 AVE",
@@ -95330,6 +95350,51 @@
       "projectValue": 150000
     },
     {
+      "primaryStreetName": "3120 Delem Dr",
+      "applicant": "",
+      "cityApplicationType": "Building Permit",
+      "applicationType": "Development Permit",
+      "folderNumber": "BLD26-0045",
+      "applicationDate": 1770883200,
+      "addresses": [
+        "3120 Delem Dr"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Vimex Office Building; Commercial; New construction (built on-site); BP8",
+      "progressSections": [
+        {
+          "taskDescription": "Application Received — Issued",
+          "taskType": "",
+          "startDate": 1770883200,
+          "endDate": 1770883200
+        },
+        {
+          "taskDescription": "Permit Issued",
+          "taskType": "",
+          "startDate": 1796889600,
+          "endDate": 1796889600
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Langford-Tracker",
+      "lastUpdated": 1796889600,
+      "relatedPermits": [
+        {
+          "relatedPermitID": "DP24-0042",
+          "relatedPermitType": "Development Permit"
+        },
+        {
+          "relatedPermitID": "DP26-0031",
+          "relatedPermitType": "Development Permit"
+        }
+      ],
+      "latitude": 48.42045790656323,
+      "longitude": -123.55569558115042,
+      "projectValue": 1500000
+    },
+    {
       "primaryStreetName": "103 1250 Chidlow Connector Rd",
       "applicant": "",
       "cityApplicationType": "Building Permit",
@@ -100857,14 +100922,14 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Langford-Tracker",
-      "lastUpdated": 1796728072,
+      "lastUpdated": 1797332174,
       "relatedPermits": [
         {
-          "relatedPermitID": "BLD26-0135",
+          "relatedPermitID": "BLD26-0156",
           "relatedPermitType": "Development Permit"
         },
         {
-          "relatedPermitID": "BLD26-0156",
+          "relatedPermitID": "BLD26-0135",
           "relatedPermitType": "Development Permit"
         }
       ],
@@ -102385,6 +102450,78 @@
       "projectValue": 10000
     },
     {
+      "primaryStreetName": "107 1999 Country Club Way",
+      "applicant": "",
+      "cityApplicationType": "Building Permit",
+      "applicationType": "Development Permit",
+      "folderNumber": "BLD26-0317",
+      "applicationDate": 1794816000,
+      "addresses": [
+        "107 1999 Country Club Way"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Tenant Improvement - Insurance office; Tenant Improvement; Alteration and improvements; RCBM1,RCBM1,RCBM1",
+      "progressSections": [
+        {
+          "taskDescription": "Application Received — Issued",
+          "taskType": "",
+          "startDate": 1794816000,
+          "endDate": 1794816000
+        },
+        {
+          "taskDescription": "Permit Issued",
+          "taskType": "",
+          "startDate": 1796803200,
+          "endDate": 1796803200
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Langford-Tracker",
+      "lastUpdated": 1796803200,
+      "relatedPermits": [],
+      "latitude": 48.47775073482542,
+      "longitude": -123.53020959502604,
+      "projectValue": 75000
+    },
+    {
+      "primaryStreetName": "920 Reunion Ave",
+      "applicant": "",
+      "cityApplicationType": "Building Permit",
+      "applicationType": "Development Permit",
+      "folderNumber": "BLD26-0328",
+      "applicationDate": 1795507200,
+      "addresses": [
+        "920 Reunion Ave"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Rooftop Antenna Installation for Terrion; Additions and Alterations; C10",
+      "progressSections": [
+        {
+          "taskDescription": "Application Received — Issued",
+          "taskType": "",
+          "startDate": 1795507200,
+          "endDate": 1795507200
+        },
+        {
+          "taskDescription": "Permit Issued",
+          "taskType": "",
+          "startDate": 1796976000,
+          "endDate": 1796976000
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Langford-Tracker",
+      "lastUpdated": 1796976000,
+      "relatedPermits": [],
+      "latitude": 48.43779321038433,
+      "longitude": -123.50853010775104,
+      "projectValue": 75000
+    },
+    {
       "primaryStreetName": "2823 Lakeshore Pl",
       "applicant": "",
       "cityApplicationType": "Building Permit",
@@ -102741,18 +102878,10 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Langford-Tracker",
-      "lastUpdated": 1796728072,
+      "lastUpdated": 1797332174,
       "relatedPermits": [
         {
-          "relatedPermitID": "DP26-0062",
-          "relatedPermitType": "Development Permit"
-        },
-        {
           "relatedPermitID": "DP24-0061",
-          "relatedPermitType": "Development Permit"
-        },
-        {
-          "relatedPermitID": "DP24-0062",
           "relatedPermitType": "Development Permit"
         },
         {
@@ -102765,6 +102894,10 @@
         },
         {
           "relatedPermitID": "DP25-0047",
+          "relatedPermitType": "Development Permit"
+        },
+        {
+          "relatedPermitID": "DP26-0062",
           "relatedPermitType": "Development Permit"
         },
         {
@@ -103033,8 +103166,12 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Langford-Tracker",
-      "lastUpdated": 1790564554,
+      "lastUpdated": 1797332174,
       "relatedPermits": [
+        {
+          "relatedPermitID": "BLD26-0045",
+          "relatedPermitType": "Development Permit"
+        },
         {
           "relatedPermitID": "DP26-0031",
           "relatedPermitType": "Development Permit"
@@ -103580,18 +103717,10 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Langford-Tracker",
-      "lastUpdated": 1796728072,
+      "lastUpdated": 1797332174,
       "relatedPermits": [
         {
-          "relatedPermitID": "DP26-0062",
-          "relatedPermitType": "Development Permit"
-        },
-        {
           "relatedPermitID": "DP24-0031",
-          "relatedPermitType": "Development Permit"
-        },
-        {
-          "relatedPermitID": "DP24-0062",
           "relatedPermitType": "Development Permit"
         },
         {
@@ -103604,6 +103733,10 @@
         },
         {
           "relatedPermitID": "DP25-0047",
+          "relatedPermitType": "Development Permit"
+        },
+        {
+          "relatedPermitID": "DP26-0062",
           "relatedPermitType": "Development Permit"
         },
         {
@@ -104642,13 +104775,8 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Langford-Tracker",
-      "lastUpdated": 1792493758,
-      "relatedPermits": [
-        {
-          "relatedPermitID": "BLD25-0270",
-          "relatedPermitType": "Development Permit"
-        }
-      ],
+      "lastUpdated": 1797332174,
+      "relatedPermits": [],
       "latitude": 48.428300362974085,
       "longitude": -123.54647635028552
     },
@@ -104688,12 +104816,8 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Langford-Tracker",
-      "lastUpdated": 1796728072,
+      "lastUpdated": 1797332174,
       "relatedPermits": [
-        {
-          "relatedPermitID": "DP26-0062",
-          "relatedPermitType": "Development Permit"
-        },
         {
           "relatedPermitID": "DP24-0031",
           "relatedPermitType": "Development Permit"
@@ -104703,15 +104827,15 @@
           "relatedPermitType": "Development Permit"
         },
         {
-          "relatedPermitID": "DP24-0062",
-          "relatedPermitType": "Development Permit"
-        },
-        {
           "relatedPermitID": "DP25-0034",
           "relatedPermitType": "Development Permit"
         },
         {
           "relatedPermitID": "DP25-0047",
+          "relatedPermitType": "Development Permit"
+        },
+        {
+          "relatedPermitID": "DP26-0062",
           "relatedPermitType": "Development Permit"
         },
         {
@@ -105132,21 +105256,33 @@
       "addresses": [
         "991 Latoria Rd"
       ],
-      "status": "ACTIVE",
+      "status": "ARCHIVED",
       "purpose": "To amend DP23-0014 - landscaping; C1",
       "progressSections": [
         {
-          "taskDescription": "Application Received — Under Review",
+          "taskDescription": "Application Received — Issued",
           "taskType": "",
           "startDate": 1747036800,
           "endDate": 1747036800
+        },
+        {
+          "taskDescription": "Permit Issued",
+          "taskType": "",
+          "startDate": 1796889600,
+          "endDate": 1796889600
+        },
+        {
+          "taskDescription": "Completed",
+          "taskType": "",
+          "startDate": 1796889600,
+          "endDate": 1796889600
         }
       ],
       "documents": [],
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Langford-Tracker",
-      "lastUpdated": 1793098620,
+      "lastUpdated": 1797332174,
       "relatedPermits": [
         {
           "relatedPermitID": "DP25-0020",
@@ -105483,12 +105619,8 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Langford-Tracker",
-      "lastUpdated": 1796728072,
+      "lastUpdated": 1797332174,
       "relatedPermits": [
-        {
-          "relatedPermitID": "DP26-0062",
-          "relatedPermitType": "Development Permit"
-        },
         {
           "relatedPermitID": "DP24-0031",
           "relatedPermitType": "Development Permit"
@@ -105498,15 +105630,15 @@
           "relatedPermitType": "Development Permit"
         },
         {
-          "relatedPermitID": "DP24-0062",
-          "relatedPermitType": "Development Permit"
-        },
-        {
           "relatedPermitID": "DP25-0013",
           "relatedPermitType": "Development Permit"
         },
         {
           "relatedPermitID": "DP25-0047",
+          "relatedPermitType": "Development Permit"
+        },
+        {
+          "relatedPermitID": "DP26-0062",
           "relatedPermitType": "Development Permit"
         },
         {
@@ -106100,12 +106232,8 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Langford-Tracker",
-      "lastUpdated": 1796728072,
+      "lastUpdated": 1797332174,
       "relatedPermits": [
-        {
-          "relatedPermitID": "DP26-0062",
-          "relatedPermitType": "Development Permit"
-        },
         {
           "relatedPermitID": "DP24-0031",
           "relatedPermitType": "Development Permit"
@@ -106115,15 +106243,15 @@
           "relatedPermitType": "Development Permit"
         },
         {
-          "relatedPermitID": "DP24-0062",
-          "relatedPermitType": "Development Permit"
-        },
-        {
           "relatedPermitID": "DP25-0013",
           "relatedPermitType": "Development Permit"
         },
         {
           "relatedPermitID": "DP25-0034",
+          "relatedPermitType": "Development Permit"
+        },
+        {
+          "relatedPermitID": "DP26-0062",
           "relatedPermitType": "Development Permit"
         },
         {
@@ -107603,8 +107731,12 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Langford-Tracker",
-      "lastUpdated": 1790564554,
+      "lastUpdated": 1797332174,
       "relatedPermits": [
+        {
+          "relatedPermitID": "BLD26-0045",
+          "relatedPermitType": "Development Permit"
+        },
         {
           "relatedPermitID": "DP24-0042",
           "relatedPermitType": "Development Permit"
@@ -108553,21 +108685,33 @@
       "addresses": [
         "2805 Carlow Rd"
       ],
-      "status": "ACTIVE",
+      "status": "ARCHIVED",
       "purpose": "Two-storey building; CC1",
       "progressSections": [
         {
-          "taskDescription": "Application Received — Open",
+          "taskDescription": "Application Received — Issued",
           "taskType": "",
           "startDate": 1792396800,
           "endDate": 1792396800
+        },
+        {
+          "taskDescription": "Permit Issued",
+          "taskType": "",
+          "startDate": 1796889600,
+          "endDate": 1796889600
+        },
+        {
+          "taskDescription": "Completed",
+          "taskType": "",
+          "startDate": 1796889600,
+          "endDate": 1796889600
         }
       ],
       "documents": [],
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Langford-Tracker",
-      "lastUpdated": 1792396800,
+      "lastUpdated": 1797332174,
       "relatedPermits": [
         {
           "relatedPermitID": "DP25-0041",
@@ -108647,7 +108791,7 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Langford-Tracker",
-      "lastUpdated": 1796728072,
+      "lastUpdated": 1797332174,
       "relatedPermits": [
         {
           "relatedPermitID": "DP24-0031",
@@ -108655,10 +108799,6 @@
         },
         {
           "relatedPermitID": "DP24-0061",
-          "relatedPermitType": "Development Permit"
-        },
-        {
-          "relatedPermitID": "DP24-0062",
           "relatedPermitType": "Development Permit"
         },
         {
@@ -108692,7 +108832,7 @@
         "2948 Glen Lake Rd"
       ],
       "status": "ACTIVE",
-      "purpose": "Garden suite; R2",
+      "purpose": "Conversion of garage into garden suite; R2",
       "progressSections": [
         {
           "taskDescription": "Application Received — Open",
@@ -108705,7 +108845,7 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Langford-Tracker",
-      "lastUpdated": 1795776972,
+      "lastUpdated": 1797332174,
       "relatedPermits": [],
       "latitude": 48.43937327135771,
       "longitude": -123.51889605824852,
@@ -108831,7 +108971,7 @@
         "640 Strandlund Ave"
       ],
       "status": "ACTIVE",
-      "purpose": "4 unit townhouse building.; P1, R2",
+      "purpose": "4 townhouses; P1, R2",
       "progressSections": [
         {
           "taskDescription": "Application Received — Open",
@@ -108844,7 +108984,7 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Langford-Tracker",
-      "lastUpdated": 1796284800,
+      "lastUpdated": 1797332174,
       "relatedPermits": [],
       "latitude": 48.457079122677825,
       "longitude": -123.49201784239905
@@ -108926,22 +109066,14 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Langford-Tracker",
-      "lastUpdated": 1796728072,
+      "lastUpdated": 1797332174,
       "relatedPermits": [
-        {
-          "relatedPermitID": "DP26-0062",
-          "relatedPermitType": "Development Permit"
-        },
         {
           "relatedPermitID": "DP24-0031",
           "relatedPermitType": "Development Permit"
         },
         {
           "relatedPermitID": "DP24-0061",
-          "relatedPermitType": "Development Permit"
-        },
-        {
-          "relatedPermitID": "DP24-0062",
           "relatedPermitType": "Development Permit"
         },
         {
@@ -108954,6 +109086,10 @@
         },
         {
           "relatedPermitID": "DP25-0047",
+          "relatedPermitType": "Development Permit"
+        },
+        {
+          "relatedPermitID": "DP26-0062",
           "relatedPermitType": "Development Permit"
         }
       ],
@@ -109826,7 +109962,7 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Langford-Tracker",
-      "lastUpdated": 1792493758,
+      "lastUpdated": 1797332174,
       "relatedPermits": [
         {
           "relatedPermitID": "Z25-0003",
@@ -109854,6 +109990,10 @@
         },
         {
           "relatedPermitID": "Z26-0011",
+          "relatedPermitType": "Rezoning"
+        },
+        {
+          "relatedPermitID": "Z26-0014",
           "relatedPermitType": "Rezoning"
         }
       ],
@@ -109966,7 +110106,7 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Langford-Tracker",
-      "lastUpdated": 1792493758,
+      "lastUpdated": 1797332174,
       "relatedPermits": [
         {
           "relatedPermitID": "Z24-0018",
@@ -109994,6 +110134,10 @@
         },
         {
           "relatedPermitID": "Z26-0011",
+          "relatedPermitType": "Rezoning"
+        },
+        {
+          "relatedPermitID": "Z26-0014",
           "relatedPermitType": "Rezoning"
         }
       ],
@@ -110220,7 +110364,7 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Langford-Tracker",
-      "lastUpdated": 1792493758,
+      "lastUpdated": 1797332174,
       "relatedPermits": [
         {
           "relatedPermitID": "Z24-0018",
@@ -110248,6 +110392,10 @@
         },
         {
           "relatedPermitID": "Z26-0011",
+          "relatedPermitType": "Rezoning"
+        },
+        {
+          "relatedPermitID": "Z26-0014",
           "relatedPermitType": "Rezoning"
         }
       ],
@@ -110451,7 +110599,7 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Langford-Tracker",
-      "lastUpdated": 1792493758,
+      "lastUpdated": 1797332174,
       "relatedPermits": [
         {
           "relatedPermitID": "Z24-0018",
@@ -110479,6 +110627,10 @@
         },
         {
           "relatedPermitID": "Z26-0011",
+          "relatedPermitType": "Rezoning"
+        },
+        {
+          "relatedPermitID": "Z26-0014",
           "relatedPermitType": "Rezoning"
         }
       ],
@@ -110521,7 +110673,7 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Langford-Tracker",
-      "lastUpdated": 1792493758,
+      "lastUpdated": 1797332174,
       "relatedPermits": [
         {
           "relatedPermitID": "Z24-0018",
@@ -110549,6 +110701,10 @@
         },
         {
           "relatedPermitID": "Z26-0011",
+          "relatedPermitType": "Rezoning"
+        },
+        {
+          "relatedPermitID": "Z26-0014",
           "relatedPermitType": "Rezoning"
         }
       ],
@@ -110591,7 +110747,7 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Langford-Tracker",
-      "lastUpdated": 1792493758,
+      "lastUpdated": 1797332174,
       "relatedPermits": [
         {
           "relatedPermitID": "Z24-0018",
@@ -110619,6 +110775,10 @@
         },
         {
           "relatedPermitID": "Z26-0011",
+          "relatedPermitType": "Rezoning"
+        },
+        {
+          "relatedPermitID": "Z26-0014",
           "relatedPermitType": "Rezoning"
         }
       ],
@@ -110661,7 +110821,7 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Langford-Tracker",
-      "lastUpdated": 1792493758,
+      "lastUpdated": 1797332174,
       "relatedPermits": [
         {
           "relatedPermitID": "Z24-0018",
@@ -110689,6 +110849,10 @@
         },
         {
           "relatedPermitID": "Z26-0011",
+          "relatedPermitType": "Rezoning"
+        },
+        {
+          "relatedPermitID": "Z26-0014",
           "relatedPermitType": "Rezoning"
         }
       ],
@@ -110773,7 +110937,7 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Langford-Tracker",
-      "lastUpdated": 1792493758,
+      "lastUpdated": 1797332174,
       "relatedPermits": [
         {
           "relatedPermitID": "Z24-0018",
@@ -110801,6 +110965,10 @@
         },
         {
           "relatedPermitID": "Z26-0009",
+          "relatedPermitType": "Rezoning"
+        },
+        {
+          "relatedPermitID": "Z26-0014",
           "relatedPermitType": "Rezoning"
         }
       ],
@@ -110864,6 +111032,68 @@
       "relatedPermits": [],
       "latitude": 48.45638582010162,
       "longitude": -123.51768874826747
+    },
+    {
+      "primaryStreetName": "201 877 Goldstream Ave",
+      "applicant": "",
+      "cityApplicationType": "Rezoning",
+      "applicationType": "Rezoning",
+      "folderNumber": "Z26-0014",
+      "applicationDate": 1796803200,
+      "addresses": [
+        "201 877 Goldstream Ave"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Omnibus 70",
+      "progressSections": [
+        {
+          "taskDescription": "Application Received — Open",
+          "taskType": "",
+          "startDate": 1796803200,
+          "endDate": 1796803200
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Langford-Tracker",
+      "lastUpdated": 1796803200,
+      "relatedPermits": [
+        {
+          "relatedPermitID": "Z24-0018",
+          "relatedPermitType": "Rezoning"
+        },
+        {
+          "relatedPermitID": "Z25-0003",
+          "relatedPermitType": "Rezoning"
+        },
+        {
+          "relatedPermitID": "Z25-0010",
+          "relatedPermitType": "Rezoning"
+        },
+        {
+          "relatedPermitID": "Z26-0005",
+          "relatedPermitType": "Rezoning"
+        },
+        {
+          "relatedPermitID": "Z26-0006",
+          "relatedPermitType": "Rezoning"
+        },
+        {
+          "relatedPermitID": "Z26-0007",
+          "relatedPermitType": "Rezoning"
+        },
+        {
+          "relatedPermitID": "Z26-0009",
+          "relatedPermitType": "Rezoning"
+        },
+        {
+          "relatedPermitID": "Z26-0011",
+          "relatedPermitType": "Rezoning"
+        }
+      ],
+      "latitude": 48.4499165510933,
+      "longitude": -123.5045398094063
     },
     {
       "primaryStreetName": "642 Cromarty Ave",
@@ -115317,6 +115547,84 @@
           "relatedPermitDescription": "This Zoning Amendment application proposes to amend the zoning bylaw by rezoning the property from the current RM-3 designation to a site-specific Comprehensive Development (CD) zone to allow for the development of a five-storey mixed-use apartment building"
         }
       ]
+    },
+    {
+      "primaryStreetName": "2073 CEDAR HILL X RD",
+      "applicant": "N/A",
+      "cityApplicationType": "DEVELOPMENT PERMIT",
+      "applicationType": "Development Permit",
+      "folderNumber": "DP000079",
+      "applicationDate": 1797231600,
+      "addresses": [
+        "2073 CEDAR HILL X RD"
+      ],
+      "status": "ACTIVE",
+      "purpose": "This is an application is for a Commercial and Mixed-Use Development Permit to facilitate the construction of a 6-storey mixed-use residential building with 105 residential dwelling units and a commercial ground floor (See also ZON00077)",
+      "progressSections": [
+        {
+          "taskDescription": "An application for a Development Permit has been received by the District.",
+          "taskType": "*APPLICATION SUBMITTED",
+          "startDate": 1797231600,
+          "endDate": 1797231600
+        },
+        {
+          "taskDescription": "The application is under initial review by District Staff.",
+          "taskType": "*INITIAL STAFF REVIEW OF APPLICATION DOCUMENTS",
+          "startDate": 1797231600,
+          "endDate": null
+        },
+        {
+          "taskDescription": "Final application analysis has been completed by staff and the application is ready to proceed.",
+          "taskType": "*FINAL STAFF REVIEW OF APPLICATION",
+          "startDate": null,
+          "endDate": null
+        },
+        {
+          "taskDescription": "Meeting date of Advisory Design Panel and/or Advisory Planning Commission to review application.",
+          "taskType": "ADVISORY BODY MEETING",
+          "startDate": null,
+          "endDate": null
+        },
+        {
+          "taskDescription": "Meeting date of Council to consider decision on the application.",
+          "taskType": "*COUNCIL MEETING",
+          "startDate": null,
+          "endDate": null
+        },
+        {
+          "taskDescription": "File has been completed and is now closed.",
+          "taskType": "*FILE COMPLETED",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "documents": [
+        {
+          "docName": "DP Guidelines Assessment",
+          "docURL": "https://onlineservice.oakbay.ca/WebApps/OurCity/Prospero/FileDownload.aspx?fileId=90078C261214152947927819&folderId=90078C261214144112738342"
+        },
+        {
+          "docName": "Parking Study",
+          "docURL": "https://onlineservice.oakbay.ca/WebApps/OurCity/Prospero/FileDownload.aspx?fileId=90078C261214152947869302&folderId=90078C261214144112738342"
+        },
+        {
+          "docName": "Plans - Design - 2026 Dec 14",
+          "docURL": "https://onlineservice.oakbay.ca/WebApps/OurCity/Prospero/FileDownload.aspx?fileId=90078C261214152947874976&folderId=90078C261214144112738342"
+        },
+        {
+          "docName": "Plans - Landscape - 2026 Dec 14",
+          "docURL": "https://onlineservice.oakbay.ca/WebApps/OurCity/Prospero/FileDownload.aspx?fileId=90078C261214152947849402&folderId=90078C261214144112738342"
+        },
+        {
+          "docName": "Tree Management Plan",
+          "docURL": "https://onlineservice.oakbay.ca/WebApps/OurCity/Prospero/FileDownload.aspx?fileId=90078C261214152947924639&folderId=90078C261214144112738342"
+        }
+      ],
+      "city": "Oak Bay",
+      "lastUpdated": 1797231600,
+      "relatedPermits": [],
+      "major": true,
+      "storeys": 6
     },
     {
       "primaryStreetName": "1742 ELGIN RD",
@@ -120059,6 +120367,100 @@
       "city": "Oak Bay",
       "lastUpdated": 1795690316,
       "relatedPermits": []
+    },
+    {
+      "primaryStreetName": "2073 CEDAR HILL X RD",
+      "applicant": "URBAN CORE VENTURES",
+      "cityApplicationType": "ZONING BYLAW AMENDMENT",
+      "applicationType": "Rezoning",
+      "folderNumber": "ZON00077",
+      "applicationDate": 1797231600,
+      "addresses": [
+        "2073 CEDAR HILL X RD"
+      ],
+      "status": "ACTIVE",
+      "purpose": "This is an application for a zoning bylaw amendment to rezone the subject property from R-4 Residential to a site-specific Comprehensive Development (CD) Zone from facilitate the construction of a 6-storey mixed-use residential building with 105 residential dwelling units and a commercial ground floor. (see also DP000079)",
+      "progressSections": [
+        {
+          "taskDescription": "An application for a Zoning Bylaw Amendment has been received by the District.",
+          "taskType": "*APPLICATION SUBMITTED",
+          "startDate": 1797231600,
+          "endDate": 1797231600
+        },
+        {
+          "taskDescription": "The application is under review by District Staff.",
+          "taskType": "*INITIAL STAFF REVIEW OF APPLICATION DOCUMENTS",
+          "startDate": 1797231600,
+          "endDate": null
+        },
+        {
+          "taskDescription": "Final application analysis has been completed by staff and the application is ready to proceed.",
+          "taskType": "*FINAL STAFF REVIEW OF APPLICATION",
+          "startDate": null,
+          "endDate": null
+        },
+        {
+          "taskDescription": "Meeting date of the Advisory Planning Commission to review the application.",
+          "taskType": "*ADVISORY PLANNING COMMISSION MEETING",
+          "startDate": null,
+          "endDate": null
+        },
+        {
+          "taskDescription": "Meeting date of council for initial consideration of the application of whether to direct staff to proceed with notification.",
+          "taskType": "*COUNCIL MEETING",
+          "startDate": null,
+          "endDate": null
+        },
+        {
+          "taskDescription": "Meeting date for Council to consider readings of the bylaw.",
+          "taskType": "*COUNCIL - READINGS",
+          "startDate": null,
+          "endDate": null
+        },
+        {
+          "taskDescription": "Meeting of Council to adopt the bylaw.",
+          "taskType": "COUNCIL - FINAL ADOPTION",
+          "startDate": null,
+          "endDate": null
+        },
+        {
+          "taskDescription": "File has been completed and is now closed.",
+          "taskType": "FILE COMPLETED",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "documents": [
+        {
+          "docName": "Parking Study",
+          "docURL": "https://onlineservice.oakbay.ca/WebApps/OurCity/Prospero/FileDownload.aspx?fileId=90078C261214152933755490&folderId=90078C261214143539659483"
+        },
+        {
+          "docName": "Plans - Design 2026 Dec 14",
+          "docURL": "https://onlineservice.oakbay.ca/WebApps/OurCity/Prospero/FileDownload.aspx?fileId=90078C261214152933758977&folderId=90078C261214143539659483"
+        },
+        {
+          "docName": "Plans - Landscape",
+          "docURL": "https://onlineservice.oakbay.ca/WebApps/OurCity/Prospero/FileDownload.aspx?fileId=90078C261214152933723574&folderId=90078C261214143539659483"
+        },
+        {
+          "docName": "Site Servicing Plan",
+          "docURL": "https://onlineservice.oakbay.ca/WebApps/OurCity/Prospero/FileDownload.aspx?fileId=90078C261214152933822267&folderId=90078C261214143539659483"
+        },
+        {
+          "docName": "Traffic Impact Assessment",
+          "docURL": "https://onlineservice.oakbay.ca/WebApps/OurCity/Prospero/FileDownload.aspx?fileId=90078C261214152933850428&folderId=90078C261214143539659483"
+        },
+        {
+          "docName": "Tree Management Plan",
+          "docURL": "https://onlineservice.oakbay.ca/WebApps/OurCity/Prospero/FileDownload.aspx?fileId=90078C261214152933866199&folderId=90078C261214143539659483"
+        }
+      ],
+      "city": "Oak Bay",
+      "lastUpdated": 1797231600,
+      "relatedPermits": [],
+      "major": true,
+      "storeys": 6
     },
     {
       "primaryStreetName": "14351 Burrows Rd Unit 130",
@@ -132148,12 +132550,6 @@
       "purpose": "TO AMEND DPR00963 TO REDUCE U/G PKG BY 1 FLOOR AND SWITCH FROM STRATA CONDOMINIUM TO MARKET RENTAL HOUSING",
       "progressSections": [
         {
-          "taskDescription": "Date when application is received",
-          "taskType": "APPLICATION RECEIVED",
-          "startDate": 1774854000,
-          "endDate": 1774854000
-        },
-        {
           "taskDescription": "Application submission review for completeness",
           "taskType": "APPLICATION REVIEW BY DISTRICT",
           "startDate": 1774940400,
@@ -132205,6 +132601,18 @@
           "taskDescription": "Council meeting scheduled to review application.  Agenda can be viewed at www.saanich.ca/agendas",
           "taskType": "COUNCIL MEETING",
           "startDate": 1796626800,
+          "endDate": 1797231600
+        },
+        {
+          "taskDescription": "District departments require further information, revisions, or documentation from applicant",
+          "taskType": "APPLICANT TO PROVIDE ADDITIONAL INFORMATION",
+          "startDate": 1797231600,
+          "endDate": null
+        },
+        {
+          "taskDescription": "Council meeting scheduled to review application.  Agenda can be viewed at www.saanich.ca/agendas",
+          "taskType": "COUNCIL MEETING",
+          "startDate": null,
           "endDate": null
         }
       ],
@@ -132223,7 +132631,7 @@
         }
       ],
       "city": "Saanich",
-      "lastUpdated": 1795776725,
+      "lastUpdated": 1797331937,
       "relatedPermits": [
         {
           "relatedPermitID": "PLM26597",
@@ -133763,6 +134171,113 @@
       "city": "Saanich",
       "lastUpdated": 1796986325,
       "relatedPermits": []
+    },
+    {
+      "primaryStreetName": "4464 MARKHAM ST",
+      "applicant": "UVIC PROPERTIES",
+      "cityApplicationType": "DEVELOPMENT PERMIT AMENDMENT",
+      "applicationType": "Development Permit",
+      "folderNumber": "DPA01127",
+      "applicationDate": 1797231600,
+      "addresses": [
+        "4464 MARKHAM ST"
+      ],
+      "status": "ACTIVE",
+      "purpose": "TO AMEND DPR00-00029 AND DPA00954 TO BUILD A NEW INSTITUTIONAL BUILDING.",
+      "progressSections": [
+        {
+          "taskDescription": "Date when application is received",
+          "taskType": "APPLICATION RECEIVED",
+          "startDate": 1796886000,
+          "endDate": 1797231600
+        },
+        {
+          "taskDescription": "Application submission review for completeness",
+          "taskType": "APPLICATION REVIEW BY DISTRICT",
+          "startDate": 1797231600,
+          "endDate": 1797231600
+        },
+        {
+          "taskDescription": "File Manager review of application for completeness",
+          "taskType": "FILE MANAGER INTAKE",
+          "startDate": 1797231600,
+          "endDate": null
+        },
+        {
+          "taskDescription": "Application circulated internally to District Departments and to external agencies for review and comment",
+          "taskType": "INTERNAL REFERRALS",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "documents": [],
+      "city": "Saanich",
+      "lastUpdated": 1797231600,
+      "relatedPermits": [
+        {
+          "relatedPermitID": "DPR01138",
+          "relatedPermitType": "DEVELOPMENT PERMIT",
+          "relatedPermitApplicationDate": 1797235200,
+          "relatedPermitStatus": "ACTIVE",
+          "relatedPermitDescription": "**STORMWATER** DP TO BUILD A NEW INSTITUTIONAL BUILDING"
+        },
+        {
+          "relatedPermitID": "DPA01116",
+          "relatedPermitType": "DEVELOPMENT PERMIT AMENDMENT",
+          "relatedPermitApplicationDate": 1778140800,
+          "relatedPermitStatus": "ARCHIVED",
+          "relatedPermitDescription": "TO AMEND DPA01042  (WHICH AMENDED ORIGINAL DPR00-00029) FOR EXTERIOR SIGNAGE."
+        },
+        {
+          "relatedPermitID": "PLM26318",
+          "relatedPermitType": "PLUMBING PERMIT",
+          "relatedPermitApplicationDate": 1764662400,
+          "relatedPermitStatus": "ARCHIVED",
+          "relatedPermitDescription": "COMMERCIAL - INSTALL FIRE PROTECTION SPRINKLER SYSTEM"
+        },
+        {
+          "relatedPermitID": "PLM26148",
+          "relatedPermitType": "PLUMBING PERMIT",
+          "relatedPermitApplicationDate": 1753862400,
+          "relatedPermitStatus": "ARCHIVED",
+          "relatedPermitDescription": "BACKFLOW PREVENTER FOR TWO STOREY WAREHOUSE WITH OFFICE SPACE"
+        },
+        {
+          "relatedPermitID": "PLM26147",
+          "relatedPermitType": "PLUMBING PERMIT",
+          "relatedPermitApplicationDate": 1753862400,
+          "relatedPermitStatus": "ARCHIVED",
+          "relatedPermitDescription": "FIXTURES AND CONNECTIONS FOR TWO STOREY WAREHOUSE WITH OFFICE SPACE"
+        },
+        {
+          "relatedPermitID": "TRP22222",
+          "relatedPermitType": "TREE PERMIT",
+          "relatedPermitApplicationDate": 1744099200,
+          "relatedPermitStatus": "ARCHIVED",
+          "relatedPermitDescription": "Tree Permit in Support of BLC07008, and BLC06988 for work approved under DPA00954\n\nFor the removal of 5 trees protected by Saanich Tree Protection Bylaw No.9272, and working within the protected root zone of other trees on site.\n\n- Tree Permit amended on May 21, 2025 to include the removal of two additional trees for a total of 7 tree removals."
+        },
+        {
+          "relatedPermitID": "BLC07008",
+          "relatedPermitType": "COMMERCIAL PERMIT",
+          "relatedPermitApplicationDate": 1738656000,
+          "relatedPermitStatus": "ARCHIVED",
+          "relatedPermitDescription": "LOCK BLOCK RETAINING WALL"
+        },
+        {
+          "relatedPermitID": "BLC06988",
+          "relatedPermitType": "COMMERCIAL PERMIT",
+          "relatedPermitApplicationDate": 1732262400,
+          "relatedPermitStatus": "ARCHIVED",
+          "relatedPermitDescription": "TWO STOREY WAREHOUSE WITH OFFICE SPACE - 4480 MARKHAM"
+        },
+        {
+          "relatedPermitID": "DPA01042",
+          "relatedPermitType": "DEVELOPMENT PERMIT AMENDMENT",
+          "relatedPermitApplicationDate": 1707465600,
+          "relatedPermitStatus": "ARCHIVED",
+          "relatedPermitDescription": "TO AMEND DPA00954 (WHICH AMENDED ORIGINAL DPR00-00029) FOR EXTERIOR CHANGES TO THE FACADE"
+        }
+      ]
     },
     {
       "primaryStreetName": "640 BEAVER LAKE RD",
@@ -145040,7 +145555,7 @@
         }
       ],
       "city": "Saanich",
-      "lastUpdated": 1780570377,
+      "lastUpdated": 1797331937,
       "relatedPermits": [
         {
           "relatedPermitID": "REZ00794",
@@ -145053,7 +145568,7 @@
           "relatedPermitID": "DPR01087",
           "relatedPermitType": "DEVELOPMENT PERMIT",
           "relatedPermitApplicationDate": 1746432000,
-          "relatedPermitStatus": "ACTIVE",
+          "relatedPermitStatus": "ARCHIVED",
           "relatedPermitDescription": "TO REZONE FROM RS-8 TO RA-11 TO CONSTRUCT A SIX STOREY 132 UNIT RENTAL BUILDING WITH TWO LEVELS OF UNDERGROUND PARKING"
         }
       ],
@@ -147611,6 +148126,18 @@
           "taskDescription": "Council meeting scheduled to review application.  Agenda can be viewed at www.saanich.ca/agendas",
           "taskType": "COUNCIL MEETING",
           "startDate": 1796626800,
+          "endDate": 1797231600
+        },
+        {
+          "taskDescription": "District departments require further information, revisions, or documentation from applicant",
+          "taskType": "APPLICANT TO PROVIDE ADDITIONAL INFORMATION",
+          "startDate": 1797231600,
+          "endDate": null
+        },
+        {
+          "taskDescription": "Council meeting scheduled to review application.  Agenda can be viewed at www.saanich.ca/agendas",
+          "taskType": "COUNCIL MEETING",
+          "startDate": null,
           "endDate": null
         }
       ],
@@ -147629,7 +148156,7 @@
         }
       ],
       "city": "Saanich",
-      "lastUpdated": 1795776725,
+      "lastUpdated": 1797331937,
       "relatedPermits": []
     },
     {
@@ -147860,6 +148387,18 @@
           "taskDescription": "Council meeting scheduled to review application.  Agenda can be viewed at www.saanich.ca/agendas",
           "taskType": "COUNCIL MEETING",
           "startDate": 1796626800,
+          "endDate": 1797231600
+        },
+        {
+          "taskDescription": "District departments require further information, revisions, or documentation from applicant",
+          "taskType": "APPLICANT TO PROVIDE ADDITIONAL INFORMATION",
+          "startDate": 1797231600,
+          "endDate": null
+        },
+        {
+          "taskDescription": "Council meeting scheduled to review application.  Agenda can be viewed at www.saanich.ca/agendas",
+          "taskType": "COUNCIL MEETING",
+          "startDate": null,
           "endDate": null
         }
       ],
@@ -147882,7 +148421,7 @@
         }
       ],
       "city": "Saanich",
-      "lastUpdated": 1795258329,
+      "lastUpdated": 1797331937,
       "relatedPermits": [
         {
           "relatedPermitID": "DPR01119",
@@ -148589,6 +149128,12 @@
           "taskDescription": "Application circulated internally to District Departments and to external agencies for review and comment",
           "taskType": "REFERRALS",
           "startDate": 1792738800,
+          "endDate": 1797231600
+        },
+        {
+          "taskDescription": "Review of referrals by File Manager",
+          "taskType": "REFERRALS REVIEW",
+          "startDate": 1797231600,
           "endDate": null
         }
       ],
@@ -148607,7 +149152,7 @@
         }
       ],
       "city": "Saanich",
-      "lastUpdated": 1793789693,
+      "lastUpdated": 1797331937,
       "relatedPermits": [
         {
           "relatedPermitID": "REZ00815",
@@ -149711,12 +150256,12 @@
           "taskDescription": "Application circulated internally to District Departments and to external agencies for review and comment",
           "taskType": "REFERRALS",
           "startDate": 1792998000,
-          "endDate": null
+          "endDate": 1797231600
         },
         {
-          "taskDescription": "Application circulated internally to District Departments and to external agencies for review and comment",
-          "taskType": "REFERRALS",
-          "startDate": null,
+          "taskDescription": "Review of referrals by File Manager",
+          "taskType": "REFERRALS REVIEW",
+          "startDate": 1797231600,
           "endDate": null
         }
       ],
@@ -149735,7 +150280,7 @@
         }
       ],
       "city": "Saanich",
-      "lastUpdated": 1795603913,
+      "lastUpdated": 1797331937,
       "relatedPermits": [
         {
           "relatedPermitID": "REZ00822",
@@ -150138,6 +150683,113 @@
           "relatedPermitApplicationDate": 1796716800,
           "relatedPermitStatus": "ACTIVE",
           "relatedPermitDescription": "TO REZONE FROM A RS-6 TO RM-7 TO CONSTRUCT 12 UNIT TOWNHOMES WITH VARIANCES"
+        }
+      ]
+    },
+    {
+      "primaryStreetName": "4464 MARKHAM ST",
+      "applicant": "UVIC PROPERTIES",
+      "cityApplicationType": "DEVELOPMENT PERMIT",
+      "applicationType": "Development Permit",
+      "folderNumber": "DPR01138",
+      "applicationDate": 1797231600,
+      "addresses": [
+        "4464 MARKHAM ST"
+      ],
+      "status": "ACTIVE",
+      "purpose": "**STORMWATER** DP TO BUILD A NEW INSTITUTIONAL BUILDING",
+      "progressSections": [
+        {
+          "taskDescription": "Date when application is received",
+          "taskType": "APPLICATION RECEIVED",
+          "startDate": 1796886000,
+          "endDate": 1797231600
+        },
+        {
+          "taskDescription": "Application submission review for completeness",
+          "taskType": "APPLICATION REVIEW BY DISTRICT",
+          "startDate": 1797231600,
+          "endDate": 1797231600
+        },
+        {
+          "taskDescription": "File Manager review of application for completeness",
+          "taskType": "FILE MANAGER INTAKE",
+          "startDate": 1797231600,
+          "endDate": null
+        },
+        {
+          "taskDescription": "Application circulated internally to District Departments and to external agencies for review and comment",
+          "taskType": "REFERRALS",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "documents": [],
+      "city": "Saanich",
+      "lastUpdated": 1797231600,
+      "relatedPermits": [
+        {
+          "relatedPermitID": "DPA01127",
+          "relatedPermitType": "DEVELOPMENT PERMIT AMENDMENT",
+          "relatedPermitApplicationDate": 1797235200,
+          "relatedPermitStatus": "ACTIVE",
+          "relatedPermitDescription": "TO AMEND DPR00-00029 AND DPA00954 TO BUILD A NEW INSTITUTIONAL BUILDING."
+        },
+        {
+          "relatedPermitID": "DPA01116",
+          "relatedPermitType": "DEVELOPMENT PERMIT AMENDMENT",
+          "relatedPermitApplicationDate": 1778140800,
+          "relatedPermitStatus": "ARCHIVED",
+          "relatedPermitDescription": "TO AMEND DPA01042  (WHICH AMENDED ORIGINAL DPR00-00029) FOR EXTERIOR SIGNAGE."
+        },
+        {
+          "relatedPermitID": "PLM26318",
+          "relatedPermitType": "PLUMBING PERMIT",
+          "relatedPermitApplicationDate": 1764662400,
+          "relatedPermitStatus": "ARCHIVED",
+          "relatedPermitDescription": "COMMERCIAL - INSTALL FIRE PROTECTION SPRINKLER SYSTEM"
+        },
+        {
+          "relatedPermitID": "PLM26148",
+          "relatedPermitType": "PLUMBING PERMIT",
+          "relatedPermitApplicationDate": 1753862400,
+          "relatedPermitStatus": "ARCHIVED",
+          "relatedPermitDescription": "BACKFLOW PREVENTER FOR TWO STOREY WAREHOUSE WITH OFFICE SPACE"
+        },
+        {
+          "relatedPermitID": "PLM26147",
+          "relatedPermitType": "PLUMBING PERMIT",
+          "relatedPermitApplicationDate": 1753862400,
+          "relatedPermitStatus": "ARCHIVED",
+          "relatedPermitDescription": "FIXTURES AND CONNECTIONS FOR TWO STOREY WAREHOUSE WITH OFFICE SPACE"
+        },
+        {
+          "relatedPermitID": "TRP22222",
+          "relatedPermitType": "TREE PERMIT",
+          "relatedPermitApplicationDate": 1744099200,
+          "relatedPermitStatus": "ARCHIVED",
+          "relatedPermitDescription": "Tree Permit in Support of BLC07008, and BLC06988 for work approved under DPA00954\n\nFor the removal of 5 trees protected by Saanich Tree Protection Bylaw No.9272, and working within the protected root zone of other trees on site.\n\n- Tree Permit amended on May 21, 2025 to include the removal of two additional trees for a total of 7 tree removals."
+        },
+        {
+          "relatedPermitID": "BLC07008",
+          "relatedPermitType": "COMMERCIAL PERMIT",
+          "relatedPermitApplicationDate": 1738656000,
+          "relatedPermitStatus": "ARCHIVED",
+          "relatedPermitDescription": "LOCK BLOCK RETAINING WALL"
+        },
+        {
+          "relatedPermitID": "BLC06988",
+          "relatedPermitType": "COMMERCIAL PERMIT",
+          "relatedPermitApplicationDate": 1732262400,
+          "relatedPermitStatus": "ARCHIVED",
+          "relatedPermitDescription": "TWO STOREY WAREHOUSE WITH OFFICE SPACE - 4480 MARKHAM"
+        },
+        {
+          "relatedPermitID": "DPA01042",
+          "relatedPermitType": "DEVELOPMENT PERMIT AMENDMENT",
+          "relatedPermitApplicationDate": 1707465600,
+          "relatedPermitStatus": "ARCHIVED",
+          "relatedPermitDescription": "TO AMEND DPA00954 (WHICH AMENDED ORIGINAL DPR00-00029) FOR EXTERIOR CHANGES TO THE FACADE"
         }
       ]
     },
@@ -157440,7 +158092,7 @@
       ],
       "documents": [],
       "city": "Saanich",
-      "lastUpdated": 1780570377,
+      "lastUpdated": 1797331937,
       "relatedPermits": [
         {
           "relatedPermitID": "DPR01088",
@@ -157453,7 +158105,7 @@
           "relatedPermitID": "DPR01087",
           "relatedPermitType": "DEVELOPMENT PERMIT",
           "relatedPermitApplicationDate": 1746432000,
-          "relatedPermitStatus": "ACTIVE",
+          "relatedPermitStatus": "ARCHIVED",
           "relatedPermitDescription": "TO REZONE FROM RS-8 TO RA-11 TO CONSTRUCT A SIX STOREY 132 UNIT RENTAL BUILDING WITH TWO LEVELS OF UNDERGROUND PARKING"
         }
       ],
@@ -159110,6 +159762,12 @@
           "taskDescription": "Review of referrals by File Manager",
           "taskType": "REFERRALS REVIEW",
           "startDate": 1793775600,
+          "endDate": 1797231600
+        },
+        {
+          "taskDescription": "District departments require further information, revisions, or documentation from applicant",
+          "taskType": "APPLICANT TO PROVIDE ADDITIONAL INFORMATION",
+          "startDate": 1797231600,
           "endDate": null
         }
       ],
@@ -159120,7 +159778,7 @@
         }
       ],
       "city": "Saanich",
-      "lastUpdated": 1793875976,
+      "lastUpdated": 1797331937,
       "relatedPermits": []
     },
     {
@@ -159449,24 +160107,12 @@
         {
           "docName": "SS_LTC-2026_08-10_PLDVP20250460_JNowell_EMl_R.pdf",
           "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS_LTC-2026_08-10_PLDVP20250460_JNowell_EMl_R.pdf"
-        },
-        {
-          "docName": "SS-LTC-2026-06-22_434BakerRd_DP_DVP_RationaleUpd.pdf",
-          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/5.%20Other%20Information/SS-LTC-2026-06-22_434BakerRd_DP_DVP_RationaleUpd.pdf"
-        },
-        {
-          "docName": "SS-LTC-2026-06-22_434BakerRd_DP_DVP_SitePlnUpd.pdf",
-          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/5.%20Other%20Information/SS-LTC-2026-06-22_434BakerRd_DP_DVP_SitePlnUpd.pdf"
-        },
-        {
-          "docName": "SS-LTC-2026-06-22_434BakerRd_DP_DVP_TechReportUpd.pdf",
-          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/5.%20Other%20Information/SS-LTC-2026-06-22_434BakerRd_DP_DVP_TechReportUpd.pdf"
         }
       ],
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Salt Spring",
-      "lastUpdated": 1796900200,
+      "lastUpdated": 1797332141,
       "relatedPermits": []
     },
     {
@@ -214726,17 +215372,17 @@
       "approvalStatus": "Approved"
     },
     {
-      "primaryStreetName": "5965 ORMIDALE STREET",
+      "primaryStreetName": "5967 ORMIDALE STREET",
       "applicant": "Merry Gao DBA: Yan Building Design Studio Ltd.",
       "cityApplicationType": "New Building",
       "applicationType": "Building Permit",
       "folderNumber": "BP-2025-03263",
       "applicationDate": 1753084800,
       "addresses": [
-        "5965 ORMIDALE STREET"
+        "5967 ORMIDALE STREET"
       ],
       "status": "ACTIVE",
-      "purpose": "Low Density Housing - New Building - To construct a Multiple Dwelling \"Multiplex\" with a three-storey two-unit front building with two parking spaces having vehicular access from the lane. \n\n1. Mechanical unit proposed – Exterior component located in front and rear yard, interior component located in mechanical closet\n2. HRV unit proposed - located in mechanical closet\n3. Schedule B: Dr.Ning (Alex) Liu P.Eng (778-323-2555) Structural & Geotechnical\n4. HPO: Residential Builder - PBW Development Ltd.\n\nNote: This is a 3-storey building pursuant to the Zoning and Development By-Law\n\nNote: The entire building to be sprinklered to NFPA 13D \n\nAddress Information:\nBuilding 1 (Front/East)\n#1-5969 Ormidale St - One Dwelling Unit (1st - 3rd Level)\n#2-5969 Ormidale St - One Dwelling Unit (1st - 3rd Level)\n\nAddress and suite numbers assigned as per approved plans for Fire and Emergency response. The address numbers are to be posted on the building to be visible from the street and the suite numbers are to be posted at the suite entries in accordance with the Building By-law prior to final inspection.\n\n***This permit is issued under the VBBL 2019, with updated energy requirements as per bylaw # 12997 effective Jan 01, 2022.**\nProject Value: $1,060,000.00\nProperty Use: Dwelling Uses\nSpecific Use: Multiple Dwelling\nPermit Category: New Build - Low Density Housing\nNeighbourhood: Killarney\nContractor: PBW Contracting",
+      "purpose": "Low Density Housing - New Building - To construct a Multiple Dwelling \"Multiplex\" with a three-storey two-unit front building with two parking spaces having vehicular access from the lane. \n\n1. Mechanical unit proposed – Exterior component located in front and rear yard, interior component located in mechanical closet\n2. HRV unit proposed - located in mechanical closet\n3. Schedule B: Dr.Ning (Alex) Liu P.Eng (778-323-2555) Structural & Geotechnical\n4. HPO: Residential Builder - PBW Development Ltd.\n\nNote: This is a 3-storey building pursuant to the Zoning and Development By-Law\n\nNote: The entire building to be sprinklered to 2 x NFPA 13D \n\nAddress Information:\nBuilding 1 (Front/East)\n#1-5967 Ormidale St - One Dwelling Unit (1st - 3rd Level)\n#2-5967 Ormidale St - One Dwelling Unit (1st - 3rd Level)\n\nAddress and suite numbers assigned as per approved plans for Fire and Emergency response. The address numbers are to be posted on the building to be visible from the street and the suite numbers are to be posted at the suite entries in accordance with the Building By-law prior to final inspection.\n\n***This permit is issued under the VBBL 2019, with updated energy requirements as per bylaw # 12997 effective Jan 01, 2022.**\nProject Value: $1,060,000.00\nProperty Use: Dwelling Uses\nSpecific Use: Multiple Dwelling\nPermit Category: New Build - Low Density Housing\nNeighbourhood: Killarney\nContractor: PBW Contracting",
       "progressSections": [
         {
           "taskDescription": "Application Created",
@@ -214755,26 +215401,26 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Vancouver",
-      "lastUpdated": 1797159448,
+      "lastUpdated": 1797332194,
       "relatedPermits": [],
       "projectValue": 1060000,
-      "latitude": 49.22977,
+      "latitude": 49.229762,
       "longitude": -123.025088,
       "approvalStatus": "Approved",
       "storeys": 3
     },
     {
-      "primaryStreetName": "5967 ORMIDALE STREET",
+      "primaryStreetName": "5969 ORMIDALE STREET",
       "applicant": "Merry Gao DBA: Yan Building Design Studio Ltd.",
       "cityApplicationType": "New Building",
       "applicationType": "Building Permit",
       "folderNumber": "BP-2025-03264",
       "applicationDate": 1753084800,
       "addresses": [
-        "5967 ORMIDALE STREET"
+        "5969 ORMIDALE STREET"
       ],
       "status": "ACTIVE",
-      "purpose": "Low Density Housing - New Building - To construct a Multiple Dwelling \"Multiplex\" with a two-storey two-unit rear building with two parking spaces having vehicular access from the lane. \n\n1. Mechanical unit proposed – Exterior component located in front and rear yard, interior component located in mechanical closet\n2. HRV unit proposed - located in mechanical closet\n3. Schedule B: Dr.Ning (Alex) Liu P.Eng (778-323-2555) Structural & Geotechnical\n4. HPO: Residential Builder - PBW Development Ltd.\n\nNote: This is a 2-storey building pursuant to the Zoning and Development By-Law\n\nNote: The entire building to be sprinklered to NFPA 13D \n\nAddress Information:\nBuilding 2 (Rear/West)\n#1-5971 Ormidale St - One Dwelling Unit (1st - 2nd Level)\n#2-5971 Ormidale St - One Dwelling Unit (1st - 2nd Level)\n\nAddress and suite numbers assigned as per approved plans for Fire and Emergency response. The address numbers are to be posted on the building to be visible from the street and the suite numbers are to be posted at the suite entries in accordance with the Building By-law prior to final inspection.\n\n***This permit is issued under the VBBL 2019, with updated energy requirements as per bylaw # 12997 effective Jan 01, 2022.**\nProject Value: $1,060,000.00\nProperty Use: Dwelling Uses\nSpecific Use: Multiple Dwelling\nPermit Category: New Build - Low Density Housing\nNeighbourhood: Killarney\nContractor: PBW Contracting",
+      "purpose": "Low Density Housing - New Building - To construct a Multiple Dwelling \"Multiplex\" with a two-storey two-unit rear building with two parking spaces having vehicular access from the lane. \n\n1. Mechanical unit proposed – Exterior component located in front and rear yard, interior component located in mechanical closet\n2. HRV unit proposed - located in mechanical closet\n3. Schedule B: Dr.Ning (Alex) Liu P.Eng (778-323-2555) Structural & Geotechnical\n4. HPO: Residential Builder - PBW Development Ltd.\n\nNote: This is a 2-storey building pursuant to the Zoning and Development By-Law\n\nNote: The entire building to be sprinklered to 2 x NFPA 13D \n\nAddress Information:\nBuilding 2 (Rear/West)\n#1-5969 Ormidale St - One Dwelling Unit (1st - 2nd Level)\n#2-5969 Ormidale St - One Dwelling Unit (1st - 2nd Level)\n\nAddress and suite numbers assigned as per approved plans for Fire and Emergency response. The address numbers are to be posted on the building to be visible from the street and the suite numbers are to be posted at the suite entries in accordance with the Building By-law prior to final inspection.\n\n***This permit is issued under the VBBL 2019, with updated energy requirements as per bylaw # 12997 effective Jan 01, 2022.**\nProject Value: $1,060,000.00\nProperty Use: Dwelling Uses\nSpecific Use: Multiple Dwelling\nPermit Category: New Build - Low Density Housing\nNeighbourhood: Killarney\nContractor: PBW Contracting",
       "progressSections": [
         {
           "taskDescription": "Application Created",
@@ -214793,11 +215439,16 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Vancouver",
-      "lastUpdated": 1797159448,
-      "relatedPermits": [],
+      "lastUpdated": 1797332194,
+      "relatedPermits": [
+        {
+          "relatedPermitID": "BP-2025-03701",
+          "relatedPermitType": "Demolition"
+        }
+      ],
       "projectValue": 1060000,
-      "latitude": 49.229762,
-      "longitude": -123.025088,
+      "latitude": 49.229739,
+      "longitude": -123.025529,
       "approvalStatus": "Approved",
       "storeys": 2
     },
@@ -217476,7 +218127,7 @@
         "3448 CORNETT ROAD"
       ],
       "status": "ACTIVE",
-      "purpose": "Certified Professional Program - New Building - To construct a 3 storey Data Center (Group F2) located at 3448 Cornett Road. \n\nThis is a CP Process Permit and the applicant is Naki Ocran, P.Eng, CP.\n\n***REVIEWED UNDER VBBL 2019****\n\nSTAGED CONSTRUCTION\nStage 1: Excavation & Foundation to Grade- 2026-07-30\nRefer to related alternative solutions:\nAL-2026-00004 & AL-2026-00005\n\nStage 2: Full Construction - UNDER REVIEW\nProject Value: $75,000,000.00\nProperty Use: Transportation and Storage Uses\nSpecific Use: Bulk Data Storage\nNeighbourhood: Renfrew-Collingwood",
+      "purpose": "Certified Professional Program - New Building - To construct a 3 storey Data Center (Group F2) located at 3448 Cornett Road. \n\nThis is a CP Process Permit and the applicant is Naki Ocran, P.Eng, CP.\n\n***REVIEWED UNDER VBBL 2019****\n\nSTAGED CONSTRUCTION\nStage 1: Excavation & Foundation to Grade- 2026-07-30\nRefer to related alternative solutions:\nAL-2026-00004 & AL-2026-00005\n\nStage 2: Full Construction - 2026-12-11\nProject Value: $75,000,000.00\nProperty Use: Transportation and Storage Uses\nSpecific Use: Bulk Data Storage\nNeighbourhood: Renfrew-Collingwood",
       "progressSections": [
         {
           "taskDescription": "Application Created",
@@ -217495,7 +218146,7 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Vancouver",
-      "lastUpdated": 1793876248,
+      "lastUpdated": 1797332194,
       "relatedPermits": [
         {
           "relatedPermitID": "BP-2026-01660",
@@ -218062,8 +218713,13 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Vancouver",
-      "lastUpdated": 1797073105,
-      "relatedPermits": [],
+      "lastUpdated": 1797332194,
+      "relatedPermits": [
+        {
+          "relatedPermitID": "BP-2025-03264",
+          "relatedPermitType": "Building Permit"
+        }
+      ],
       "projectValue": 40000,
       "latitude": 49.229739,
       "longitude": -123.025529,
@@ -232860,7 +233516,7 @@
         "1601 COLUMBIA STREET"
       ],
       "status": "ACTIVE",
-      "purpose": "Certified Professional Program - New Building - To construct a new 5-storey Elementary School (group A2) of Encapsulated Mass Timber Construction (EMTC) with a rooftop play area on the fifth storey with a total floor area is approximately 5,500sm accommodating 4 Kindergartens and 22 classrooms, a gymnasium and three multipurpose rooms for Child Care Facility. Flood Construction Level is 4.8m. \n\nThis is a CP Process Permit, and the applicant is Marc Aguanno, P. Eng., CP.\n\n***REVIEWED UNDER VBBL 2025 WITH AMENDMENTS EFFECTIVE ON FEB 03, 2026*** \n\nSTAGED CONSTRUCTION\nSTAGE 1: Piling and Excavation (Sep 27/26, A. Min)\n\nSTAGE 2: Full Construction (IN PROCESS)\nProject Value: $59,000,000.00\nProperty Use: Institutional Uses\nSpecific Use: School - Elementary or Secondary\nNeighbourhood: Mount Pleasant\nContractor: Kinetic Construction Ltd",
+      "purpose": "Certified Professional Program - New Building - To construct a new 5-storey Elementary School (group A2) of Encapsulated Mass Timber Construction (EMTC) with a rooftop play area on the fifth storey with a total floor area is approximately 5,500sm accommodating 4 Kindergartens and 22 classrooms, a gymnasium and three multipurpose rooms for Child Care Facility. Flood Construction Level is 4.8m. \n\nThis is a CP Process Permit, and the applicant is Marc Aguanno, P. Eng., CP.\n\n***REVIEWED UNDER VBBL 2025 WITH AMENDMENTS EFFECTIVE ON FEB 03, 2026*** \n\nSTAGED CONSTRUCTION\nSTAGE 1: Piling and Excavation (Sep 27/26, A. Min)\n\nSTAGE 2: Full Construction (IN PROCESS)\n\nBuilding Review Branch Notes:\n- The south storage space behind garbage area should not be enclosed at anytime without a permit. \n- Service rooms must not be used for storage, and signs stating this must be posted in each room.\nProject Value: $59,000,000.00\nProperty Use: Institutional Uses\nSpecific Use: School - Elementary or Secondary\nNeighbourhood: Mount Pleasant\nContractor: Kinetic Construction Ltd",
       "progressSections": [
         {
           "taskDescription": "Application Created",
@@ -232879,7 +233535,7 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Vancouver",
-      "lastUpdated": 1794049014,
+      "lastUpdated": 1797332194,
       "relatedPermits": [],
       "projectValue": 59000000,
       "latitude": 49.271556,
@@ -233360,6 +234016,94 @@
       "projectValue": 480000,
       "latitude": 49.248854,
       "longitude": -123.109487,
+      "minor": true,
+      "approvalStatus": "Approved",
+      "storeys": 2
+    },
+    {
+      "primaryStreetName": "3608 E PENDER STREET",
+      "applicant": "Amardeep Dhillon DBA: space smart home design ltd.",
+      "cityApplicationType": "New Building",
+      "applicationType": "Building Permit",
+      "folderNumber": "BP-2026-01371",
+      "applicationDate": 1777017600,
+      "addresses": [
+        "3608 E PENDER STREET"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Low Density Housing - New Building - To construct a Multiple Dwelling “Multiplex” with a two-storey plus basement two-unit front building with three carport parking spaces, having vehicular access from the lane. \n\n1. Mechanical unit proposed – Exterior components located in the front yard and courtyard; Interior components located in the second-floor hallway closet\n2. Schedule B: (J. G. S. Bal) P.Eng (604-657-8809) Structural & Geotechnical\n3. HPO: Residential Builder – Medallion Homes Inc.\n\nNote: This is a two-storey building pursuant to the Zoning and Development By-Law\n\nNote: The entire building to be sprinklered to 2 x NFPA 13D\n\nAddress Information:\nBUILDING 1 - FRONT/NORTH\n3608 E Pender St - One Dwelling Unit (basement, 1st & 2nd floor)\n506 Kootenay St - One Dwelling Unit (basement, 1st & 2nd floor)\n\nAddress and suite numbers assigned as per approved plans for Fire and Emergency response. The address numbers are to be posted on the building to be visible from the street and the suite numbers are to be posted at the suite entries in accordance with the Building By-law prior to final inspection.\n\nBP-2026-01371 - Building #1 (Front Building)\nBP-2026-01372 - Building #2 (Rear Building)\n*Drawings and documents for site uploaded to BP-2026-01371\n\n***This permit is issued under the 2025 Vancouver Building By-law #14343 effective September 15, 2025.***\nProject Value: $930,200.00\nProperty Use: Dwelling Uses\nSpecific Use: Multiple Dwelling\nPermit Category: New Build - Low Density Housing\nNeighbourhood: Hastings-Sunrise\nContractor: Medallion Homes Inc",
+      "progressSections": [
+        {
+          "taskDescription": "Application Created",
+          "taskType": "",
+          "startDate": 1777017600,
+          "endDate": 1777017600
+        },
+        {
+          "taskDescription": "Permit Issued",
+          "taskType": "Approved",
+          "startDate": 1777017600,
+          "endDate": 1777017600
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Vancouver",
+      "lastUpdated": 1777017600,
+      "relatedPermits": [
+        {
+          "relatedPermitID": "BP-2026-01372",
+          "relatedPermitType": "Building Permit"
+        }
+      ],
+      "projectValue": 930200,
+      "latitude": 49.28017,
+      "longitude": -123.025448,
+      "minor": true,
+      "approvalStatus": "Approved",
+      "storeys": 2
+    },
+    {
+      "primaryStreetName": "508 KOOTENAY STREET",
+      "applicant": "Amardeep Dhillon DBA: space smart home design ltd.",
+      "cityApplicationType": "New Building",
+      "applicationType": "Building Permit",
+      "folderNumber": "BP-2026-01372",
+      "applicationDate": 1777017600,
+      "addresses": [
+        "508 KOOTENAY STREET"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Low Density Housing - New Building - To construct a Multiple Dwelling “Multiplex” with a two-storey one-unit rear building with three carport parking spaces, having vehicular access from the lane. \n\n1. Mechanical unit proposed – Exterior component located in the courtyard; Interior component located in the main-floor hallway closet\n2. Schedule B: (J. G. S. Bal) P.Eng (604-657-8809) Structural & Geotechnical\n3. HPO: Residential Builder – Medallion Homes Inc.\n\nNote: This is a two-storey building pursuant to the Zoning and Development By-Law\n\nNote: The entire building to be sprinklered to NFPA 13D\n\nAddress Information:\nBUILDING 2 - REAR/SOUTH  \n508 Kootenay St - One Dwelling Unit (1st - 2nd floor)\n\nAddress and suite numbers assigned as per approved plans for Fire and Emergency response. The address numbers are to be posted on the building to be visible from the street and the suite numbers are to be posted at the suite entries in accordance with the Building By-law prior to final inspection.\n\nBP-2026-01371 - Building #1 (Front Building)\nBP-2026-01372 - Building #2 (Rear Building)\n*Drawings and documents for site uploaded to BP-2026-01371\n\n***This permit is issued under the 2025 Vancouver Building By-law #14343 effective September 15, 2025.***\nProject Value: $350,000.00\nProperty Use: Dwelling Uses\nSpecific Use: Multiple Dwelling\nPermit Category: New Build - Low Density Housing\nNeighbourhood: Hastings-Sunrise\nContractor: Medallion Homes Inc",
+      "progressSections": [
+        {
+          "taskDescription": "Application Created",
+          "taskType": "",
+          "startDate": 1777017600,
+          "endDate": 1777017600
+        },
+        {
+          "taskDescription": "Permit Issued",
+          "taskType": "Approved",
+          "startDate": 1777017600,
+          "endDate": 1777017600
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Vancouver",
+      "lastUpdated": 1777017600,
+      "relatedPermits": [
+        {
+          "relatedPermitID": "BP-2026-01371",
+          "relatedPermitType": "Building Permit"
+        }
+      ],
+      "projectValue": 350000,
+      "latitude": 49.280037,
+      "longitude": -123.025658,
       "minor": true,
       "approvalStatus": "Approved",
       "storeys": 2
@@ -235885,6 +236629,94 @@
       "projectValue": 900000,
       "latitude": 49.252606,
       "longitude": -123.190878,
+      "minor": true,
+      "approvalStatus": "Approved",
+      "storeys": 3
+    },
+    {
+      "primaryStreetName": "2075 E 44TH AVENUE",
+      "applicant": "Vincent Wan DBA: Vincent Wan Design",
+      "cityApplicationType": "New Building",
+      "applicationType": "Building Permit",
+      "folderNumber": "BP-2026-02448",
+      "applicationDate": 1784620800,
+      "addresses": [
+        "2075 E 44TH AVENUE"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Low Density Housing - New Building - BLDG A – FRONT \n\nTo construct a Multiple Dwelling (Multiplex) consisting of a three-storey, 2-unit front building and a two-storey, 1-unit rear building, with three carport parking spaces accessed from the lane.\n\n1.\\tMechanical unit proposed – Exterior component located in rear yard; Interior component located in third floor mechanical room. \n2.\\tSchedule B: (Md. Shahidul Alam) P.Eng (604.653.7475) Structural\n3.\\tSchedule B: (Md. Shahidul Alam) P.Eng (604.653.7475) \n4.\\tHPO: Residential Builder- Cypher Developments Ltd.\n\n•\\tNote: The entire building to be sprinklered to NFPA 13D \n\nBP-2026-02448 - Building A – 2 units\nBP-2026-02449 - Building B – 1 units\n\n*Drawings and documents for site uploaded to BP-2026-02448\n\nAddress information:\n\nBuilding 1 (south) (front) \n#1-2075 E 44th Av - One Dwelling Unit (south side, Levels 1-3)\n#2-2075 E 44th Av - One Dwelling Unit (north side, Levels 1-3)\n\nAddress and suite numbers assigned as per approved plans for Fire and Emergency response. The address number is to be posted on the building to be visible from the street and the suite numbers are to be posted at the suite entries in accordance with the Building By-law prior to final inspection.\n\n\nNEW R1-1 BYLAW  \n\n*This permit is issued under the 2025 Vancouver Building By-law #14343 effective September 15, 2025*\nProject Value: $1,000,000.00\nProperty Use: Dwelling Uses\nSpecific Use: Multiple Dwelling\nPermit Category: New Build - Low Density Housing\nNeighbourhood: Victoria-Fraserview\nContractor: Cypher Developments Ltd",
+      "progressSections": [
+        {
+          "taskDescription": "Application Created",
+          "taskType": "",
+          "startDate": 1784620800,
+          "endDate": 1784620800
+        },
+        {
+          "taskDescription": "Permit Issued",
+          "taskType": "Approved",
+          "startDate": 1784620800,
+          "endDate": 1784620800
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Vancouver",
+      "lastUpdated": 1784620800,
+      "relatedPermits": [
+        {
+          "relatedPermitID": "BP-2026-02449",
+          "relatedPermitType": "Building Permit"
+        }
+      ],
+      "projectValue": 1000000,
+      "latitude": 49.230587,
+      "longitude": -123.064052,
+      "minor": true,
+      "approvalStatus": "Approved",
+      "storeys": 3
+    },
+    {
+      "primaryStreetName": "2077 E 44TH AVENUE",
+      "applicant": "Vincent Wan DBA: Vincent Wan Design",
+      "cityApplicationType": "New Building",
+      "applicationType": "Building Permit",
+      "folderNumber": "BP-2026-02449",
+      "applicationDate": 1784620800,
+      "addresses": [
+        "2077 E 44TH AVENUE"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Low Density Housing - New Building - BLDG B – REAR\n\nTo construct a Multiple Dwelling (Multiplex) consisting of a three-storey, 2-unit front building and a two-storey, 1-unit rear building, with three carport parking spaces accessed from the lane.\n\n1.\\tMechanical unit proposed – Exterior component located in rear yard; Interior component located in second floor mechanical room. \n2.\\tSchedule B: (Md. Shahidul Alam) P.Eng (604.653.7475) Structural\n3.\\tSchedule B: (Md. Shahidul Alam) P.Eng (604.653.7475) \n4.\\tHPO: Residential Builder- Cypher Developments Ltd.\n\n•\\tNote: The entire building to be sprinklered to NFPA 13D \n\n\nBP-2026-02448 - Building A – 2 units\nBP-2026-02449 - Building B – 1 units\n\n*Drawings and documents for site uploaded to BP-2026-02448\n\nAddress information:\n\nBuilding 2 (north) (rear)\n2077 E 44th Av - One Dwelling Unit (1st-2nd levels)\n\nAddress number assigned as per approved plans for Fire and Emergency response. The address number is to be posted to the building and to be visible from the street in accordance with the Building By-law prior to final inspection. \n\n\n\nNEW R1-1 BYLAW  \n\n*This permit is issued under the 2025 Vancouver Building By-law #14343 effective September 15, 2025*\nProject Value: $300,000.00\nProperty Use: Dwelling Uses\nSpecific Use: Multiple Dwelling\nPermit Category: New Build - Low Density Housing\nNeighbourhood: Victoria-Fraserview\nContractor: Cypher Developments Ltd",
+      "progressSections": [
+        {
+          "taskDescription": "Application Created",
+          "taskType": "",
+          "startDate": 1784620800,
+          "endDate": 1784620800
+        },
+        {
+          "taskDescription": "Permit Issued",
+          "taskType": "Approved",
+          "startDate": 1784620800,
+          "endDate": 1784620800
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Vancouver",
+      "lastUpdated": 1784620800,
+      "relatedPermits": [
+        {
+          "relatedPermitID": "BP-2026-02448",
+          "relatedPermitType": "Building Permit"
+        }
+      ],
+      "projectValue": 300000,
+      "latitude": 49.230381,
+      "longitude": -123.064038,
       "minor": true,
       "approvalStatus": "Approved",
       "storeys": 3
@@ -340669,7 +341501,7 @@
         "2522 EMPIRE ST"
       ],
       "status": "ACTIVE",
-      "purpose": "The City is reviewing a Delegated Development Permit application to construct a five storey multiple dwelling building with underground parking and a townhouse complex.\n\nUnder the site’s existing zoning, the application may be permitted; however, it requires staff review against city policy/guidelines and a decision of the Director of Planning. This information is being shared to keep the community informed.",
+      "purpose": "The City is reviewing a Delegated Development Permit application to construct a 6-storey multiple dwelling building with underground parking.\n\nUnder the site’s existing zoning, the application may be permitted; however, it requires staff review against city policy/guidelines and a decision of the Director of Planning. This information is being shared to keep the community informed.",
       "progressSections": [
         {
           "taskDescription": "City requires further information, revisions or documentation from the Applicant\n\nStatus - In Progress - Planner / Admin - email is attached and events updated \nStatus - Complete - Planner / Admin - updated when plans are received",
@@ -340690,15 +341522,34 @@
           "endDate": null
         },
         {
+          "taskDescription": "Updated information and plans are recirculated for staff review\nReview Start and End Date on the permit tracker is based on this task start and end date.\nStatus - In-Progress - Admin - email is sent out for staff reviews to be done\nStatus - Complete - Admin / Planner - full review is complete",
+          "taskType": "Staff Review of Revised Plans",
+          "startDate": null,
+          "endDate": null
+        },
+        {
           "taskDescription": "Applicant receives written confirmation signed by staff that delegated development permit has been approved and registered on Title\n\nStatus - Complete - Admin",
           "taskType": "Development Permit Issued",
           "startDate": null,
           "endDate": null
         }
       ],
-      "documents": [],
+      "documents": [
+        {
+          "docName": "2026-12-11 - Letter to Mayor and Council.pdf",
+          "docURL": "https://tender.victoria.ca/webapps/ourcity/Prospero/FileDownload.aspx?fileId=31C959F8-38D1-4B20-9D45-BDBDFFE902F2&folderId=06972C251128160409217014"
+        },
+        {
+          "docName": "2026-12-11 - Plans_Revisions.pdf",
+          "docURL": "https://tender.victoria.ca/webapps/ourcity/Prospero/FileDownload.aspx?fileId=0C178512-71A2-4F38-BA84-FC4E4937FDB9&folderId=06972C251128160409217014"
+        },
+        {
+          "docName": "2026-12-11 - Revisions List.pdf",
+          "docURL": "https://tender.victoria.ca/webapps/ourcity/Prospero/FileDownload.aspx?fileId=BAE00948-2D2A-4115-969F-7EE455F5682A&folderId=06972C251128160409217014"
+        }
+      ],
       "city": "Victoria",
-      "lastUpdated": 1796986325,
+      "lastUpdated": 1797331937,
       "relatedPermits": [
         {
           "relatedPermitID": "REZ00886",
@@ -340729,7 +341580,8 @@
           "relatedPermitDescription": "Applicants are required to complete Pre-Application Consultation with the neighbourhood Community Association Land Use Committee (CALUC) in advance of submitting a rezoning or OCP amendment application to the City.\n\nLooking for details?\n\nView the plans\nContact the applicant\nContact the appropriate CALUC\nContact City staff\n\n\nPlease note that the preliminary comment period for this proposal is now closed. You may submit feedback about this proposal directly to Mayor and Council at  mayorandcouncil@victoria.ca \n\nIf an application has been submitted, it will be listed below under “Related Permits and Applications”."
         }
       ],
-      "storeys": 5
+      "major": true,
+      "storeys": 6
     },
     {
       "primaryStreetName": "1789 EMERSON ST",
@@ -370679,10 +371531,18 @@
         {
           "docName": "2026-07-09 - Plans_Submission.pdf",
           "docURL": "https://tender.victoria.ca/webapps/ourcity/Prospero/FileDownload.aspx?fileId=ED6D2C4E-A735-48F1-BA18-22330225C01D&folderId=77328C260709081857158262"
+        },
+        {
+          "docName": "2026-12-10 - Plans_Revisions_Bubbled.pdf",
+          "docURL": "https://tender.victoria.ca/webapps/ourcity/Prospero/FileDownload.aspx?fileId=A75E15ED-72AD-46E1-9D58-6D3ED6C8502E&folderId=77328C260709081857158262"
+        },
+        {
+          "docName": "2026-12-10 - Revisions List.pdf",
+          "docURL": "https://tender.victoria.ca/webapps/ourcity/Prospero/FileDownload.aspx?fileId=03BA7F24-5C25-422B-AC30-3D81DA43A597&folderId=77328C260709081857158262"
         }
       ],
       "city": "Victoria",
-      "lastUpdated": 1797072715,
+      "lastUpdated": 1797331937,
       "relatedPermits": [
         {
           "relatedPermitID": "REZ00909",
@@ -414175,10 +415035,14 @@
         {
           "docName": "Letter to Mayor and Council.pdf",
           "docURL": "https://tender.victoria.ca/webapps/ourcity/Prospero/FileDownload.aspx?fileId=93172004-40C6-4EBB-8D61-C4FBB891DD7B&folderId=55068C260501084822159823"
+        },
+        {
+          "docName": "Report + Attachments - Douglas_reduced.pdf",
+          "docURL": "https://tender.victoria.ca/webapps/ourcity/Prospero/FileDownload.aspx?fileId=27588C261214114510800748&folderId=55068C260501084822159823"
         }
       ],
       "city": "Victoria",
-      "lastUpdated": 1796899922,
+      "lastUpdated": 1797331937,
       "relatedPermits": [
         {
           "relatedPermitID": "DP000659",
@@ -414201,7 +415065,7 @@
         "731 VANCOUVER ST"
       ],
       "status": "ACTIVE",
-      "purpose": "Change of use at 731 Vancouver St, a heritage home built in 1892, from a Bed and Breakfast use (3 rooms of transient accommodation with breakfast) to Neighbourhood Hotel use, (4 rooms of transient accommodation, no breakfast). There are no renovations for this zoning change. The City is considering a Rezoning application to",
+      "purpose": "The City is considering a Rezoning application to change of use at 731 Vancouver St, a heritage home built in 1892, from a Bed and Breakfast use (3 rooms of transient accommodation with breakfast) to Neighbourhood Hotel use, (4 rooms of transient accommodation, no breakfast). There are no renovations for this zoning change.",
       "progressSections": [
         {
           "taskDescription": "Application is received by the City",
@@ -414251,7 +415115,7 @@
         }
       ],
       "city": "Victoria",
-      "lastUpdated": 1796713200,
+      "lastUpdated": 1797331937,
       "relatedPermits": [
         {
           "relatedPermitID": "CLC00488",
@@ -414302,14 +415166,14 @@
           "endDate": 1795676400
         },
         {
-          "taskDescription": "All City comments provided to the applicant",
-          "taskType": "City Provides Comments to Applicant",
-          "startDate": null,
-          "endDate": null
-        },
-        {
           "taskDescription": "Meeting date for Council to consider approving the application.\nSetting to SCHEDULED:\n1. Enter the actual start date as the date of scheduled Council meeting\n2. Enter your name as the resource\n3. Mark task as SCHEDULED\n\nMarking the task as SCHEDULED triggers:\n1. Auto email to OurCity Subscribers\n2. Auto email to applicant notifying them of the meeting\n(see events)\n\nSetting to COMPLETED:\n1. Enter the end date as the date of the completed Council meeting\n2. Mark task as COMPLETED",
           "taskType": "Council Meeting",
+          "startDate": 1795676400,
+          "endDate": 1795676400
+        },
+        {
+          "taskDescription": "All City comments provided to the applicant",
+          "taskType": "City Provides Comments to Applicant",
           "startDate": null,
           "endDate": null
         }
@@ -414333,7 +415197,7 @@
         }
       ],
       "city": "Victoria",
-      "lastUpdated": 1795863122,
+      "lastUpdated": 1797331937,
       "relatedPermits": [
         {
           "relatedPermitID": "CLC00486",
