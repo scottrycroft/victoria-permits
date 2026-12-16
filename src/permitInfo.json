@@ -1,5 +1,5 @@
 {
-  "dateRetrieved": 1797331935,
+  "dateRetrieved": 1797418273,
   "permits": [
     {
       "primaryStreetName": "7103 BRENTWOOD DR",
@@ -16639,12 +16639,8 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Delta",
-      "lastUpdated": 1797245880,
+      "lastUpdated": 1797418520,
       "relatedPermits": [
-        {
-          "relatedPermitID": "BP021862",
-          "relatedPermitType": "Development Permit"
-        },
         {
           "relatedPermitID": "BP021865",
           "relatedPermitType": "Development Permit"
@@ -16659,6 +16655,10 @@
         },
         {
           "relatedPermitID": "BP021868",
+          "relatedPermitType": "Development Permit"
+        },
+        {
+          "relatedPermitID": "BP021862",
           "relatedPermitType": "Development Permit"
         }
       ],
@@ -16682,12 +16682,8 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Delta",
-      "lastUpdated": 1797245880,
+      "lastUpdated": 1797418520,
       "relatedPermits": [
-        {
-          "relatedPermitID": "BP021862",
-          "relatedPermitType": "Development Permit"
-        },
         {
           "relatedPermitID": "BP021864",
           "relatedPermitType": "Development Permit"
@@ -16702,6 +16698,10 @@
         },
         {
           "relatedPermitID": "BP021868",
+          "relatedPermitType": "Development Permit"
+        },
+        {
+          "relatedPermitID": "BP021862",
           "relatedPermitType": "Development Permit"
         }
       ],
@@ -16725,12 +16725,8 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Delta",
-      "lastUpdated": 1797245880,
+      "lastUpdated": 1797418520,
       "relatedPermits": [
-        {
-          "relatedPermitID": "BP021862",
-          "relatedPermitType": "Development Permit"
-        },
         {
           "relatedPermitID": "BP021864",
           "relatedPermitType": "Development Permit"
@@ -16745,6 +16741,10 @@
         },
         {
           "relatedPermitID": "BP021868",
+          "relatedPermitType": "Development Permit"
+        },
+        {
+          "relatedPermitID": "BP021862",
           "relatedPermitType": "Development Permit"
         }
       ],
@@ -16768,12 +16768,8 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Delta",
-      "lastUpdated": 1797245880,
+      "lastUpdated": 1797418520,
       "relatedPermits": [
-        {
-          "relatedPermitID": "BP021862",
-          "relatedPermitType": "Development Permit"
-        },
         {
           "relatedPermitID": "BP021864",
           "relatedPermitType": "Development Permit"
@@ -16788,6 +16784,10 @@
         },
         {
           "relatedPermitID": "BP021868",
+          "relatedPermitType": "Development Permit"
+        },
+        {
+          "relatedPermitID": "BP021862",
           "relatedPermitType": "Development Permit"
         }
       ],
@@ -16811,12 +16811,8 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Delta",
-      "lastUpdated": 1797245880,
+      "lastUpdated": 1797418520,
       "relatedPermits": [
-        {
-          "relatedPermitID": "BP021862",
-          "relatedPermitType": "Development Permit"
-        },
         {
           "relatedPermitID": "BP021864",
           "relatedPermitType": "Development Permit"
@@ -16831,6 +16827,10 @@
         },
         {
           "relatedPermitID": "BP021867",
+          "relatedPermitType": "Development Permit"
+        },
+        {
+          "relatedPermitID": "BP021862",
           "relatedPermitType": "Development Permit"
         }
       ],
@@ -19963,14 +19963,21 @@
       "addresses": [
         "7112 BREWSTER DR E"
       ],
-      "status": "ACTIVE",
+      "status": "ARCHIVED",
       "purpose": "Residential - New Construction - Single Detached Dwelling w/ suite",
-      "progressSections": [],
+      "progressSections": [
+        {
+          "taskDescription": "Completed",
+          "taskType": "",
+          "startDate": 1797292800,
+          "endDate": 1797292800
+        }
+      ],
       "documents": [],
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Delta",
-      "lastUpdated": 1779102051,
+      "lastUpdated": 1797418520,
       "relatedPermits": [],
       "latitude": 49.132494,
       "longitude": -122.894448
@@ -23817,6 +23824,94 @@
       "relatedPermits": [],
       "latitude": 49.172776,
       "longitude": -122.909273
+    },
+    {
+      "primaryStreetName": "7 422 RED BARN BLVD",
+      "applicant": "",
+      "cityApplicationType": "Residential",
+      "applicationType": "Development Permit",
+      "folderNumber": "BP023567",
+      "applicationDate": 1797418520,
+      "addresses": [
+        "7 422 RED BARN BLVD"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Residential - New Construction - Single Detached Dwelling",
+      "progressSections": [],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Delta",
+      "lastUpdated": 1797418520,
+      "relatedPermits": [],
+      "latitude": 49.010545,
+      "longitude": -123.049415
+    },
+    {
+      "primaryStreetName": "8 422 RED BARN BLVD",
+      "applicant": "",
+      "cityApplicationType": "Residential",
+      "applicationType": "Development Permit",
+      "folderNumber": "BP023568",
+      "applicationDate": 1797418520,
+      "addresses": [
+        "8 422 RED BARN BLVD"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Residential - New Construction - Single Detached Dwelling",
+      "progressSections": [],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Delta",
+      "lastUpdated": 1797418520,
+      "relatedPermits": [],
+      "latitude": 49.01055,
+      "longitude": -123.049557
+    },
+    {
+      "primaryStreetName": "9 422 RED BARN BLVD",
+      "applicant": "",
+      "cityApplicationType": "Residential",
+      "applicationType": "Development Permit",
+      "folderNumber": "BP023569",
+      "applicationDate": 1797418520,
+      "addresses": [
+        "9 422 RED BARN BLVD"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Residential - New Construction - Single Detached Dwelling",
+      "progressSections": [],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Delta",
+      "lastUpdated": 1797418520,
+      "relatedPermits": [],
+      "latitude": 49.01055,
+      "longitude": -123.049698
+    },
+    {
+      "primaryStreetName": "10 422 RED BARN BLVD",
+      "applicant": "",
+      "cityApplicationType": "Residential",
+      "applicationType": "Development Permit",
+      "folderNumber": "BP023570",
+      "applicationDate": 1797418520,
+      "addresses": [
+        "10 422 RED BARN BLVD"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Residential - New Construction - Single Detached Dwelling",
+      "progressSections": [],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Delta",
+      "lastUpdated": 1797418520,
+      "relatedPermits": [],
+      "latitude": 49.010544,
+      "longitude": -123.049839
     },
     {
       "primaryStreetName": "429 Lampson Street",
@@ -115014,16 +115109,12 @@
           "docURL": "https://onlineservice.oakbay.ca/WebApps/OurCity/Prospero/FileDownload.aspx?fileId=734B6737-4133-4664-AED1-9EE8F8F4E230&folderId=71911C260619121320081267"
         },
         {
-          "docName": "DP000072 - 2725 Eastdowne Rd - Tree Protection Permit - UPDATED 13Nov26.pdf",
-          "docURL": "https://onlineservice.oakbay.ca/WebApps/OurCity/Prospero/FileDownload.aspx?fileId=87909C261124131839286782&folderId=71911C260619121320081267"
-        },
-        {
           "docName": "DP000072 - 2725 Eastdowne Rd- - DRT - UPDATED 13Nov26.pdf",
           "docURL": "https://onlineservice.oakbay.ca/WebApps/OurCity/Prospero/FileDownload.aspx?fileId=87909C261124131839298380&folderId=71911C260619121320081267"
         }
       ],
       "city": "Oak Bay",
-      "lastUpdated": 1796295122,
+      "lastUpdated": 1797418275,
       "relatedPermits": []
     },
     {
@@ -128445,7 +128536,7 @@
       "addresses": [
         "4140 Blundell Road Congli Xie (778)908-2088"
       ],
-      "status": "ACTIVE",
+      "status": "ARCHIVED",
       "purpose": "Building Type: Single Family/Suite\nWork Proposed: Alteration\nConstruction Value: $100,000.00 1 $100,000.00",
       "progressSections": [
         {
@@ -128564,7 +128655,7 @@
       "addresses": [
         "11291 7th Avenue Unit 8 Chris Dueck (604)619-0266"
       ],
-      "status": "ACTIVE",
+      "status": "ARCHIVED",
       "purpose": "Building Type: Townhouse\nWork Proposed: Alteration\nConstruction Value: $24,000.00 1 $24,000.00\nContractor: 4",
       "progressSections": [
         {
@@ -128594,7 +128685,7 @@
       "addresses": [
         "5599 No 3 Rd Unit 1020 Lung Design Group Ltd (Danny Lung) (604)278-7482"
       ],
-      "status": "ACTIVE",
+      "status": "ARCHIVED",
       "purpose": "Building Type: Personnel Service\nWork Proposed: Alteration\nConstruction Value: $25,000.00",
       "progressSections": [
         {
@@ -128624,7 +128715,7 @@
       "addresses": [
         "3571 Rosamond Avenue Harjinder Johal (778)999-1093"
       ],
-      "status": "ACTIVE",
+      "status": "ARCHIVED",
       "purpose": "Building Type: Retaining Walls (over 1.2m in Height)\nWork Proposed: New\nConstruction Value: $0.00 1 $0.00",
       "progressSections": [
         {
@@ -128641,6 +128732,36 @@
       "lastUpdated": 1796728069,
       "relatedPermits": [],
       "minor": true,
+      "approvalStatus": "Approved"
+    },
+    {
+      "primaryStreetName": "3640 No 4 Road Unit 130 Qinmin Ye (236)965-8132",
+      "applicant": "Vanleader Construction & Development Ltd (George Qiao) (778)788-4077",
+      "cityApplicationType": "Building Permit",
+      "applicationType": "Development Permit",
+      "folderNumber": "BLD-26-030525-000-00-BB",
+      "applicationDate": 1796544000,
+      "addresses": [
+        "3640 No 4 Road Unit 130 Qinmin Ye (236)965-8132"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Building Type: Repair Garage\nWork Proposed: Alteration\nConstruction Value: $5,000.00 1 $5,000.00",
+      "progressSections": [
+        {
+          "taskDescription": "Permit issued",
+          "taskType": "Approved",
+          "startDate": 1796544000,
+          "endDate": 1796544000
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Richmond",
+      "lastUpdated": 1797418517,
+      "relatedPermits": [],
+      "minor": true,
+      "projectValue": 5000,
       "approvalStatus": "Approved"
     },
     {
@@ -128683,7 +128804,7 @@
       "addresses": [
         "4380 No 3 Road Unit 1170 Yuk Chan (778)882-1733"
       ],
-      "status": "ACTIVE",
+      "status": "ARCHIVED",
       "purpose": "Building Type: Personnel Service\nWork Proposed: Alteration\nConstruction Value: $4,000.00 2 $29,000.00",
       "progressSections": [
         {
@@ -128713,7 +128834,7 @@
       "addresses": [
         "12040 Bridgeport Road PWA Architecture (Patrick Yang) (604) 558-3064"
       ],
-      "status": "ACTIVE",
+      "status": "ARCHIVED",
       "purpose": "Building Type: Repair Garage\nWork Proposed: Alteration\nConstruction Value: $30,000.00 1 $30,000.00\nContractor: 3",
       "progressSections": [
         {
@@ -130304,6 +130425,34 @@
       "approvalStatus": "Approved"
     },
     {
+      "primaryStreetName": "2400 McLennan Avenue",
+      "applicant": "Roy Leung (778)321-9319",
+      "cityApplicationType": "Demolition",
+      "applicationType": "Demolition",
+      "folderNumber": "DEM-26-014186-000-00-D7",
+      "applicationDate": 1796889600,
+      "addresses": [
+        "2400 McLennan Avenue"
+      ],
+      "status": "ARCHIVED",
+      "purpose": "Building Type: One Family Dwelling\nWork Proposed: Demolish\nContractor: Apollo Excavating & Civil Works Ltd (604)370-0577",
+      "progressSections": [
+        {
+          "taskDescription": "Permit issued",
+          "taskType": "Approved",
+          "startDate": 1796889600,
+          "endDate": 1796889600
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Richmond",
+      "lastUpdated": 1797418517,
+      "relatedPermits": [],
+      "approvalStatus": "Approved"
+    },
+    {
       "primaryStreetName": "9371 Dolphin Avenue",
       "applicant": "Sphere Builders Group Inc (Gurjit Pooni) (778)629-1855",
       "cityApplicationType": "Demolition",
@@ -130356,6 +130505,34 @@
       "withApplicantDays": null,
       "city": "Richmond",
       "lastUpdated": 1790679347,
+      "relatedPermits": [],
+      "approvalStatus": "Approved"
+    },
+    {
+      "primaryStreetName": "2400 McLennan Ave",
+      "applicant": "Roy Leung (778)321-9319",
+      "cityApplicationType": "Demolition",
+      "applicationType": "Demolition",
+      "folderNumber": "DEM-26-014416-000-00-D7",
+      "applicationDate": 1796889600,
+      "addresses": [
+        "2400 McLennan Ave"
+      ],
+      "status": "ARCHIVED",
+      "purpose": "Building Type: Access Building Detach\nWork Proposed: Demolish\nContractor: Apollo Excavating & Civil Works Ltd (604)370-0577\nDescription: Detached shed",
+      "progressSections": [
+        {
+          "taskDescription": "Permit issued",
+          "taskType": "Approved",
+          "startDate": 1796889600,
+          "endDate": 1796889600
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Richmond",
+      "lastUpdated": 1797418517,
       "relatedPermits": [],
       "approvalStatus": "Approved"
     },
@@ -130664,6 +130841,34 @@
       "withApplicantDays": null,
       "city": "Richmond",
       "lastUpdated": 1792061807,
+      "relatedPermits": [],
+      "approvalStatus": "Approved"
+    },
+    {
+      "primaryStreetName": "4468 Bonavista Drive",
+      "applicant": "Sonam Rabten (778)628-2562",
+      "cityApplicationType": "Demolition",
+      "applicationType": "Demolition",
+      "folderNumber": "DEM-26-019356-000-00-D7",
+      "applicationDate": 1796889600,
+      "addresses": [
+        "4468 Bonavista Drive"
+      ],
+      "status": "ARCHIVED",
+      "purpose": "Building Type: One Family Dwelling\nWork Proposed: Demolish\nContractor: G & H Demolition & Excavation Ltd (604)551-3870",
+      "progressSections": [
+        {
+          "taskDescription": "Permit issued",
+          "taskType": "Approved",
+          "startDate": 1796889600,
+          "endDate": 1796889600
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Richmond",
+      "lastUpdated": 1797418517,
       "relatedPermits": [],
       "approvalStatus": "Approved"
     },
@@ -134278,6 +134483,49 @@
           "relatedPermitDescription": "TO AMEND DPA00954 (WHICH AMENDED ORIGINAL DPR00-00029) FOR EXTERIOR CHANGES TO THE FACADE"
         }
       ]
+    },
+    {
+      "primaryStreetName": "3955 QUADRA ST",
+      "applicant": "MOMENTUM DESIGN BUILD INC.",
+      "cityApplicationType": "DEVELOPMENT PERMIT AMENDMENT",
+      "applicationType": "Development Permit",
+      "folderNumber": "DPA01128",
+      "applicationDate": 1797318000,
+      "addresses": [
+        "3955 QUADRA ST"
+      ],
+      "status": "ACTIVE",
+      "purpose": "TO AMEND DP93/0068 FOR MINOR EXTERIOR UPDATES WITH METAL CLADDING",
+      "progressSections": [
+        {
+          "taskDescription": "Date when application is received",
+          "taskType": "APPLICATION RECEIVED",
+          "startDate": 1797318000,
+          "endDate": 1797318000
+        },
+        {
+          "taskDescription": "Application submission review for completeness",
+          "taskType": "APPLICATION REVIEW BY DISTRICT",
+          "startDate": 1797318000,
+          "endDate": 1797318000
+        },
+        {
+          "taskDescription": "File Manager review of application for completeness",
+          "taskType": "FILE MANAGER INTAKE",
+          "startDate": 1797318000,
+          "endDate": null
+        },
+        {
+          "taskDescription": "Application circulated internally to District Departments and to external agencies for review and comment",
+          "taskType": "INTERNAL REFERRALS",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "documents": [],
+      "city": "Saanich",
+      "lastUpdated": 1797318000,
+      "relatedPermits": []
     },
     {
       "primaryStreetName": "640 BEAVER LAKE RD",
@@ -149134,6 +149382,12 @@
           "taskDescription": "Review of referrals by File Manager",
           "taskType": "REFERRALS REVIEW",
           "startDate": 1797231600,
+          "endDate": 1797318000
+        },
+        {
+          "taskDescription": "District departments require further information, revisions, or documentation from applicant",
+          "taskType": "APPLICANT TO PROVIDE ADDITIONAL INFORMATION",
+          "startDate": 1797318000,
           "endDate": null
         }
       ],
@@ -149152,7 +149406,7 @@
         }
       ],
       "city": "Saanich",
-      "lastUpdated": 1797331937,
+      "lastUpdated": 1797418275,
       "relatedPermits": [
         {
           "relatedPermitID": "REZ00815",
@@ -159997,6 +160251,43 @@
           "relatedPermitDescription": "TO REZONE FROM A RS-6 TO RM-7 ZONE TO CONSTRUCT TOWNHOUSES (WITH VARIANCES) FOR A TOTAL OF 12 UNITS"
         }
       ]
+    },
+    {
+      "primaryStreetName": "1382 MCKENZIE AVE",
+      "applicant": "STRONGITHARM CONSULTING LTD",
+      "cityApplicationType": "REZONING",
+      "applicationType": "Rezoning",
+      "folderNumber": "REZ00827",
+      "applicationDate": 1797318000,
+      "addresses": [
+        "1382 MCKENZIE AVE"
+      ],
+      "status": "ACTIVE",
+      "purpose": "TO REZONE FROM RS-8 TO SITE SPECIFIC ZONE TO CREATE A DENTAL OFFICE",
+      "progressSections": [
+        {
+          "taskDescription": "Date when application is received",
+          "taskType": "APPLICATION RECEIVED",
+          "startDate": 1797318000,
+          "endDate": 1797318000
+        },
+        {
+          "taskDescription": "Application submission review for completeness",
+          "taskType": "APPLICATION REVIEW BY DISTRICT",
+          "startDate": 1797318000,
+          "endDate": 1797318000
+        },
+        {
+          "taskDescription": "Application circulated internally to District Departments and to external agencies for review and comment",
+          "taskType": "INTERNAL REFERRALS",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "documents": [],
+      "city": "Saanich",
+      "lastUpdated": 1797318000,
+      "relatedPermits": []
     },
     {
       "primaryStreetName": "434 Baker Road",
@@ -341507,17 +341798,17 @@
           "taskDescription": "City requires further information, revisions or documentation from the Applicant\n\nStatus - In Progress - Planner / Admin - email is attached and events updated \nStatus - Complete - Planner / Admin - updated when plans are received",
           "taskType": "With Applicant",
           "startDate": 1741849200,
+          "endDate": 1797231600
+        },
+        {
+          "taskDescription": "Updated information and plans are recirculated for staff review\nReview Start and End Date on the permit tracker is based on this task start and end date.\nStatus - In-Progress - Admin - email is sent out for staff reviews to be done\nStatus - Complete - Admin / Planner - full review is complete",
+          "taskType": "Staff Review of Revised Plans",
+          "startDate": 1797231600,
           "endDate": null
         },
         {
           "taskDescription": "This task tracks the time an application is being reviewed by staff.\nSTART DATE: Should indicate day 1 of staff review (mark as IN-PROGRESS).\nEND DATE: Should indicate the day review comments were sent to the applicant (COMPLETED).",
           "taskType": "Staff Review Application",
-          "startDate": null,
-          "endDate": null
-        },
-        {
-          "taskDescription": "Updated information and plans are recirculated for staff review\nReview Start and End Date on the permit tracker is based on this task start and end date.\nStatus - In-Progress - Admin - email is sent out for staff reviews to be done\nStatus - Complete - Admin / Planner - full review is complete",
-          "taskType": "Staff Review of Revised Plans",
           "startDate": null,
           "endDate": null
         },
@@ -341549,7 +341840,7 @@
         }
       ],
       "city": "Victoria",
-      "lastUpdated": 1797331937,
+      "lastUpdated": 1797418275,
       "relatedPermits": [
         {
           "relatedPermitID": "REZ00886",
@@ -347077,7 +347368,7 @@
         "1296 RICHARDSON ST"
       ],
       "status": "ACTIVE",
-      "purpose": "The City is reviewing a Delegated Development Permit application to construct a three-storey, fourplex with three-bedrooms. The proposal also includes variances to setbacks.\n\nUnder the site’s existing zoning, the application may be permitted; however, it requires staff review against city policy/guidelines and a decision of the Director of Planning. This information is being shared to keep the community informed.",
+      "purpose": "The City is reviewing a Delegated Development Permit application to construct a three-storey fourplex with three bedrooms. The proposal also includes variances to setbacks.\n\nUnder the site’s existing zoning, the application may be permitted; however, it requires staff review against city policy/guidelines and a decision of the Director of Planning. This information is being shared to keep the community informed.",
       "progressSections": [
         {
           "taskDescription": "This task tracks the time an application is being reviewed by staff.\nSTART DATE: Should indicate day 1 of staff review (mark as IN-PROGRESS).\nEND DATE: Should indicate the day review comments were sent to the applicant (COMPLETED).",
@@ -347099,7 +347390,7 @@
         }
       ],
       "city": "Victoria",
-      "lastUpdated": 1796886000,
+      "lastUpdated": 1797418275,
       "relatedPermits": [],
       "storeys": 3
     },
@@ -347114,7 +347405,7 @@
         "2-1344 THURLOW RD"
       ],
       "status": "ACTIVE",
-      "purpose": "The City is reviewing a Delegated Development Permit application to construct a two - three-storey, four unit residential buildings.\n\nUnder the site’s existing zoning, the application may be permitted; however, it requires staff review against city policy/guidelines and a decision of the Director of Planning. This information is being shared to keep the community informed.",
+      "purpose": "The City is reviewing a Delegated Development Permit application to construct two three-storey, four unit residential buildings.\n\nUnder the site’s existing zoning, the application may be permitted; however, it requires staff review against city policy/guidelines and a decision of the Director of Planning. This information is being shared to keep the community informed.",
       "progressSections": [
         {
           "taskDescription": "This task tracks the time an application is being reviewed by staff.\nSTART DATE: Should indicate day 1 of staff review (mark as IN-PROGRESS).\nEND DATE: Should indicate the day review comments were sent to the applicant (COMPLETED).",
@@ -347131,12 +347422,12 @@
       ],
       "documents": [
         {
-          "docName": "NEW DDP PLANS",
+          "docName": "2026-12-10- Plans_Submission.pdf",
           "docURL": "https://tender.victoria.ca/webapps/ourcity/Prospero/FileDownload.aspx?fileId=26471C261210081132509091&folderId=26078C261209084755973249"
         }
       ],
       "city": "Victoria",
-      "lastUpdated": 1796886000,
+      "lastUpdated": 1797418275,
       "relatedPermits": [],
       "storeys": 3
     },
@@ -412846,6 +413137,12 @@
           "endDate": 1783580400
         },
         {
+          "taskDescription": "Meeting date for Council to Introduce Bylaw for 1st and 2nd Reading of Proposed Bylaw.\n\nSetting to SCHEDULED:\n1. Enter the actual start date as the date of scheduled Council meeting\n2. Enter your name as the resource\n3. Mark task as SCHEDULED\n\nMarking the task as SCHEDULED triggers:\n1. Auto email to OurCity Subscribers\n2. Auto email to applicant notifying them of the meeting\n(see events)\n\nSetting to COMPLETED:\n1. Enter the end date as the date of the completed Council meeting\n2. Mark task as COMPLETED",
+          "taskType": "Council Meeting - Bylaw Introduction",
+          "startDate": 1796886000,
+          "endDate": 1796886000
+        },
+        {
           "taskDescription": "Application is circulated to City departments for review and comment",
           "taskType": "Application Review by City",
           "startDate": 1747897200,
@@ -413003,7 +413300,7 @@
         }
       ],
       "city": "Victoria",
-      "lastUpdated": 1795258329,
+      "lastUpdated": 1797418275,
       "relatedPermits": [
         {
           "relatedPermitID": "DPV00294",
@@ -415065,7 +415362,7 @@
         "731 VANCOUVER ST"
       ],
       "status": "ACTIVE",
-      "purpose": "The City is considering a Rezoning application to change of use at 731 Vancouver St, a heritage home built in 1892, from a Bed and Breakfast use (3 rooms of transient accommodation with breakfast) to Neighbourhood Hotel use, (4 rooms of transient accommodation, no breakfast). There are no renovations for this zoning change.",
+      "purpose": "The City is considering a Rezoning application for a change of use from Bed and Breakfast (3 rooms of transient accommodation with breakfast) to Neighbourhood Hotel (4 rooms of transient accommodation, no breakfast).",
       "progressSections": [
         {
           "taskDescription": "Application is received by the City",
@@ -415115,7 +415412,7 @@
         }
       ],
       "city": "Victoria",
-      "lastUpdated": 1797331937,
+      "lastUpdated": 1797418275,
       "relatedPermits": [
         {
           "relatedPermitID": "CLC00488",
@@ -417504,7 +417801,7 @@
       "*": "https://langford.ca/wp-content/uploads/2026/12/Nov-2026-Public-Stats.pdf"
     },
     "Highlands": {
-      "*": "https://www.highlands.ca/media/1866"
+      "*": "https://www.highlands.ca/media/1885"
     },
     "Juan de Fuca": {
       "DP": "https://www.crd.ca/media/file/jdf-development-permits-0",
@@ -417513,8 +417810,8 @@
       "SU": "https://www.crd.ca/media/file/jdf-subdivisions-0"
     },
     "Richmond": {
-      "BLD": "https://www.richmond.ca/__shared/assets/buildingreportnov29-dec5202682135.pdf",
-      "DEM": "https://www.richmond.ca/__shared/assets/demoreportnov29-dec5202682136.pdf"
+      "BLD": "https://www.richmond.ca/__shared/assets/buildingreportdec6-dec12202683195.pdf",
+      "DEM": "https://www.richmond.ca/__shared/assets/demoreportdec6-dec12202683196.pdf"
     },
     "Salt Spring": {
       "*": "https://islandstrust.bc.ca/island-planning/salt-spring/current-applications/"
