@@ -1,5 +1,5 @@
 {
-  "dateRetrieved": 1797418273,
+  "dateRetrieved": 1797504668,
   "permits": [
     {
       "primaryStreetName": "7103 BRENTWOOD DR",
@@ -16198,18 +16198,18 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Delta",
-      "lastUpdated": 1794999392,
+      "lastUpdated": 1797504930,
       "relatedPermits": [
+        {
+          "relatedPermitID": "BP021798",
+          "relatedPermitType": "Development Permit"
+        },
         {
           "relatedPermitID": "BP021800",
           "relatedPermitType": "Development Permit"
         },
         {
           "relatedPermitID": "BP021801",
-          "relatedPermitType": "Development Permit"
-        },
-        {
-          "relatedPermitID": "BP021798",
           "relatedPermitType": "Development Permit"
         }
       ],
@@ -16234,18 +16234,18 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Delta",
-      "lastUpdated": 1794999392,
+      "lastUpdated": 1797504930,
       "relatedPermits": [
+        {
+          "relatedPermitID": "BP021798",
+          "relatedPermitType": "Development Permit"
+        },
         {
           "relatedPermitID": "BP021799",
           "relatedPermitType": "Development Permit"
         },
         {
           "relatedPermitID": "BP021801",
-          "relatedPermitType": "Development Permit"
-        },
-        {
-          "relatedPermitID": "BP021798",
           "relatedPermitType": "Development Permit"
         }
       ],
@@ -16270,18 +16270,18 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Delta",
-      "lastUpdated": 1794999392,
+      "lastUpdated": 1797504930,
       "relatedPermits": [
+        {
+          "relatedPermitID": "BP021798",
+          "relatedPermitType": "Development Permit"
+        },
         {
           "relatedPermitID": "BP021799",
           "relatedPermitType": "Development Permit"
         },
         {
           "relatedPermitID": "BP021800",
-          "relatedPermitType": "Development Permit"
-        },
-        {
-          "relatedPermitID": "BP021798",
           "relatedPermitType": "Development Permit"
         }
       ],
@@ -120111,7 +120111,7 @@
         {
           "taskDescription": "Meeting date of council for initial consideration of the application of whether to direct staff to proceed with notification.",
           "taskType": "*COUNCIL MEETING",
-          "startDate": null,
+          "startDate": 1799650800,
           "endDate": null
         },
         {
@@ -120182,7 +120182,7 @@
         }
       ],
       "city": "Oak Bay",
-      "lastUpdated": 1796986325,
+      "lastUpdated": 1797504670,
       "relatedPermits": []
     },
     {
@@ -120211,26 +120211,26 @@
           "endDate": 1794985200
         },
         {
+          "taskDescription": "Meeting date of council for initial consideration of the application of whether to direct staff to proceed with notification.",
+          "taskType": "*COUNCIL MEETING",
+          "startDate": 1797231600,
+          "endDate": 1797231600
+        },
+        {
+          "taskDescription": "Meeting date for Council to consider readings of the bylaw.",
+          "taskType": "*COUNCIL - READINGS",
+          "startDate": 1797231600,
+          "endDate": 1797231600
+        },
+        {
           "taskDescription": "The application is under review by District Staff.",
           "taskType": "*INITIAL STAFF REVIEW OF APPLICATION DOCUMENTS",
           "startDate": 1789455600,
           "endDate": null
         },
         {
-          "taskDescription": "Meeting date of council for initial consideration of the application of whether to direct staff to proceed with notification.",
-          "taskType": "*COUNCIL MEETING",
-          "startDate": 1797231600,
-          "endDate": null
-        },
-        {
           "taskDescription": "Final application analysis has been completed by staff and the application is ready to proceed.",
           "taskType": "*FINAL STAFF REVIEW OF APPLICATION",
-          "startDate": null,
-          "endDate": null
-        },
-        {
-          "taskDescription": "Meeting date for Council to consider readings of the bylaw.",
-          "taskType": "*COUNCIL - READINGS",
           "startDate": null,
           "endDate": null
         },
@@ -120278,7 +120278,7 @@
         }
       ],
       "city": "Oak Bay",
-      "lastUpdated": 1796813516,
+      "lastUpdated": 1797504670,
       "relatedPermits": []
     },
     {
@@ -134357,24 +134357,30 @@
           "taskDescription": "Review of referrals by File Manager",
           "taskType": "REFERRALS REVIEW",
           "startDate": 1796281200,
-          "endDate": null
+          "endDate": 1797404400
         },
         {
           "taskDescription": "File Manager review of application for completeness",
           "taskType": "FILE MANAGER REV INTAKE",
           "startDate": 1796886000,
-          "endDate": null
+          "endDate": 1797404400
         },
         {
           "taskDescription": "Application circulated internally to District Departments and to external agencies for review and comment",
           "taskType": "INTERNAL REFERRALS",
           "startDate": 1796886000,
+          "endDate": 1797404400
+        },
+        {
+          "taskDescription": "Review of referrals by File Manager",
+          "taskType": "REFERRALS REVIEW",
+          "startDate": 1797404400,
           "endDate": null
         }
       ],
       "documents": [],
       "city": "Saanich",
-      "lastUpdated": 1796986325,
+      "lastUpdated": 1797504670,
       "relatedPermits": []
     },
     {
@@ -134406,18 +134412,18 @@
           "taskDescription": "File Manager review of application for completeness",
           "taskType": "FILE MANAGER INTAKE",
           "startDate": 1797231600,
-          "endDate": null
+          "endDate": 1797404400
         },
         {
-          "taskDescription": "Application circulated internally to District Departments and to external agencies for review and comment",
-          "taskType": "INTERNAL REFERRALS",
+          "taskDescription": "District departments require further information, revisions, or documentation from applicant",
+          "taskType": "APPLICANT TO PROVIDE ADDITIONAL INFORMATION",
           "startDate": null,
           "endDate": null
         }
       ],
       "documents": [],
       "city": "Saanich",
-      "lastUpdated": 1797231600,
+      "lastUpdated": 1797504670,
       "relatedPermits": [
         {
           "relatedPermitID": "DPR01138",
@@ -134495,7 +134501,7 @@
         "3955 QUADRA ST"
       ],
       "status": "ACTIVE",
-      "purpose": "TO AMEND DP93/0068 FOR MINOR EXTERIOR UPDATES WITH METAL CLADDING",
+      "purpose": "TO AMEND DP93/0068 FOR EXTERIOR UPDATES WITH METAL CLADDING",
       "progressSections": [
         {
           "taskDescription": "Date when application is received",
@@ -134524,7 +134530,7 @@
       ],
       "documents": [],
       "city": "Saanich",
-      "lastUpdated": 1797318000,
+      "lastUpdated": 1797504670,
       "relatedPermits": []
     },
     {
@@ -144673,6 +144679,18 @@
           "taskDescription": "Application circulated internally to District Departments and to external agencies for review and comment",
           "taskType": "REFERRALS",
           "startDate": 1793257200,
+          "endDate": 1797404400
+        },
+        {
+          "taskDescription": "Review of referrals by File Manager",
+          "taskType": "REFERRALS REVIEW",
+          "startDate": 1797404400,
+          "endDate": 1797404400
+        },
+        {
+          "taskDescription": "District departments require further information, revisions, or documentation from applicant",
+          "taskType": "APPLICANT TO PROVIDE ADDITIONAL INFORMATION",
+          "startDate": 1797404400,
           "endDate": null
         }
       ],
@@ -144695,7 +144713,7 @@
         }
       ],
       "city": "Saanich",
-      "lastUpdated": 1796986325,
+      "lastUpdated": 1797504670,
       "relatedPermits": [
         {
           "relatedPermitID": "REZ00783",
@@ -147777,7 +147795,7 @@
           "taskDescription": "Review of referrals by File Manager",
           "taskType": "REFERRALS REVIEW",
           "startDate": 1796281200,
-          "endDate": null
+          "endDate": 1796886000
         }
       ],
       "documents": [
@@ -147799,7 +147817,7 @@
         }
       ],
       "city": "Saanich",
-      "lastUpdated": 1796986325,
+      "lastUpdated": 1797504670,
       "relatedPermits": [
         {
           "relatedPermitID": "REZ00808",
@@ -148477,7 +148495,7 @@
         {
           "taskDescription": "Application circulated internally to District Departments and to external agencies for review and comment",
           "taskType": "REFERRALS",
-          "startDate": null,
+          "startDate": 1797404400,
           "endDate": null
         }
       ],
@@ -148496,7 +148514,7 @@
         }
       ],
       "city": "Saanich",
-      "lastUpdated": 1793789693,
+      "lastUpdated": 1797504670,
       "relatedPermits": [
         {
           "relatedPermitID": "REZ00810",
@@ -150707,6 +150725,18 @@
           "taskDescription": "Application circulated internally to District Departments and to external agencies for review and comment",
           "taskType": "REFERRALS",
           "startDate": 1793170800,
+          "endDate": 1797404400
+        },
+        {
+          "taskDescription": "Review of referrals by File Manager",
+          "taskType": "REFERRALS REVIEW",
+          "startDate": 1797404400,
+          "endDate": null
+        },
+        {
+          "taskDescription": "Review of referrals by File Manager",
+          "taskType": "REFERRALS REVIEW",
+          "startDate": null,
           "endDate": null
         }
       ],
@@ -150729,7 +150759,7 @@
         }
       ],
       "city": "Saanich",
-      "lastUpdated": 1793789693,
+      "lastUpdated": 1797504670,
       "relatedPermits": [
         {
           "relatedPermitID": "REZ00823",
@@ -150969,18 +150999,18 @@
           "taskDescription": "File Manager review of application for completeness",
           "taskType": "FILE MANAGER INTAKE",
           "startDate": 1797231600,
-          "endDate": null
+          "endDate": 1797404400
         },
         {
           "taskDescription": "Application circulated internally to District Departments and to external agencies for review and comment",
           "taskType": "REFERRALS",
-          "startDate": null,
+          "startDate": 1797404400,
           "endDate": null
         }
       ],
       "documents": [],
       "city": "Saanich",
-      "lastUpdated": 1797231600,
+      "lastUpdated": 1797504670,
       "relatedPermits": [
         {
           "relatedPermitID": "DPA01127",
@@ -160158,15 +160188,15 @@
           "endDate": 1795158000
         },
         {
-          "taskDescription": "Application circulated internally to District Departments and to external agencies for review and comment",
-          "taskType": "INTERNAL REFERRALS",
-          "startDate": null,
+          "taskDescription": "District departments require further information, revisions, or documentation from applicant",
+          "taskType": "APPLICANT TO PROVIDE ADDITIONAL INFORMATION",
+          "startDate": 1797404400,
           "endDate": null
         }
       ],
       "documents": [],
       "city": "Saanich",
-      "lastUpdated": 1795158000,
+      "lastUpdated": 1797504670,
       "relatedPermits": []
     },
     {
@@ -160263,7 +160293,7 @@
         "1382 MCKENZIE AVE"
       ],
       "status": "ACTIVE",
-      "purpose": "TO REZONE FROM RS-8 TO SITE SPECIFIC ZONE TO CREATE A DENTAL OFFICE",
+      "purpose": "TO REZONE FROM RS-8 TO A COMMERCIAL ZONE TO PERMIT A DENTAL OFFICE",
       "progressSections": [
         {
           "taskDescription": "Date when application is received",
@@ -160278,15 +160308,15 @@
           "endDate": 1797318000
         },
         {
-          "taskDescription": "Application circulated internally to District Departments and to external agencies for review and comment",
-          "taskType": "INTERNAL REFERRALS",
-          "startDate": null,
+          "taskDescription": "District departments require further information, revisions, or documentation from applicant",
+          "taskType": "APPLICANT TO PROVIDE ADDITIONAL INFORMATION",
+          "startDate": 1797404400,
           "endDate": null
         }
       ],
       "documents": [],
       "city": "Saanich",
-      "lastUpdated": 1797318000,
+      "lastUpdated": 1797504670,
       "relatedPermits": []
     },
     {
@@ -163570,22 +163600,30 @@
           "endDate": null
         },
         {
-          "taskDescription": "Application under review by staff.",
+          "taskDescription": "Committee of the Whole Meeting Staff Report",
           "taskType": "",
-          "startDate": null,
-          "endDate": null
+          "startDate": 1797231600,
+          "endDate": 1797231600
         }
       ],
       "documents": [
         {
           "docName": "Plans",
           "docURL": "https://www.sidney.ca/wp-content/uploads/9775-First-Street-Plans.pdf"
+        },
+        {
+          "docName": "Notice of New Development Permit Application",
+          "docURL": "https://www.sidney.ca/wp-content/uploads/9775-First-Street-Notice-of-New-Application.pdf"
+        },
+        {
+          "docName": "December 14, 2026 Committee of the Whole Meeting Staff Report",
+          "docURL": "https://sidney.civicweb.net/document/65476/Development%20Permit%20Application%20No.%20DP100862_Dev.pdf"
         }
       ],
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Sidney",
-      "lastUpdated": 1794912986,
+      "lastUpdated": 1797504896,
       "relatedPermits": []
     },
     {
@@ -233955,6 +233993,83 @@
       "major": true,
       "approvalStatus": "Approved",
       "storeys": 1
+    },
+    {
+      "primaryStreetName": "3692 E 24TH AVENUE",
+      "applicant": "Asit Biswas DBA: MBD Maple Building Design Inc.",
+      "cityApplicationType": "New Building",
+      "applicationType": "Building Permit",
+      "folderNumber": "BP-2026-01273",
+      "applicationDate": 1776412800,
+      "addresses": [
+        "3692 E 24TH AVENUE"
+      ],
+      "status": "ACTIVE",
+      "purpose": "High Density Housing / Commercial - New Building - To develop a Multiple Dwelling \"Multiplex\" with one three-storey 4-unit front building and one two-storey 2-unit rear building with an attached carport providing a total of 4 parking spaces at the rear having access from the lane.\n\nNotes:\n1. Building to be sprinklered to NFPA-13D (all units are back-to-back with no overlaps). \n2. Permit reviewed and approved to VBBL #14343 (2025).\nProject Value: $2,400,000.00\nProperty Use: Dwelling Uses\nSpecific Use: Multiple Dwelling\nNeighbourhood: Renfrew-Collingwood",
+      "progressSections": [
+        {
+          "taskDescription": "Application Created",
+          "taskType": "",
+          "startDate": 1776412800,
+          "endDate": 1776412800
+        },
+        {
+          "taskDescription": "Permit Issued",
+          "taskType": "Approved",
+          "startDate": 1776412800,
+          "endDate": 1776412800
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Vancouver",
+      "lastUpdated": 1776412800,
+      "relatedPermits": [],
+      "projectValue": 2400000,
+      "latitude": 49.248552,
+      "longitude": -123.024708,
+      "minor": true,
+      "approvalStatus": "Approved",
+      "storeys": 3
+    },
+    {
+      "primaryStreetName": "3690 E 24TH AVENUE",
+      "applicant": "Asit Biswas DBA: MBD Maple Building Design Inc.",
+      "cityApplicationType": "New Building",
+      "applicationType": "Building Permit",
+      "folderNumber": "BP-2026-01274",
+      "applicationDate": 1776412800,
+      "addresses": [
+        "3690 E 24TH AVENUE"
+      ],
+      "status": "ACTIVE",
+      "purpose": "High Density Housing / Commercial - New Building - To develop a one two-storey 2-unit rear building with an attached carport providing a total of 4 shared parking spaces at the rear having access from the lane.\n\nNotes:\n1. Building to be sprinklered to NFPA-13D (all units are back-to-back with no overlaps). \n2. Permit reviewed and approved to VBBL #14343 (2025).\nProperty Use: Dwelling Uses\nSpecific Use: Multiple Dwelling\nNeighbourhood: Renfrew-Collingwood",
+      "progressSections": [
+        {
+          "taskDescription": "Application Created",
+          "taskType": "",
+          "startDate": 1776412800,
+          "endDate": 1776412800
+        },
+        {
+          "taskDescription": "Permit Issued",
+          "taskType": "Approved",
+          "startDate": 1776412800,
+          "endDate": 1776412800
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Vancouver",
+      "lastUpdated": 1776412800,
+      "relatedPermits": [],
+      "latitude": 49.248769,
+      "longitude": -123.025368,
+      "minor": true,
+      "approvalStatus": "Approved",
+      "storeys": 2
     },
     {
       "primaryStreetName": "1377 E 60TH AVENUE",
@@ -347356,6 +347471,42 @@
           "relatedPermitDescription": "During the COVID-19 pandemic, development application plans will be posted here as a substitute for the Community Association Land Use Committee (CALUC) Community Meeting.\n\nA formal application has not been submitted.\n\nLooking for details?\n\nView the plans\nContact the applicant\nContact the appropriate CALUC\nContact City staff\n\nPlease note that the preliminary comment period for this proposal is now closed. You may submit feedback about this proposal directly to Mayor and Council at  mayorandcouncil@victoria.ca \n\nIf a Rezoning Application has been submitted, it will be listed below under “Related Permits and Applications”."
         }
       ]
+    },
+    {
+      "primaryStreetName": "733 CONNAUGHT RD",
+      "applicant": "SEAN CUNNINGHAM",
+      "cityApplicationType": "DELEGATED DEVELOPMENT PERMIT",
+      "applicationType": "Development Permit",
+      "folderNumber": "DDP01199",
+      "applicationDate": 1797231600,
+      "addresses": [
+        "733 CONNAUGHT RD"
+      ],
+      "status": "ACTIVE",
+      "purpose": "The City is considering a Delegated Development Permit to add a dormer to the roof, which requires a height variance.\n\nUnder the site’s existing zoning, the application may be permitted; however, it requires staff review against city policy/guidelines and a decision of the Director of Planning. This information is being shared to keep the community informed.",
+      "progressSections": [
+        {
+          "taskDescription": "This task tracks the time an application is being reviewed by staff.\nSTART DATE: Should indicate day 1 of staff review (mark as IN-PROGRESS).\nEND DATE: Should indicate the day review comments were sent to the applicant (COMPLETED).",
+          "taskType": "Staff Review Application",
+          "startDate": 1797231600,
+          "endDate": null
+        },
+        {
+          "taskDescription": "Applicant receives written confirmation signed by staff that delegated development permit has been approved and registered on Title\n\nStatus - Complete - Admin",
+          "taskType": "Development Permit Issued",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "documents": [
+        {
+          "docName": "2026-12-14 - Plans_Submission.pdf",
+          "docURL": "https://tender.victoria.ca/webapps/ourcity/Prospero/FileDownload.aspx?fileId=27722C261214154201840868&folderId=NOr5Os4I2kuo97rxt6+qIw"
+        }
+      ],
+      "city": "Victoria",
+      "lastUpdated": 1797231600,
+      "relatedPermits": []
     },
     {
       "primaryStreetName": "1296 RICHARDSON ST",
