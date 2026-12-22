@@ -1,5 +1,5 @@
 {
-  "dateRetrieved": 1797850317,
+  "dateRetrieved": 1797936690,
   "permits": [
     {
       "primaryStreetName": "7103 BRENTWOOD DR",
@@ -22827,8 +22827,13 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Delta",
-      "lastUpdated": 1794913016,
-      "relatedPermits": [],
+      "lastUpdated": 1797937099,
+      "relatedPermits": [
+        {
+          "relatedPermitID": "BP023395",
+          "relatedPermitType": "Development Permit"
+        }
+      ],
       "latitude": 49.136447,
       "longitude": -122.911898,
       "minor": true
@@ -23020,13 +23025,13 @@
         "5379 1 AVE"
       ],
       "status": "ACTIVE",
-      "purpose": "Residential - New Construction - Duplex",
+      "purpose": "To construct duplex",
       "progressSections": [],
       "documents": [],
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Delta",
-      "lastUpdated": 1792839477,
+      "lastUpdated": 1797937099,
       "relatedPermits": [],
       "latitude": 49.0048,
       "longitude": -123.07475
@@ -115826,6 +115831,61 @@
       "relatedPermits": []
     },
     {
+      "primaryStreetName": "",
+      "applicant": "N/A",
+      "cityApplicationType": "DEVELOPMENT PERMIT",
+      "applicationType": "Development Permit",
+      "folderNumber": "DP000081",
+      "applicationDate": 1797836400,
+      "addresses": [
+        "N/A"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Delegated Infill Development Permit to allow for the construction and siting of a stacked triplex development.",
+      "progressSections": [
+        {
+          "taskDescription": "An application for a Development Permit has been received by the District.",
+          "taskType": "*APPLICATION SUBMITTED",
+          "startDate": null,
+          "endDate": null
+        },
+        {
+          "taskDescription": "Staff evaluation of application to determine eligibility for delegation.",
+          "taskType": "*MINOR VARIANCE REVIEW",
+          "startDate": null,
+          "endDate": null
+        },
+        {
+          "taskDescription": "The application is under initial review by District Staff.",
+          "taskType": "*INITIAL STAFF REVIEW OF APPLICATION DOCUMENTS",
+          "startDate": null,
+          "endDate": null
+        },
+        {
+          "taskDescription": "Final application analysis has been completed by staff and the application is ready to proceed.",
+          "taskType": "*FINAL STAFF REVIEW OF APPLICATION",
+          "startDate": null,
+          "endDate": null
+        },
+        {
+          "taskDescription": "Meeting date of Advisory Design Panel and/or Advisory Planning Commission to review application.",
+          "taskType": "ADVISORY BODY MEETING",
+          "startDate": null,
+          "endDate": null
+        },
+        {
+          "taskDescription": "File has been completed and is now closed.",
+          "taskType": "*FILE COMPLETED",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "documents": [],
+      "city": "Oak Bay",
+      "lastUpdated": 1797836400,
+      "relatedPermits": []
+    },
+    {
       "primaryStreetName": "1742 ELGIN RD",
       "applicant": "",
       "cityApplicationType": "DEVELOPMENT VARIANCE PERMIT",
@@ -128104,6 +128164,36 @@
       "approvalStatus": "Approved"
     },
     {
+      "primaryStreetName": "5660 Minoru Boulevard Phoebe Wu (604)722-0688",
+      "applicant": "Domyrenoations Ltd (Jason) (778)237-1545",
+      "cityApplicationType": "Building Permit",
+      "applicationType": "Development Permit",
+      "folderNumber": "BLD-26-014176-000-00-BB",
+      "applicationDate": 1797148800,
+      "addresses": [
+        "5660 Minoru Boulevard Phoebe Wu (604)722-0688"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Building Type: Salesroom\nWork Proposed: Alteration\nConstruction Value: $58,000.00 1 $58,000.00",
+      "progressSections": [
+        {
+          "taskDescription": "Permit issued",
+          "taskType": "Approved",
+          "startDate": 1797148800,
+          "endDate": 1797148800
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Richmond",
+      "lastUpdated": 1797937097,
+      "relatedPermits": [],
+      "minor": true,
+      "projectValue": 58000,
+      "approvalStatus": "Approved"
+    },
+    {
       "primaryStreetName": "3820 Francis Road Eva Wang (778)713-7139",
       "applicant": "Valuco Enterprises (778)863-7100",
       "cityApplicationType": "Building Permit",
@@ -128190,6 +128280,35 @@
       "relatedPermits": [],
       "minor": true,
       "projectValue": 100000,
+      "approvalStatus": "Approved"
+    },
+    {
+      "primaryStreetName": "17391 Westminster Highway Ravinder Purewal (604)761-2244",
+      "applicant": "Awana Group Development Ltd (604)537- 5563",
+      "cityApplicationType": "Building Permit",
+      "applicationType": "Development Permit",
+      "folderNumber": "BLD-26-014704-000-00-B7",
+      "applicationDate": 1797148800,
+      "addresses": [
+        "17391 Westminster Highway Ravinder Purewal (604)761-2244"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Building Type: Single Family/Suite\nWork Proposed: New\nConstruction Value: $607,414.29 1 $607,414.29",
+      "progressSections": [
+        {
+          "taskDescription": "Permit issued",
+          "taskType": "Approved",
+          "startDate": 1797148800,
+          "endDate": 1797148800
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Richmond",
+      "lastUpdated": 1797937097,
+      "relatedPermits": [],
+      "projectValue": 607414.29,
       "approvalStatus": "Approved"
     },
     {
@@ -128856,7 +128975,7 @@
       "addresses": [
         "3640 No 4 Road Unit 130 Qinmin Ye (236)965-8132"
       ],
-      "status": "ACTIVE",
+      "status": "ARCHIVED",
       "purpose": "Building Type: Repair Garage\nWork Proposed: Alteration\nConstruction Value: $5,000.00 1 $5,000.00",
       "progressSections": [
         {
@@ -131265,6 +131384,34 @@
       "approvalStatus": "Approved"
     },
     {
+      "primaryStreetName": "7871 Frobisher Drive",
+      "applicant": "Sphere Builders Group Inc (Gurjit Pooni) (778)926-1855",
+      "cityApplicationType": "Demolition",
+      "applicationType": "Demolition",
+      "folderNumber": "DEM-26-023577-000-00-D7",
+      "applicationDate": 1797235200,
+      "addresses": [
+        "7871 Frobisher Drive"
+      ],
+      "status": "ARCHIVED",
+      "purpose": "Building Type: One Family Dwelling\nWork Proposed: Demolish\nContractor: Hayer Demolition Ltd (604)614-3318",
+      "progressSections": [
+        {
+          "taskDescription": "Permit issued",
+          "taskType": "Approved",
+          "startDate": 1797235200,
+          "endDate": 1797235200
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Richmond",
+      "lastUpdated": 1797937097,
+      "relatedPermits": [],
+      "approvalStatus": "Approved"
+    },
+    {
       "primaryStreetName": "2711 Smith Street",
       "applicant": "Zhao Yi (Joey) Li (778)866-3666",
       "cityApplicationType": "Demolition",
@@ -131401,6 +131548,90 @@
       "withApplicantDays": null,
       "city": "Richmond",
       "lastUpdated": 1796728069,
+      "relatedPermits": [],
+      "approvalStatus": "Approved"
+    },
+    {
+      "primaryStreetName": "6480 Blundell Road",
+      "applicant": "Milan Kovacevic (604)782-9503",
+      "cityApplicationType": "Demolition",
+      "applicationType": "Demolition",
+      "folderNumber": "DEM-26-024675-000-00-D2",
+      "applicationDate": 1797494400,
+      "addresses": [
+        "6480 Blundell Road"
+      ],
+      "status": "ARCHIVED",
+      "purpose": "Building Type: Educational Facility\nWork Proposed: Demolish\nContractor: Fairway Demolition Ltd (604)782-9503\nDescription: Blundell Elementary School Portable",
+      "progressSections": [
+        {
+          "taskDescription": "Permit issued",
+          "taskType": "Approved",
+          "startDate": 1797494400,
+          "endDate": 1797494400
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Richmond",
+      "lastUpdated": 1797937097,
+      "relatedPermits": [],
+      "approvalStatus": "Approved"
+    },
+    {
+      "primaryStreetName": "3351 Bentinck Place",
+      "applicant": "David Wong (604)765-0899",
+      "cityApplicationType": "Demolition",
+      "applicationType": "Demolition",
+      "folderNumber": "DEM-26-029718-000-00-D7",
+      "applicationDate": 1797580800,
+      "addresses": [
+        "3351 Bentinck Place"
+      ],
+      "status": "ARCHIVED",
+      "purpose": "Building Type: One Family Dwelling\nWork Proposed: Demolish\nContractor: G & H Demolition & Excavation Ltd (604)551-3870",
+      "progressSections": [
+        {
+          "taskDescription": "Permit issued",
+          "taskType": "Approved",
+          "startDate": 1797580800,
+          "endDate": 1797580800
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Richmond",
+      "lastUpdated": 1797937097,
+      "relatedPermits": [],
+      "approvalStatus": "Approved"
+    },
+    {
+      "primaryStreetName": "9400 Patterson Road",
+      "applicant": "Sukhvir Dosanjh (778)322-3671",
+      "cityApplicationType": "Demolition",
+      "applicationType": "Demolition",
+      "folderNumber": "DEM-26-030527-000-00-D7",
+      "applicationDate": 1797494400,
+      "addresses": [
+        "9400 Patterson Road"
+      ],
+      "status": "ARCHIVED",
+      "purpose": "Building Type: One Family Dwelling\nWork Proposed: Demolish\nContractor: MBD Demolition and Excavation Ltd (604)765-2316",
+      "progressSections": [
+        {
+          "taskDescription": "Permit issued",
+          "taskType": "Approved",
+          "startDate": 1797494400,
+          "endDate": 1797494400
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Richmond",
+      "lastUpdated": 1797937097,
       "relatedPermits": [],
       "approvalStatus": "Approved"
     },
@@ -134490,12 +134721,12 @@
           "taskDescription": "Review of referrals by File Manager",
           "taskType": "REFERRALS REVIEW",
           "startDate": 1797404400,
-          "endDate": null
+          "endDate": 1797836400
         }
       ],
       "documents": [],
       "city": "Saanich",
-      "lastUpdated": 1797504670,
+      "lastUpdated": 1797936692,
       "relatedPermits": []
     },
     {
@@ -134533,12 +134764,30 @@
           "taskDescription": "District departments require further information, revisions, or documentation from applicant",
           "taskType": "APPLICANT TO PROVIDE ADDITIONAL INFORMATION",
           "startDate": 1797404400,
+          "endDate": 1797836400
+        },
+        {
+          "taskDescription": "Application submission review for completeness",
+          "taskType": "APPLICATION REVIEW BY DISTRICT",
+          "startDate": 1797836400,
+          "endDate": 1797836400
+        },
+        {
+          "taskDescription": "File Manager review of application for completeness",
+          "taskType": "FILE MANAGER INTAKE",
+          "startDate": 1797836400,
+          "endDate": null
+        },
+        {
+          "taskDescription": "Application circulated internally to District Departments and to external agencies for review and comment",
+          "taskType": "INTERNAL REFERRALS",
+          "startDate": null,
           "endDate": null
         }
       ],
       "documents": [],
       "city": "Saanich",
-      "lastUpdated": 1797591083,
+      "lastUpdated": 1797936692,
       "relatedPermits": [
         {
           "relatedPermitID": "DPR01138",
@@ -150238,7 +150487,13 @@
           "taskDescription": "Application circulated internally to District Departments and to external agencies for review and comment",
           "taskType": "REFERRALS",
           "startDate": 1794812400,
-          "endDate": null
+          "endDate": 1797836400
+        },
+        {
+          "taskDescription": "Review of referrals by File Manager",
+          "taskType": "REFERRALS REVIEW",
+          "startDate": 1797836400,
+          "endDate": 1797836400
         }
       ],
       "documents": [
@@ -150260,14 +150515,14 @@
         }
       ],
       "city": "Saanich",
-      "lastUpdated": 1796986325,
+      "lastUpdated": 1797936692,
       "relatedPermits": [
         {
           "relatedPermitID": "REZ00819",
           "relatedPermitType": "REZONING",
           "relatedPermitApplicationDate": 1783584000,
           "relatedPermitStatus": "ACTIVE",
-          "relatedPermitDescription": "TO REZONE TO ALLOW THE CONSTRUCTION OF A 6 TO 8 STOREY MIXED USE DEVELOPMENT CONTAINING 134 SENIORS HOUSING UNITS AND MEDICAL SERVICES."
+          "relatedPermitDescription": "TO REZONE TO ALLOW THE CONSTRUCTION OF A 6  STOREY MIXED USE DEVELOPMENT CONTAINING 134 SENIORS HOUSING UNITS AND MEDICAL SERVICES."
         }
       ],
       "major": true,
@@ -150685,6 +150940,12 @@
           "taskDescription": "Review of referrals by File Manager",
           "taskType": "REFERRALS REVIEW",
           "startDate": 1797231600,
+          "endDate": 1797836400
+        },
+        {
+          "taskDescription": "District departments require further information, revisions, or documentation from applicant",
+          "taskType": "APPLICANT TO PROVIDE ADDITIONAL INFORMATION",
+          "startDate": 1797836400,
           "endDate": null
         }
       ],
@@ -150703,7 +150964,7 @@
         }
       ],
       "city": "Saanich",
-      "lastUpdated": 1797331937,
+      "lastUpdated": 1797936692,
       "relatedPermits": [
         {
           "relatedPermitID": "REZ00822",
@@ -151249,7 +151510,7 @@
     },
     {
       "primaryStreetName": "4126 GLANFORD AVE",
-      "applicant": "N/A",
+      "applicant": "GLANFORD VENTURES CORP",
       "cityApplicationType": "DEVELOPMENT PERMIT",
       "applicationType": "Development Permit",
       "folderNumber": "DPR01139",
@@ -151260,18 +151521,36 @@
         "4130 GLANFORD AVE"
       ],
       "status": "ACTIVE",
-      "purpose": "TO CONSTRUCT A 28-UNIT TOWNHOUSE PROJECT",
+      "purpose": "TO CONSTRUCT A 28-UNIT TOWNHOUSE PROJECT UNDER EXISTING RT-WA ZONING",
       "progressSections": [
         {
           "taskDescription": "Date when application is received",
           "taskType": "APPLICATION RECEIVED",
+          "startDate": 1797577200,
+          "endDate": 1797836400
+        },
+        {
+          "taskDescription": "Application submission review for completeness",
+          "taskType": "APPLICATION REVIEW BY DISTRICT",
+          "startDate": 1797836400,
+          "endDate": 1797836400
+        },
+        {
+          "taskDescription": "File Manager review of application for completeness",
+          "taskType": "FILE MANAGER INTAKE",
+          "startDate": 1797836400,
+          "endDate": 1797836400
+        },
+        {
+          "taskDescription": "District departments require further information, revisions, or documentation from applicant",
+          "taskType": "APPLICANT TO PROVIDE ADDITIONAL INFORMATION",
           "startDate": null,
           "endDate": null
         }
       ],
       "documents": [],
       "city": "Saanich",
-      "lastUpdated": 1797577200,
+      "lastUpdated": 1797936692,
       "relatedPermits": [
         {
           "relatedPermitID": "TRP22306",
@@ -154354,6 +154633,107 @@
         }
       ],
       "minor": true
+    },
+    {
+      "primaryStreetName": "5025 CORDOVA BAY RD",
+      "applicant": "MCNEIL DESIGNS LTD,",
+      "cityApplicationType": "DEVELOPMENT VARIANCE PERMIT",
+      "applicationType": "Development Permit",
+      "folderNumber": "DVP00579",
+      "applicationDate": 1797836400,
+      "addresses": [
+        "5025 CORDOVA BAY RD"
+      ],
+      "status": "ACTIVE",
+      "purpose": "VARIANCES FOR ACCESSORY BUILDING",
+      "progressSections": [
+        {
+          "taskDescription": "Date when application is received",
+          "taskType": "APPLICATION RECEIVED",
+          "startDate": 1797836400,
+          "endDate": 1797836400
+        },
+        {
+          "taskDescription": "Application submission review for completeness",
+          "taskType": "APPLICATION REVIEW BY DISTRICT",
+          "startDate": 1797836400,
+          "endDate": 1797836400
+        },
+        {
+          "taskDescription": "File Manager review of application for completeness",
+          "taskType": "FILE MANAGER INTAKE",
+          "startDate": 1797836400,
+          "endDate": null
+        },
+        {
+          "taskDescription": "Application circulated internally to District Departments and to external agencies for review and comment",
+          "taskType": "INTERNAL REFERRALS",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "documents": [],
+      "city": "Saanich",
+      "lastUpdated": 1797836400,
+      "relatedPermits": [
+        {
+          "relatedPermitID": "DVP00542",
+          "relatedPermitType": "DEVELOPMENT VARIANCE PERMIT",
+          "relatedPermitApplicationDate": 1755849600,
+          "relatedPermitStatus": "ARCHIVED",
+          "relatedPermitDescription": "VARIANCES REQUIRED FOR EXTENDING A NON-CONFORMING ACCESSORY BUILDING"
+        },
+        {
+          "relatedPermitID": "PLM24126",
+          "relatedPermitType": "PLUMBING PERMIT",
+          "relatedPermitApplicationDate": 1662624000,
+          "relatedPermitStatus": "ACTIVE",
+          "relatedPermitDescription": "NEW SEWER AND WATER  AND FIXTURES FOR SINGLE FAMILY DWELLING - SECONDARY SUITE"
+        }
+      ]
+    },
+    {
+      "primaryStreetName": "941 SUTCLIFFE RD",
+      "applicant": "CORDOVA BAY COMMUNITY CLUB",
+      "cityApplicationType": "DEVELOPMENT VARIANCE PERMIT",
+      "applicationType": "Development Permit",
+      "folderNumber": "DVP00580",
+      "applicationDate": 1797836400,
+      "addresses": [
+        "941 SUTCLIFFE RD"
+      ],
+      "status": "ACTIVE",
+      "purpose": "VARIANCES FOR NEW COMMUNITY CENTRE",
+      "progressSections": [
+        {
+          "taskDescription": "Date when application is received",
+          "taskType": "APPLICATION RECEIVED",
+          "startDate": 1797836400,
+          "endDate": 1797836400
+        },
+        {
+          "taskDescription": "Application submission review for completeness",
+          "taskType": "APPLICATION REVIEW BY DISTRICT",
+          "startDate": 1797836400,
+          "endDate": 1797836400
+        },
+        {
+          "taskDescription": "File Manager review of application for completeness",
+          "taskType": "FILE MANAGER INTAKE",
+          "startDate": 1797836400,
+          "endDate": null
+        },
+        {
+          "taskDescription": "Application circulated internally to District Departments and to external agencies for review and comment",
+          "taskType": "INTERNAL REFERRALS",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "documents": [],
+      "city": "Saanich",
+      "lastUpdated": 1797836400,
+      "relatedPermits": []
     },
     {
       "primaryStreetName": "843 NIGEL AVE",
@@ -160175,7 +160555,7 @@
         "1514 CEDAR HILL CROSS RD"
       ],
       "status": "ACTIVE",
-      "purpose": "TO REZONE TO ALLOW THE CONSTRUCTION OF A 6 TO 8 STOREY MIXED USE DEVELOPMENT CONTAINING 134 SENIORS HOUSING UNITS AND MEDICAL SERVICES.",
+      "purpose": "TO REZONE TO ALLOW THE CONSTRUCTION OF A 6 STOREY MIXED USE DEVELOPMENT CONTAINING 134 SENIORS HOUSING UNITS AND MEDICAL SERVICES.",
       "progressSections": [
         {
           "taskDescription": "Date when application is received",
@@ -160192,7 +160572,7 @@
       ],
       "documents": [],
       "city": "Saanich",
-      "lastUpdated": 1794912769,
+      "lastUpdated": 1797936692,
       "relatedPermits": [
         {
           "relatedPermitID": "DPR01128",
@@ -160203,7 +160583,7 @@
         }
       ],
       "major": true,
-      "storeys": 8
+      "storeys": 6
     },
     {
       "primaryStreetName": "4410 WEST SAANICH RD",
@@ -160616,104 +160996,12 @@
         {
           "docName": "SS_LTC2026-08-27_PLDVP20250460_SR.pdf",
           "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/1.%20Staff%20Reports/SS_LTC2026-08-27_PLDVP20250460_SR.pdf"
-        },
-        {
-          "docName": "SS-LTC-2025-08-14_PLDVP20250460_BKraft_EML_R.pdf",
-          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC-2025-08-14_PLDVP20250460_BKraft_EML_R.pdf"
-        },
-        {
-          "docName": "SS-LTC-2026-08-10_PLDDVP20250460_DDunnison_EML_R.pdf",
-          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC-2026-08-10_PLDDVP20250460_DDunnison_EML_R.pdf"
-        },
-        {
-          "docName": "SS-LTC-2026-08-10_PLDVP20250460_HKuhrt_EML_R.pdf",
-          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC-2026-08-10_PLDVP20250460_HKuhrt_EML_R.pdf"
-        },
-        {
-          "docName": "SS-LTC-2026-08-10_PLDVP20250460_SBarclay_EML_R.pdf",
-          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC-2026-08-10_PLDVP20250460_SBarclay_EML_R.pdf"
-        },
-        {
-          "docName": "SS-LTC-2026-08-11_PLDVP20250460_DMagnusson_EML_R.pdf",
-          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC-2026-08-11_PLDVP20250460_DMagnusson_EML_R.pdf"
-        },
-        {
-          "docName": "SS-LTC-2026-08-11_PLDVP20250460_JWagner_EML_R.pdf",
-          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC-2026-08-11_PLDVP20250460_JWagner_EML_R.pdf"
-        },
-        {
-          "docName": "SS-LTC-2026-08-12_PLDVP20250460_MMcLeod_EML_R.pdf",
-          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC-2026-08-12_PLDVP20250460_MMcLeod_EML_R.pdf"
-        },
-        {
-          "docName": "SS-LTC-2026-08-12_PLDVP20250460_SHall_EML_R.pdf",
-          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC-2026-08-12_PLDVP20250460_SHall_EML_R.pdf"
-        },
-        {
-          "docName": "SS-LTC-2026-08-12_PLDVP20250460_TSanders_EML_R.pdf",
-          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC-2026-08-12_PLDVP20250460_TSanders_EML_R.pdf"
-        },
-        {
-          "docName": "SS-LTC-2026-08-13_PLDVP20250460_CJohnson_EML_R.pdf",
-          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC-2026-08-13_PLDVP20250460_CJohnson_EML_R.pdf"
-        },
-        {
-          "docName": "SS-LTC-2026-08-13_PLDVP20250460_TStafford_EML_R.pdf",
-          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC-2026-08-13_PLDVP20250460_TStafford_EML_R.pdf"
-        },
-        {
-          "docName": "SS-LTC-2026-08-14_PLDVP20250460ApplicantLetterofSupport_R.pdf",
-          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC-2026-08-14_PLDVP20250460ApplicantLetterofSupport_R.pdf"
-        },
-        {
-          "docName": "SS-LTC-2026-08-24_PLDVP20250460_BMilne-EML_R.pdf",
-          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC-2026-08-24_PLDVP20250460_BMilne-EML_R.pdf"
-        },
-        {
-          "docName": "SS-LTC-2026-08-24_PLDVP20250460_DThompson_EML_R.pdf",
-          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC-2026-08-24_PLDVP20250460_DThompson_EML_R.pdf"
-        },
-        {
-          "docName": "SS-LTC-2026-08_13_PLDVP20250460_DCraig_EML_R.pdf",
-          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC-2026-08_13_PLDVP20250460_DCraig_EML_R.pdf"
-        },
-        {
-          "docName": "SS-LTC-2026-8-26_PLDVP20260460_PRees_EML_R.pdf",
-          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC-2026-8-26_PLDVP20260460_PRees_EML_R.pdf"
-        },
-        {
-          "docName": "SS-LTC_2026-08-27_PLDVP20250460_GCherneff_Letter_R.pdf",
-          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC_2026-08-27_PLDVP20250460_GCherneff_Letter_R.pdf"
-        },
-        {
-          "docName": "SS_LTC-2026-08-06_PLDVP20250460_PCourt_R.pdf",
-          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS_LTC-2026-08-06_PLDVP20250460_PCourt_R.pdf"
-        },
-        {
-          "docName": "SS_LTC-2026-08-07_PLDVP20250460_HJang-EML_R.pdf",
-          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS_LTC-2026-08-07_PLDVP20250460_HJang-EML_R.pdf"
-        },
-        {
-          "docName": "SS_LTC-2026-08-07_PLDVP20250460_JSpiers_EML_R.pdf",
-          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS_LTC-2026-08-07_PLDVP20250460_JSpiers_EML_R.pdf"
-        },
-        {
-          "docName": "SS_LTC-2026-08-10_PLDVP20250460_AEtt_EML_R.pdf",
-          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS_LTC-2026-08-10_PLDVP20250460_AEtt_EML_R.pdf"
-        },
-        {
-          "docName": "SS_LTC-2026-08-13_PLDVP20250460_JGange_EML_R.pdf",
-          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS_LTC-2026-08-13_PLDVP20250460_JGange_EML_R.pdf"
-        },
-        {
-          "docName": "SS_LTC-2026_08-10_PLDVP20250460_JNowell_EMl_R.pdf",
-          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS_LTC-2026_08-10_PLDVP20250460_JNowell_EMl_R.pdf"
         }
       ],
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Salt Spring",
-      "lastUpdated": 1797850580,
+      "lastUpdated": 1797937070,
       "relatedPermits": []
     },
     {
@@ -342629,12 +342917,12 @@
           "taskDescription": "City requires further information, revisions or documentation from the Applicant\n\nStatus - In Progress - Planner / Admin - email is attached and events updated \nStatus - Complete - Planner / Admin - updated when plans are received",
           "taskType": "With Applicant",
           "startDate": 1794985200,
-          "endDate": null
+          "endDate": 1797577200
         },
         {
           "taskDescription": "Updated information and plans are recirculated for staff review\nReview Start and End Date on the permit tracker is based on this task start and end date.\nStatus - In-Progress - Admin - email is sent out for staff reviews to be done\nStatus - Complete - Admin / Planner - full review is complete",
           "taskType": "Staff Review of Revised Plans",
-          "startDate": null,
+          "startDate": 1797577200,
           "endDate": null
         },
         {
@@ -342681,7 +342969,7 @@
         }
       ],
       "city": "Victoria",
-      "lastUpdated": 1797677471,
+      "lastUpdated": 1797936692,
       "relatedPermits": [
         {
           "relatedPermitID": "DDP01181",
@@ -347561,12 +347849,12 @@
           "taskDescription": "City requires further information, revisions or documentation from the Applicant\n\nStatus - In Progress - Planner / Admin - email is attached and events updated \nStatus - Complete - Planner / Admin - updated when plans are received",
           "taskType": "With Applicant",
           "startDate": 1790924400,
-          "endDate": null
+          "endDate": 1797577200
         },
         {
           "taskDescription": "Updated information and plans are recirculated for staff review\nReview Start and End Date on the permit tracker is based on this task start and end date.\nStatus - In-Progress - Admin - email is sent out for staff reviews to be done\nStatus - Complete - Admin / Planner - full review is complete",
           "taskType": "Staff Review of Revised Plans",
-          "startDate": null,
+          "startDate": 1797577200,
           "endDate": null
         },
         {
@@ -347591,7 +347879,7 @@
         }
       ],
       "city": "Victoria",
-      "lastUpdated": 1797677471,
+      "lastUpdated": 1797936692,
       "relatedPermits": []
     },
     {
@@ -347722,7 +348010,7 @@
           "taskDescription": "Updated information and plans are recirculated for staff review\nReview Start and End Date on the permit tracker is based on this task start and end date.\nStatus - In-Progress - Admin - email is sent out for staff reviews to be done\nStatus - Complete - Admin / Planner - full review is complete",
           "taskType": "Staff Review of Revised Plans",
           "startDate": 1796626800,
-          "endDate": null
+          "endDate": 1797577200
         },
         {
           "taskDescription": "This task tracks the time an application is being reviewed by staff.\nSTART DATE: Should indicate day 1 of staff review (mark as IN-PROGRESS).\nEND DATE: Should indicate the day review comments were sent to the applicant (COMPLETED).",
@@ -347764,7 +348052,7 @@
         }
       ],
       "city": "Victoria",
-      "lastUpdated": 1796813516,
+      "lastUpdated": 1797936692,
       "relatedPermits": [
         {
           "relatedPermitID": "DPV00305",
@@ -412984,15 +413272,21 @@
           "endDate": 1784530800
         },
         {
+          "taskDescription": "Updated information and plans are recirculated for staff review\nReview Start and End Date on the permit tracker is based on this task start and end date.",
+          "taskType": "Staff Review of Revised Plans",
+          "startDate": 1795676400,
+          "endDate": 1797836400
+        },
+        {
           "taskDescription": "Application is circulated to City departments for review and comment",
           "taskType": "Application Review by City",
           "startDate": 1733986800,
           "endDate": null
         },
         {
-          "taskDescription": "Updated information and plans are recirculated for staff review\nReview Start and End Date on the permit tracker is based on this task start and end date.",
-          "taskType": "Staff Review of Revised Plans",
-          "startDate": 1795676400,
+          "taskDescription": "City requires further information, revisions or documentation from the Applicant",
+          "taskType": "With Applicant",
+          "startDate": 1797836400,
           "endDate": null
         },
         {
@@ -413079,7 +413373,7 @@
         }
       ],
       "city": "Victoria",
-      "lastUpdated": 1796381536,
+      "lastUpdated": 1797936692,
       "relatedPermits": [
         {
           "relatedPermitID": "DVP00302",
@@ -419206,8 +419500,8 @@
       "SU": "https://www.crd.ca/media/file/jdf-subdivisions-0"
     },
     "Richmond": {
-      "BLD": "https://www.richmond.ca/__shared/assets/buildingreportdec6-dec12202683195.pdf",
-      "DEM": "https://www.richmond.ca/__shared/assets/demoreportdec6-dec12202683196.pdf"
+      "BLD": "https://www.richmond.ca/__shared/assets/buildingreportdec13-dec19202683228.pdf",
+      "DEM": "https://www.richmond.ca/__shared/assets/demoreportdec13-dec19202683229.pdf"
     },
     "Salt Spring": {
       "*": "https://islandstrust.bc.ca/island-planning/salt-spring/current-applications/"
