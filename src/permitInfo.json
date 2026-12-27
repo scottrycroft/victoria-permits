@@ -1,5 +1,5 @@
 {
-  "dateRetrieved": 1798282360,
+  "dateRetrieved": 1798370152,
   "permits": [
     {
       "primaryStreetName": "7103 BRENTWOOD DR",
@@ -118449,7 +118449,7 @@
     },
     {
       "primaryStreetName": "2298 LANSDOWNE RD",
-      "applicant": "MARKING DEVELOPMENTS",
+      "applicant": "",
       "cityApplicationType": "ZONING BYLAW AMENDMENT",
       "applicationType": "Rezoning",
       "folderNumber": "ZON00054",
@@ -118457,7 +118457,7 @@
       "addresses": [
         "2298 LANSDOWNE RD"
       ],
-      "status": "ACTIVE",
+      "status": "ARCHIVED",
       "purpose": "This is an application for a zoning bylaw amendment to rezone the the property from R-4 to allow a 13 unit townhouse project.",
       "progressSections": [
         {
@@ -118497,6 +118497,12 @@
           "endDate": 1760943600
         },
         {
+          "taskDescription": "File has been completed and is now closed.",
+          "taskType": "FILE COMPLETED",
+          "startDate": 1797231600,
+          "endDate": 1797231600
+        },
+        {
           "taskDescription": "Applicant to provide further information, revisions, and/or documentation as requested by staff.",
           "taskType": "*WITH APPLICANT",
           "startDate": 1748242800,
@@ -118529,12 +118535,6 @@
         {
           "taskDescription": "Meeting of Council to adopt the bylaw.",
           "taskType": "COUNCIL - FINAL ADOPTION",
-          "startDate": null,
-          "endDate": null
-        },
-        {
-          "taskDescription": "File has been completed and is now closed.",
-          "taskType": "FILE COMPLETED",
           "startDate": null,
           "endDate": null
         }
@@ -118576,7 +118576,7 @@
           "relatedPermitID": "OCP00009",
           "relatedPermitType": "OFFICIAL COMMUNITY PLAN AMENDMENT",
           "relatedPermitApplicationDate": 1721030400,
-          "relatedPermitStatus": "ACTIVE",
+          "relatedPermitStatus": "ARCHIVED",
           "relatedPermitDescription": "This is an application for an Amendment to the Official Community Plan to amend the land use designation of the property from Established Neighbourhoods to Multi-Unit Residential in order to allow a 13 unit townhouse project."
         },
         {
@@ -132977,7 +132977,7 @@
     },
     {
       "primaryStreetName": "813 DARWIN AVE",
-      "applicant": "CITY SPACES",
+      "applicant": "",
       "cityApplicationType": "DEVELOPMENT PERMIT AMENDMENT",
       "applicationType": "Development Permit",
       "folderNumber": "DPA01110",
@@ -132987,7 +132987,7 @@
         "833 DARWIN AVE",
         "837 DARWIN AVE"
       ],
-      "status": "ACTIVE",
+      "status": "ARCHIVED",
       "purpose": "TO CONSTRUCT A 6-STOREY MIXED-USE BUILDING WITH INSTITUTIONAL SPACE AND 90 UNITS OF NON-MARKET HOUSING",
       "progressSections": [
         {
@@ -149356,7 +149356,7 @@
     },
     {
       "primaryStreetName": "3271 ALDER ST",
-      "applicant": "WOODSMERE HOLDINGS CORP.",
+      "applicant": "",
       "cityApplicationType": "DEVELOPMENT PERMIT",
       "applicationType": "Development Permit",
       "folderNumber": "DPR01117",
@@ -149372,7 +149372,7 @@
         "907 CLOVERDALE AVE",
         "911 CLOVERDALE AVE"
       ],
-      "status": "ACTIVE",
+      "status": "ARCHIVED",
       "purpose": "** TENANT PROTECTION BYLAW DP ** TO DPR00923 TO REZONE FROM THE RD-1 TWO FAMILY & RS-6 SINGLE FAMILY DWELLING ZONES TO A SITE-SPECIFIC ZONE TO CONSTRUCT A 278 UNIT MIXED-USE (COMMERCIAL & MULTI-FAMILY RENTAL APARTMENT) DEVELOPMENT IN TWO BUILDINGS. VARIANCES ARE REQUESTED.",
       "progressSections": [
         {
@@ -149388,16 +149388,23 @@
           "endDate": 1778223600
         },
         {
-          "taskDescription": "Permit approved by delegated authority",
+          "taskDescription": "Application approved under Directors delegated authority",
           "taskType": "DELEGATED DEVELOPMENT PERMIT APPROVED",
-          "startDate": null,
-          "endDate": null
+          "startDate": 1794207600,
+          "endDate": 1794207600
         }
       ],
       "documents": [],
       "city": "Saanich",
       "lastUpdated": 1794048731,
       "relatedPermits": [
+        {
+          "relatedPermitID": "TRP23695",
+          "relatedPermitType": "TREE PERMIT",
+          "relatedPermitApplicationDate": 1794470400,
+          "relatedPermitStatus": "ACTIVE",
+          "relatedPermitDescription": "Tree permit in support of RBP01086, RBP01082, RBP01093, RBP01083, RBP01094, RBP01085, RBP01096, RBP01087, RBP01079, RBP01091, RBP01080, RBP01081 and RBP01092\n\nFor working within the protected root zone of trees on the site."
+        },
         {
           "relatedPermitID": "RBP01096",
           "relatedPermitType": "RESIDENTIAL BUILDING PERMIT",
@@ -149642,7 +149649,7 @@
     },
     {
       "primaryStreetName": "5885 WALLACE DR",
-      "applicant": "HOMEOWNER",
+      "applicant": "",
       "cityApplicationType": "DEVELOPMENT PERMIT",
       "applicationType": "Development Permit",
       "folderNumber": "DPR01120",
@@ -149650,7 +149657,7 @@
       "addresses": [
         "5885 WALLACE DR"
       ],
-      "status": "ACTIVE",
+      "status": "ARCHIVED",
       "purpose": "STREAMSIDE FOR TREE REMOVAL IN SDPA AND SPEA RESTORATION",
       "progressSections": [
         {
@@ -149700,6 +149707,12 @@
           "taskType": "REFERRALS REVIEW",
           "startDate": 1793257200,
           "endDate": 1793343600
+        },
+        {
+          "taskDescription": "Application approved under Directors delegated authority",
+          "taskType": "DELEGATED DEVELOPMENT PERMIT APPROVED",
+          "startDate": 1795503600,
+          "endDate": 1795503600
         }
       ],
       "documents": [],
@@ -150330,7 +150343,7 @@
     },
     {
       "primaryStreetName": "738 MILLER AVE",
-      "applicant": "KORS DEVELOPMENT SERVICES INC",
+      "applicant": "",
       "cityApplicationType": "DEVELOPMENT PERMIT",
       "applicationType": "Development Permit",
       "folderNumber": "DPR01127",
@@ -150338,7 +150351,7 @@
       "addresses": [
         "738 MILLER AVE"
       ],
-      "status": "ACTIVE",
+      "status": "ARCHIVED",
       "purpose": "**STREAMSIDE* - CONSTRUCTION OF SINGLE FAMILY DWELLING WITH SECONDARY SUITE & ACCESSORY BUILDING- OFFICE AND STORAGE.",
       "progressSections": [
         {
@@ -150418,6 +150431,12 @@
           "taskType": "REFERRALS REVIEW",
           "startDate": 1793689200,
           "endDate": 1793689200
+        },
+        {
+          "taskDescription": "Application approved under Directors delegated authority",
+          "taskType": "DELEGATED DEVELOPMENT PERMIT APPROVED",
+          "startDate": 1795590000,
+          "endDate": 1795590000
         }
       ],
       "documents": [
@@ -153246,7 +153265,7 @@
     },
     {
       "primaryStreetName": "5172 WEST SAANICH RD",
-      "applicant": "HOMEOWNER",
+      "applicant": "",
       "cityApplicationType": "DEVELOPMENT VARIANCE PERMIT",
       "applicationType": "Development Permit",
       "folderNumber": "DVP00560",
@@ -153254,7 +153273,7 @@
       "addresses": [
         "5172 WEST SAANICH RD"
       ],
-      "status": "ACTIVE",
+      "status": "ARCHIVED",
       "purpose": "VARIANCE TO FARM RESIDENTIAL FOOTPRINT",
       "progressSections": [
         {
@@ -153357,7 +153376,13 @@
           "taskDescription": "Council meeting scheduled to review application.  Agenda can be viewed at www.saanich.ca/agendas",
           "taskType": "COUNCIL MEETING",
           "startDate": 1795417200,
-          "endDate": null
+          "endDate": 1795590000
+        },
+        {
+          "taskDescription": "Application approved by Council - work must commence within 2 years from date of approval",
+          "taskType": "APPLICATION APPROVED BY COUNCIL",
+          "startDate": 1795590000,
+          "endDate": 1795590000
         }
       ],
       "documents": [],
@@ -153378,7 +153403,8 @@
           "relatedPermitStatus": "ACTIVE",
           "relatedPermitDescription": "ACCESSORY BUILDING - SHIPPING CONTAINER"
         }
-      ]
+      ],
+      "approvalStatus": "Approved"
     },
     {
       "primaryStreetName": "91 HARTLAND AVE",
@@ -161204,11 +161230,16 @@
       "status": "ACTIVE",
       "purpose": "Development variance permit to relax the setback from natural boundary from 15m to 0m to permit the construction of shoreline stabilization works",
       "progressSections": [],
-      "documents": [],
+      "documents": [
+        {
+          "docName": "SS_LTC2026-08-27_PLDVP20250460_SR.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/1.%20Staff%20Reports/SS_LTC2026-08-27_PLDVP20250460_SR.pdf"
+        }
+      ],
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Salt Spring",
-      "lastUpdated": 1798282651,
+      "lastUpdated": 1798368967,
       "relatedPermits": []
     },
     {
@@ -161278,11 +161309,16 @@
       "status": "ACTIVE",
       "purpose": "Application to vary subsection 4.4.1 to reduce the required setback from natural boundary of a water body from 15 metres to 0.9 metres to permit the renovation of, and an addition to, an existing single-family dwelling.",
       "progressSections": [],
-      "documents": [],
+      "documents": [
+        {
+          "docName": "ATT1_Draft Permit.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20260340%20-%20215%20Arbutus%20Rd%20(J.%20Town)/2.%20Proposed%20Bylaw%20or%20Permit/ATT1_Draft%20Permit.pdf"
+        }
+      ],
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Salt Spring",
-      "lastUpdated": 1798282651,
+      "lastUpdated": 1798368967,
       "relatedPermits": []
     },
     {
@@ -205926,7 +205962,7 @@
         "930 W 57TH AVENUE"
       ],
       "status": "ACTIVE",
-      "purpose": "High Density Housing / Commercial - New Building - To construct a Multiple Dwelling \"Multiplex\" with two three-storey 2-unit front buildings and two two-storey 1-unit rear buildings providing 5 surface parking spaces at the rear having access from the lane. \n\nThis permit is for Building 1\nFront Buildings: \nBP-2025-01614 - Building 1 (2 unit) - All docs and drwgs here\nBP-2025-01615 - Building 2 (2 unit)\nRear Buildings: \nBP-2025-01616 - Building 3 (1 unit)\nBP-2025-01617 - Building 4 (1 unit)\n\nBRB notes:\n1. Reviewed under 2019 VBBL\n2. Building to be sprinklered to NFPA 13D \n\nRev #1 - August 13, 2026 - JI\n1. Building 1 & 2: Revise cladding from hardie to stucco on the north & south elevations\n\nRev #2 - Dec 15/26 - JI\n1. Revised rear parking surface to black asphalt.\n2. Relocated all heat pumps.\n3. Added guardrails, gates and fencing at patios, porches and site perimeters.\n4. Added pavers to walkways, patios and porches, with softscape area measurements.\n5. Relocated strobe lights to porch areas for Units 932, 934, 2-930 and 2-936.\n6. Added stairs and railings between the front duplexes and stairs to the parking area between Units E and F.\nProject Value: $2,400,000.00\nProperty Use: Dwelling Uses\nSpecific Use: Multiple Dwelling\nNeighbourhood: Marpole\nContractor: MANAV Developments Inc",
+      "purpose": "High Density Housing / Commercial - New Building - To construct a Multiple Dwelling \"Multiplex\" with two three-storey 2-unit front buildings and two two-storey 1-unit rear buildings providing 5 surface parking spaces at the rear having access from the lane. \n\nThis permit is for Building 1\nFront Buildings: \nBP-2025-01614 - Building 1 (2 unit) - All docs and drwgs here\nBP-2025-01615 - Building 2 (2 unit)\nRear Buildings: \nBP-2025-01616 - Building 3 (1 unit)\nBP-2025-01617 - Building 4 (1 unit)\n\nBRB notes:\n1. Reviewed under 2019 VBBL\n2. Building to be sprinklered to NFPA 13D \n\nRev #1 - August 13, 2026 - JI\n1. Building 1 & 2: Revise cladding from hardie to stucco on the north & south elevations\n\nRev #2 - Dec 15/26 - JI\n1. Revised rear parking surface to black asphalt.\n2. Relocated all heat pumps.\n3. Added guardrails, gates and fencing at patios, porches and site perimeters.\n4. Added pavers to walkways, patios and porches, with softscape area measurements.\n5. Relocated strobe lights to porch areas for Units 932, 934, 2-930 and 2-936.\n6. Added stairs and railings between the front duplexes and stairs to the parking area between Units E and F.\n\nRev #3 (IN REVIEW) - JI\n1. Relocate firefighters path of travel \n2. Relocate strobe lights for Units\nProject Value: $2,400,000.00\nProperty Use: Dwelling Uses\nSpecific Use: Multiple Dwelling\nNeighbourhood: Marpole\nContractor: MANAV Developments Inc",
       "progressSections": [
         {
           "taskDescription": "Application Created",
@@ -205945,7 +205981,7 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Vancouver",
-      "lastUpdated": 1797591412,
+      "lastUpdated": 1798369016,
       "relatedPermits": [
         {
           "relatedPermitID": "BP-2025-01615",
@@ -208650,7 +208686,7 @@
         "551 E 10TH AVENUE"
       ],
       "status": "ACTIVE",
-      "purpose": "Certified Professional Program - New Building - To construct a 20-storey mixed-use building (176 secured market rental units) consisting of:\n  1st storey - child care facility (shell only); rental office; co-work space\n  2nd to 19th storeys - dwelling units; indoor & outdoor amenities on Level 2\n  20th storey - indoor & outdoor amenities\n\nall over 2 levels of underground parking accessed from the lane.\n\nNotes:\n1. This permit has been reviewed under the provisions of VBBL 2019.\n2. A radio antenna system is required.\n\nSTAGED CONSTRUCTION\nSTAGE I: Excavation & Shoring; Foundation up to Grade; Revisions to the Building’s Interior and Exterior per DPMA DP-2026-00269 (S.Yoo)\nISSUED: Nov. 3, 2026\n\nREVISION I: Change of General Contractor - In review\n\nSTAGE II: Full Construction - In review\nProject Value: $60,000,000.00\nProperty Use: Dwelling Uses, Institutional Uses\nSpecific Use: Mixed-Use Residential Building, Child Day Care Facility\nNeighbourhood: Mount Pleasant\nContractor: Hovercraft Builders Ltd",
+      "purpose": "Certified Professional Program - New Building - To construct a 20-storey mixed-use building (176 secured market rental units) consisting of:\n  1st storey - child care facility (shell only); rental office; co-work space\n  2nd to 19th storeys - dwelling units; indoor & outdoor amenities on Level 2\n  20th storey - indoor & outdoor amenities\n\nall over 2 levels of underground parking accessed from the lane.\n\nNotes:\n1. This permit has been reviewed under the provisions of VBBL 2019.\n2. A radio antenna system is required.\n\nSTAGED CONSTRUCTION\nSTAGE I: Excavation & Shoring; Foundation up to Grade; Revisions to the Building’s Interior and Exterior per DPMA DP-2026-00269 (S.Yoo)\nISSUED: Nov. 3, 2026\n\nREVISION I: Change of General Contractor (S.Yoo)\nISSUED: Dec. 24, 2026\n\nSTAGE II: Full Construction - In review\nProject Value: $60,000,000.00\nProperty Use: Dwelling Uses, Institutional Uses\nSpecific Use: Mixed-Use Residential Building, Child Day Care Facility\nNeighbourhood: Mount Pleasant\nContractor: Hovercraft Builders Ltd",
       "progressSections": [
         {
           "taskDescription": "Application Created",
@@ -208675,7 +208711,7 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Vancouver",
-      "lastUpdated": 1798282700,
+      "lastUpdated": 1798369016,
       "relatedPermits": [
         {
           "relatedPermitID": "DB-2025-03650",
@@ -227886,7 +227922,7 @@
         "2395 HARRISON DRIVE"
       ],
       "status": "ACTIVE",
-      "purpose": "High Density Housing / Commercial - New Building - To construct a three storey 6-unit Multiple Dwelling \"Multiplex\" with 5 surface parking spaces at the rear having access from the lane.\n\nBRB Notes:\n1. Reviewed under 2025 VBBL\n2. Part 5 Design required\n3. Sprinklered to Modified NFPA 13R\nProject Value: $2,500,000.00\nProperty Use: Dwelling Uses\nSpecific Use: Multiple Dwelling\nNeighbourhood: Victoria-Fraserview\nContractor: MEHSEM HOLDING LTD.",
+      "purpose": "High Density Housing / Commercial - New Building - ***PART 5***To construct a three storey 6-unit Multiple Dwelling \"Multiplex\" with 5 surface parking spaces at the rear having access from the lane.\n\nBRB Notes:\n1. Reviewed under 2025 VBBL\n2. Part 5 Design required\n3. Sprinklered to Modified NFPA 13R\nProject Value: $2,500,000.00\nProperty Use: Dwelling Uses\nSpecific Use: Multiple Dwelling\nNeighbourhood: Victoria-Fraserview\nContractor: MEHSEM HOLDING LTD.",
       "progressSections": [
         {
           "taskDescription": "Application Created",
@@ -227905,7 +227941,7 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Vancouver",
-      "lastUpdated": 1764144000,
+      "lastUpdated": 1798369016,
       "relatedPermits": [
         {
           "relatedPermitID": "DB-2026-00777",
@@ -230053,6 +230089,97 @@
       "longitude": -123.163117,
       "minor": true,
       "approvalStatus": "Approved"
+    },
+    {
+      "primaryStreetName": "5621 CULLODEN STREET",
+      "applicant": "Carman Kwan DBA: Architectural Collective Inc.",
+      "cityApplicationType": "New Building",
+      "applicationType": "Building Permit",
+      "folderNumber": "BP-2026-00145",
+      "applicationDate": 1768291200,
+      "addresses": [
+        "5621 CULLODEN STREET"
+      ],
+      "status": "ACTIVE",
+      "purpose": "High Density Housing / Commercial - New Building - To construct a Multiple Dwelling \"Multiplex\" with a three-storey 4-unit front building 1, and a two-storey 2-unit with an attached carport providing 4 parking spaces having vehicular access from the lane for building 2.\n\nBldg 1 - BP-2026-00145 (front) - all docs and drwgs here\nBldg 2 - BP-2026-00146 (rear)\n\nThis permit is for Building 1\n\nBRB notes:\n- Related to DP-2024-00957\n- R eviewed under VBBL 2025.\n- Sprinklered to Modified NFPA 13R as per bulletin 2025-003-BU\n- Part 5 Design\nProject Value: $2,100,000.00\nProperty Use: Dwelling Uses\nSpecific Use: Multiple Dwelling\nNeighbourhood: Kensington-Cedar Cottage\nContractor: 1067247 BC LTD",
+      "progressSections": [
+        {
+          "taskDescription": "Application Created",
+          "taskType": "",
+          "startDate": 1768291200,
+          "endDate": 1768291200
+        },
+        {
+          "taskDescription": "Permit Issued",
+          "taskType": "Approved",
+          "startDate": 1768291200,
+          "endDate": 1768291200
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Vancouver",
+      "lastUpdated": 1768291200,
+      "relatedPermits": [
+        {
+          "relatedPermitID": "BP-2026-00146",
+          "relatedPermitType": "Building Permit"
+        },
+        {
+          "relatedPermitID": "DB-2026-00731",
+          "relatedPermitType": "Demolition"
+        }
+      ],
+      "projectValue": 2100000,
+      "latitude": 49.233483,
+      "longitude": -123.078779,
+      "minor": true,
+      "approvalStatus": "Approved",
+      "storeys": 3
+    },
+    {
+      "primaryStreetName": "5623 CULLODEN STREET",
+      "applicant": "Carman Kwan DBA: Architectural Collective Inc.",
+      "cityApplicationType": "New Building",
+      "applicationType": "Building Permit",
+      "folderNumber": "BP-2026-00146",
+      "applicationDate": 1768291200,
+      "addresses": [
+        "5623 CULLODEN STREET"
+      ],
+      "status": "ACTIVE",
+      "purpose": "High Density Housing / Commercial - New Building - Bldg 2 - To construct a two-storey, 2-unit \"Multiplex\" with an attached carport providing 4 parking spaces having vehicular access from the lane.\n\nRefer to BP-2026-00145 for Bldg 1 (front) and site work\n\nBRB notes:\n- Related to DP-2024-00957\n- Reviewed under VBBL 2025.\n- Building to be sprinklered NFPA 13D\nProperty Use: Dwelling Uses\nSpecific Use: Dwelling Unit\nNeighbourhood: Kensington-Cedar Cottage",
+      "progressSections": [
+        {
+          "taskDescription": "Application Created",
+          "taskType": "",
+          "startDate": 1768291200,
+          "endDate": 1768291200
+        },
+        {
+          "taskDescription": "Permit Issued",
+          "taskType": "Approved",
+          "startDate": 1768291200,
+          "endDate": 1768291200
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Vancouver",
+      "lastUpdated": 1768291200,
+      "relatedPermits": [
+        {
+          "relatedPermitID": "BP-2026-00145",
+          "relatedPermitType": "Building Permit"
+        }
+      ],
+      "latitude": 49.233459,
+      "longitude": -123.078434,
+      "minor": true,
+      "approvalStatus": "Approved",
+      "storeys": 2
     },
     {
       "primaryStreetName": "135 E 47TH AVENUE",
@@ -235744,7 +235871,7 @@
         "1601 COLUMBIA STREET"
       ],
       "status": "ACTIVE",
-      "purpose": "Certified Professional Program - New Building - To construct a new 5-storey Elementary School (group A2) of Encapsulated Mass Timber Construction (EMTC) with a rooftop play area on the fifth storey with a total floor area is approximately 5,500sm accommodating 4 Kindergartens and 22 classrooms, a gymnasium and three multipurpose rooms for Child Care Facility. Flood Construction Level is 4.8m. \n\nThis is a CP Process Permit, and the applicant is Marc Aguanno, P. Eng., CP.\n\n***REVIEWED UNDER VBBL 2025 WITH AMENDMENTS EFFECTIVE ON FEB 03, 2026*** \n\nSTAGED CONSTRUCTION\nSTAGE 1: Piling and Excavation (Sep 27/26, A. Min)\n\nSTAGE 2: Full Construction (IN PROCESS)\n\nBuilding Review Branch Notes:\n- The south storage space behind garbage area should not be enclosed at anytime without a permit. \n- Service rooms must not be used for storage, and signs stating this must be posted in each room.\nProject Value: $59,000,000.00\nProperty Use: Institutional Uses\nSpecific Use: School - Elementary or Secondary\nNeighbourhood: Mount Pleasant\nContractor: Kinetic Construction Ltd",
+      "purpose": "Certified Professional Program - New Building - To construct a new 5-storey Elementary School (group A2) of Encapsulated Mass Timber Construction (EMTC) with a rooftop play area on the fifth storey with a total floor area is approximately 5,500sm accommodating 4 Kindergartens and 22 classrooms, a gymnasium and three multipurpose rooms for Child Care Facility. Flood Construction Level is 4.8m. \n\nThis is a CP Process Permit, and the applicant is Marc Aguanno, P. Eng., CP.\n\n***REVIEWED UNDER VBBL 2025 WITH AMENDMENTS EFFECTIVE ON FEB 03, 2026*** \n\nSTAGED CONSTRUCTION\nSTAGE 1: Piling and Excavation (Sep 27/26, A. Min)\n\nSTAGE 2: Full Construction (IN PROCESS)\n\nBuilding Review Branch Notes:\n- The south storage space behind garbage area should not be enclosed at anytime without a permit. \n- Service rooms must not be used for storage, and signs stating this must be posted in each room.\n\n- Class 2 Cooking Operation - see terms\nProject Value: $59,000,000.00\nProperty Use: Institutional Uses\nSpecific Use: School - Elementary or Secondary\nNeighbourhood: Mount Pleasant\nContractor: Kinetic Construction Ltd",
       "progressSections": [
         {
           "taskDescription": "Application Created",
@@ -235763,7 +235890,7 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Vancouver",
-      "lastUpdated": 1797332194,
+      "lastUpdated": 1798369016,
       "relatedPermits": [],
       "projectValue": 59000000,
       "latitude": 49.271556,
@@ -237446,6 +237573,94 @@
       "minor": true,
       "approvalStatus": "Approved",
       "storeys": 2
+    },
+    {
+      "primaryStreetName": "4866 COMMERCIAL STREET",
+      "applicant": "Terry Chen DBA: TChen Custom Homes / TC Studio",
+      "cityApplicationType": "New Building",
+      "applicationType": "Building Permit",
+      "folderNumber": "BP-2026-01802",
+      "applicationDate": 1780300800,
+      "addresses": [
+        "4866 COMMERCIAL STREET"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Low Density Housing - New Building - To construct a Multiple Dwelling “Multiplex” with a three-storey two-unit front building with two carport parking spaces, having vehicular access from the lane. \n\n1. Mechanical unit proposed – Exterior components located in the front and rear yard; Interior components located throughout the building\n2. Schedule B: (S. Hsu) P.Eng (604-322-7158) Structural & Geotechnical\n3. HPO: Residential Builder – Aurora Custom Homes Ltd.\n\nNote: This is a three-storey building pursuant to the Zoning and Development By-Law\n\nNote: The entire building to be sprinklered to 2 x NFPA 13D\n\nAddress Information:\nBUILDING 1 (NORTH) **PRIMARY\n#1 - 4866 Commercial St  - One Dwelling Unit (1st - 3rd floor)\n#2 - 4866 Commercial St  - One Dwelling Unit (1st - 3rd floor)\n\nAddress and suite numbers assigned as per approved plans for Fire and Emergency response. The address numbers are to be posted on the building to be visible from the street and the suite numbers are to be posted at the suite entries in accordance with the Building By-law prior to final inspection.\n\nBP-2026-01802 - Building #1 (NORTH) (Front Building)\nBP-2026-01803 - Building #2 (SOUTH) (Front Building)\n*Drawings and documents for site uploaded to BP-2026-01802\n\n***This permit is issued under the 2025 Vancouver Building By-law #14343 effective September 15, 2025.***\nProject Value: $950,000.00\nProperty Use: Dwelling Uses\nSpecific Use: Multiple Dwelling\nPermit Category: New Build - Low Density Housing\nNeighbourhood: Kensington-Cedar Cottage\nContractor: Aurora Custom Homes Ltd",
+      "progressSections": [
+        {
+          "taskDescription": "Application Created",
+          "taskType": "",
+          "startDate": 1780300800,
+          "endDate": 1780300800
+        },
+        {
+          "taskDescription": "Permit Issued",
+          "taskType": "Approved",
+          "startDate": 1780300800,
+          "endDate": 1780300800
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Vancouver",
+      "lastUpdated": 1780300800,
+      "relatedPermits": [
+        {
+          "relatedPermitID": "BP-2026-01803",
+          "relatedPermitType": "Building Permit"
+        }
+      ],
+      "projectValue": 950000,
+      "latitude": 49.240745,
+      "longitude": -123.067952,
+      "minor": true,
+      "approvalStatus": "Approved",
+      "storeys": 3
+    },
+    {
+      "primaryStreetName": "4868 COMMERCIAL STREET",
+      "applicant": "Terry Chen DBA: TChen Custom Homes / TC Studio",
+      "cityApplicationType": "New Building",
+      "applicationType": "Building Permit",
+      "folderNumber": "BP-2026-01803",
+      "applicationDate": 1780300800,
+      "addresses": [
+        "4868 COMMERCIAL STREET"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Low Density Housing - New Building - To construct a Multiple Dwelling “Multiplex” with a three-storey two-unit front building with two carport parking spaces, having vehicular access from the lane. \n\n1. Mechanical unit proposed – Exterior components located in the front and rear yard; Interior components located throughout the building\n2. Schedule B: (S. Hsu) P.Eng (604-322-7158) Structural & Geotechnical\n3. HPO: Residential Builder – Aurora Custom Homes Ltd.\n\nNote: This is a three-storey building pursuant to the Zoning and Development By-Law\n\nNote: The entire building to be sprinklered to 2 x NFPA 13D\n\nAddress Information:\nBUILDING 2 (SOUTH)\n#1 - 4868 Commercial St - One Dwelling Unit (1st - 3rd floor)\n#2 - 4868 Commercial St  - One Dwelling Unit (1st - 3rd floor)\n\nAddress and suite numbers assigned as per approved plans for Fire and Emergency response. The address numbers are to be posted on the building to be visible from the street and the suite numbers are to be posted at the suite entries in accordance with the Building By-law prior to final inspection.\n\nBP-2026-01802 - Building #1 (NORTH) (Front Building)\nBP-2026-01803 - Building #2 (SOUTH) (Front Building)\n*Drawings and documents for site uploaded to BP-2026-01802\n\n***This permit is issued under the 2025 Vancouver Building By-law #14343 effective September 15, 2025.***\nProject Value: $950,000.00\nProperty Use: Dwelling Uses\nSpecific Use: Multiple Dwelling\nPermit Category: New Build - Low Density Housing\nNeighbourhood: Kensington-Cedar Cottage\nContractor: Aurora Custom Homes Ltd",
+      "progressSections": [
+        {
+          "taskDescription": "Application Created",
+          "taskType": "",
+          "startDate": 1780300800,
+          "endDate": 1780300800
+        },
+        {
+          "taskDescription": "Permit Issued",
+          "taskType": "Approved",
+          "startDate": 1780300800,
+          "endDate": 1780300800
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Vancouver",
+      "lastUpdated": 1780300800,
+      "relatedPermits": [
+        {
+          "relatedPermitID": "BP-2026-01802",
+          "relatedPermitType": "Building Permit"
+        }
+      ],
+      "projectValue": 950000,
+      "latitude": 49.240738,
+      "longitude": -123.067626,
+      "minor": true,
+      "approvalStatus": "Approved",
+      "storeys": 3
     },
     {
       "primaryStreetName": "173 W 17TH AVENUE",
@@ -240033,6 +240248,84 @@
       "minor": true,
       "approvalStatus": "Approved",
       "storeys": 1
+    },
+    {
+      "primaryStreetName": "3936 PENTICTON STREET",
+      "applicant": "Paul  Heer",
+      "cityApplicationType": "New Building",
+      "applicationType": "Building Permit",
+      "folderNumber": "BP-2026-03334",
+      "applicationDate": 1791360000,
+      "addresses": [
+        "3936 PENTICTON STREET"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Low Density Housing - New Building - To construct a Multiple Dwelling \"Multiplex\" with a three-storey two-unit front building and a two-storey two-unit rear building with a carport providing 4 parking spaces having vehicular access from the lane.\n\n1. Mechanical unit proposed – Exterior component located in front yard & court yard. Interior component located in half storey closet.\n2. Schedule B: (S. A. SHIKDER) P.Eng (778.889.3740) Architectural item 1.5 & Structural\n3. Schedule B: (J. J. S. HUI) P.Eng (778.319.3403) Geotechnical\n4. HPO: Residential Builder - Heer Properties Group Corp.\n\nNote: This 3 storey building is pursuant to the Zoning and Development By-Law\n\nNote: The entire building to be sprinklered to 2 X NFPA 13D\n\nAddress Information:\n\nBuilding 1 (North)   \n#1-3936 Penticton St - One Dwelling Unit (north side, 1st-3rd floors)(New Primary)\n#2-3936 Penticton St - One Dwelling Unit (south side, 1st-3rd floors)\n\nAddress and suite numbers assigned as per approved plans for Fire and Emergency response. The address number is to be posted on the building to be visible from the street and the suite numbers are to be posted at the suite entries in accordance with the Building By-law prior to final inspection.\n\n***This permit is issued under the 2025 Vancouver Building By-law #14343 effective September 15, 2025.***\nProject Value: $722,500.00\nProperty Use: Dwelling Uses\nSpecific Use: Multiple Dwelling\nPermit Category: New Build - Low Density Housing\nNeighbourhood: Renfrew-Collingwood\nContractor: Heer Properties Group Corp",
+      "progressSections": [
+        {
+          "taskDescription": "Application Created",
+          "taskType": "",
+          "startDate": 1791360000,
+          "endDate": 1791360000
+        },
+        {
+          "taskDescription": "Permit Issued",
+          "taskType": "Approved",
+          "startDate": 1791360000,
+          "endDate": 1791360000
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Vancouver",
+      "lastUpdated": 1791360000,
+      "relatedPermits": [],
+      "projectValue": 722500,
+      "latitude": 49.2494,
+      "longitude": -123.052164,
+      "minor": true,
+      "approvalStatus": "Approved",
+      "storeys": 3
+    },
+    {
+      "primaryStreetName": "3938 PENTICTON STREET",
+      "applicant": "Paul  Heer",
+      "cityApplicationType": "New Building",
+      "applicationType": "Building Permit",
+      "folderNumber": "BP-2026-03335",
+      "applicationDate": 1791360000,
+      "addresses": [
+        "3938 PENTICTON STREET"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Low Density Housing - New Building - To construct a Multiple Dwelling \"Multiplex\" with a three-storey two-unit front building and a two-storey two-unit rear building with a carport providing 4 parking spaces having vehicular access from the lane.\n\n1. Mechanical unit proposed – Exterior component located in court yard & rear yard. Interior component located in second floor closet.\n2. Schedule B: (S. A. SHIKDER) P.Eng (778.889.3740) Architectural item 1.5 & Structural\n3. Schedule B: (J. J. S. HUI) P.Eng (778.319.3403) Geotechnical\n4. HPO: Residential Builder - Heer Properties Group Corp.\n\nNote: This 2 storey building is pursuant to the Zoning and Development By-Law\n\nNote: The entire building, INCLUDING CARPORT, to be sprinklered to 2 X NFPA 13D\n\nAddress Information:\n\nBuilding 2 (South) \n#1-3938 Penticton St - One Dwelling Unit (north side, 1st-2nd floors)\n#2-3938 Penticton St - One Dwelling Unit (south side, 1st-2nd floors)\n\nAddress and suite numbers assigned as per approved plans for Fire and Emergency response. The address number is to be posted on the building to be visible from the street and the suite numbers are to be posted at the suite entries in accordance with the Building By-law prior to final inspection.\n\n\n***This permit is issued under the 2025 Vancouver Building By-law #14343 effective September 15, 2025.***\nProject Value: $581,750.00\nProperty Use: Dwelling Uses\nSpecific Use: Multiple Dwelling\nPermit Category: New Build - Low Density Housing\nNeighbourhood: Renfrew-Collingwood\nContractor: Heer Properties Group Corp",
+      "progressSections": [
+        {
+          "taskDescription": "Application Created",
+          "taskType": "",
+          "startDate": 1791360000,
+          "endDate": 1791360000
+        },
+        {
+          "taskDescription": "Permit Issued",
+          "taskType": "Approved",
+          "startDate": 1791360000,
+          "endDate": 1791360000
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Vancouver",
+      "lastUpdated": 1791360000,
+      "relatedPermits": [],
+      "projectValue": 581750,
+      "latitude": 49.249384,
+      "longitude": -123.052164,
+      "minor": true,
+      "approvalStatus": "Approved",
+      "storeys": 3
     },
     {
       "primaryStreetName": "709 SW MARINE DRIVE",
@@ -336653,7 +336946,7 @@
     },
     {
       "primaryStreetName": "1114 ROCKLAND AVE",
-      "applicant": "SCOTT DAVIES",
+      "applicant": "",
       "cityApplicationType": "Pre-Application (CALUC)",
       "applicationType": "Pre-Application",
       "folderNumber": "CLC00489",
@@ -336661,8 +336954,8 @@
       "addresses": [
         "1114 ROCKLAND AVE"
       ],
-      "status": "ACTIVE",
-      "purpose": "Applicants are required to complete additional Application Consultation with the neighbourhood Community Association Land Use Committee (CALUC) due to changes in the proposal. See Rezoning Application No. 00855 for historical submissions.\n\nLooking for details?\n\nView the plans\nContact the applicant\nContact the appropriate CALUC\nContact City staff\nVoice your opinion here. Your comments will be provided to the applicant, CALUC, and City.",
+      "status": "ARCHIVED",
+      "purpose": "Applicants are required to complete additional Application Consultation with the neighbourhood Community Association Land Use Committee (CALUC) due to changes in the proposal. See Rezoning Application No. 00855 for historical submissions.\n\nLooking for details?\n\nView the plans\nContact the applicant\nContact the appropriate CALUC\nContact City staff\nPlease note that the preliminary comment period for this proposal is now closed. You may submit feedback about this proposal directly to Mayor and Council at  mayorandcouncil@victoria.ca",
       "progressSections": [],
       "documents": [
         {
@@ -349117,7 +349410,7 @@
     },
     {
       "primaryStreetName": "1780 FORT ST",
-      "applicant": "SILVIA BONET",
+      "applicant": "",
       "cityApplicationType": "DELEGATED DEVELOPMENT PERMIT",
       "applicationType": "Development Permit",
       "folderNumber": "DDP01184",
@@ -349125,7 +349418,7 @@
       "addresses": [
         "1780 FORT ST"
       ],
-      "status": "ACTIVE",
+      "status": "ARCHIVED",
       "purpose": "The City is considering a Delegated Development Permit to replace the windows and cladding.\n\nUnder the site’s existing zoning, the application may be permitted; however, it requires staff review against city policy/guidelines and a decision of the Director of Planning. This information is being shared to keep the community informed.",
       "progressSections": [
         {
@@ -349137,8 +349430,8 @@
         {
           "taskDescription": "Applicant receives written confirmation signed by staff that delegated development permit has been approved and registered on Title\n\nStatus - Complete - Admin",
           "taskType": "Development Permit Issued",
-          "startDate": null,
-          "endDate": null
+          "startDate": 1794898800,
+          "endDate": 1794898800
         }
       ],
       "documents": [
@@ -349149,7 +349442,8 @@
       ],
       "city": "Victoria",
       "lastUpdated": 1793962350,
-      "relatedPermits": []
+      "relatedPermits": [],
+      "approvalStatus": "Approved"
     },
     {
       "primaryStreetName": "210 MARY ST",
@@ -349374,7 +349668,7 @@
     },
     {
       "primaryStreetName": "610 HERALD ST",
-      "applicant": "N/A",
+      "applicant": "",
       "cityApplicationType": "DELEGATED DEVELOPMENT PERMIT",
       "applicationType": "Development Permit",
       "folderNumber": "DDP01188",
@@ -349382,30 +349676,30 @@
       "addresses": [
         "610 HERALD ST"
       ],
-      "status": "ACTIVE",
+      "status": "ARCHIVED",
       "purpose": "The City is reviewing a Delegated Development Permit application for revisions by adding an enclosure on Level 5 to access a common roof amenity deck, adding common area accordingly, and adding brick cladding to the prominent corner to improve the architectural quality and material durability.\n\nUnder the site’s existing zoning, the application may be permitted; however, it requires staff review against city policy/guidelines and a decision of the Director of Planning. This information is being shared to keep the community informed.",
       "progressSections": [
         {
           "taskDescription": "This task tracks the time an application is being reviewed by staff.\nSTART DATE: Should indicate day 1 of staff review (mark as IN-PROGRESS).\nEND DATE: Should indicate the day review comments were sent to the applicant (COMPLETED).",
           "taskType": "Staff Review Application",
           "startDate": 1793689200,
-          "endDate": null
+          "endDate": 1795071600
         },
         {
           "taskDescription": "Applicant receives written confirmation signed by staff that delegated development permit has been approved and registered on Title\n\nStatus - Complete - Admin",
           "taskType": "Development Permit Issued",
-          "startDate": null,
-          "endDate": null
+          "startDate": 1795417200,
+          "endDate": 1795417200
         }
       ],
       "documents": [
         {
-          "docName": "2026-11-03 - Plans_Submission_Architectural.pdf",
-          "docURL": "https://tender.victoria.ca/webapps/ourcity/Prospero/FileDownload.aspx?fileId=C962AE30-52A6-4030-B036-D442B55B3970&folderId=wGT94iF15UevXwCJiTn/Xg"
-        },
-        {
           "docName": "2026-11-03 - Plans_Submission_Architectural_Bubbled.pdf",
           "docURL": "https://tender.victoria.ca/webapps/ourcity/Prospero/FileDownload.aspx?fileId=D1216FEA-D71A-4FB0-8F66-8054E1E272E2&folderId=wGT94iF15UevXwCJiTn/Xg"
+        },
+        {
+          "docName": "FINAL APPROVED PLANS",
+          "docURL": "https://tender.victoria.ca/webapps/ourcity/Prospero/FileDownload.aspx?fileId=C962AE30-52A6-4030-B036-D442B55B3970&folderId=wGT94iF15UevXwCJiTn/Xg"
         }
       ],
       "city": "Victoria",
@@ -349425,7 +349719,8 @@
           "relatedPermitStatus": "ARCHIVED",
           "relatedPermitDescription": "APPROVED BY COUNCIL SEPTEMBER 9, 2021.\n\nThe City is considering a Development Permit with Variance application for a rental residential building with ground floor commercial."
         }
-      ]
+      ],
+      "approvalStatus": "Approved"
     },
     {
       "primaryStreetName": "933 CONVENT PL",
@@ -349491,7 +349786,7 @@
     },
     {
       "primaryStreetName": "1952 BAY ST",
-      "applicant": "URIAH MARSMAN",
+      "applicant": "",
       "cityApplicationType": "DELEGATED DEVELOPMENT PERMIT",
       "applicationType": "Development Permit",
       "folderNumber": "DDP01190",
@@ -349499,20 +349794,14 @@
       "addresses": [
         "1952 BAY ST"
       ],
-      "status": "ACTIVE",
+      "status": "ARCHIVED",
       "purpose": "The City is considering a Delegated Development Permit application to increase lot coverage for a secure bicycle shelter.\n\nUnder the site’s existing zoning, the application may be permitted; however, it requires staff review against city policy/guidelines and a decision of the Director of Planning. This information is being shared to keep the community informed.",
       "progressSections": [
         {
-          "taskDescription": "This task tracks the time an application is being reviewed by staff.\nSTART DATE: Should indicate day 1 of staff review (mark as IN-PROGRESS).\nEND DATE: Should indicate the day review comments were sent to the applicant (COMPLETED).",
-          "taskType": "Staff Review Application",
-          "startDate": null,
-          "endDate": null
-        },
-        {
           "taskDescription": "Applicant receives written confirmation signed by staff that delegated development permit has been approved and registered on Title\n\nStatus - Complete - Admin",
           "taskType": "Development Permit Issued",
-          "startDate": null,
-          "endDate": null
+          "startDate": 1794553200,
+          "endDate": 1794553200
         }
       ],
       "documents": [],
@@ -349523,10 +349812,11 @@
           "relatedPermitID": "DDV00114",
           "relatedPermitType": "Delegated Development Variance Permit",
           "relatedPermitApplicationDate": 1788336000,
-          "relatedPermitStatus": "ACTIVE",
+          "relatedPermitStatus": "ARCHIVED",
           "relatedPermitDescription": "APPLICATION RETIRED: X-REFERENCE DDP01190\nThe City is considering a Delegated Development Variance Permit application to increase lot coverage for a secure bicycle shelter.\n\nUnder the site’s existing zoning, the application may be permitted; however, it requires staff review against city policy/guidelines and a decision of the Director of Planning. This information is being shared to keep the community informed."
         }
-      ]
+      ],
+      "approvalStatus": "Approved"
     },
     {
       "primaryStreetName": "980 HEYWOOD AVE",
@@ -367777,7 +368067,7 @@
     },
     {
       "primaryStreetName": "933 CONVENT PL",
-      "applicant": "JULIAN WEST",
+      "applicant": "",
       "cityApplicationType": "Development Permit with Variance",
       "applicationType": "Development Permit",
       "folderNumber": "DPV00213",
@@ -367786,8 +368076,8 @@
         "933 CONVENT PL",
         "935 CONVENT PL"
       ],
-      "status": "ACTIVE",
-      "purpose": "The City is considering a Development Permit with Variance application to construct a multiple dwelling building with variance for parking.",
+      "status": "ARCHIVED",
+      "purpose": "APPLICATION RETIRED: X-REFERENCE DDP01189 The City is considering a Development Permit with Variance application to construct a multiple dwelling building with variance for parking.",
       "progressSections": [
         {
           "taskDescription": "City receives updated plans from the applicant",
@@ -367812,42 +368102,6 @@
           "taskType": "Staff Review of Revised Plans",
           "startDate": 1792566000,
           "endDate": 1793170800
-        },
-        {
-          "taskDescription": "Application is circulated to City departments for review and comment",
-          "taskType": "Application Review by City",
-          "startDate": 1783407600,
-          "endDate": null
-        },
-        {
-          "taskDescription": "Meeting date of the Advisory Design Panel (ADP) - Public Meeting",
-          "taskType": "Advisory Design Panel (ADP) Meeting",
-          "startDate": null,
-          "endDate": null
-        },
-        {
-          "taskDescription": "Meeting date of the HAPL  - OPEN TO THE PUBLIC\nSCHEDULED - Admin - Meeting date has been set\nCOMPLETED - Admin - Meeting has been completed",
-          "taskType": "Heritage Advisory Panel (HAPL) Meeting",
-          "startDate": null,
-          "endDate": null
-        },
-        {
-          "taskDescription": "Meeting date of the Committee of the Whole (COTW)\n\nSetting to SCHEDULED:\n1. Enter the actual start date as the date of scheduled COTW meeting\n2. Enter your name as the resource\n3. Mark task as SCHEDULED\n\nMarking the task as SCHEDULED triggers:\n1. Auto email to OurCity Subscribers\n2. Auto email to applicant notifying them of the meeting\n(see events)\n\nSetting to COMPLETED:\n1. Enter the end date as the date of the completed COTW meeting\n2. Mark task as COMPLETED",
-          "taskType": "Committee of the Whole Meeting (COTW)",
-          "startDate": null,
-          "endDate": null
-        },
-        {
-          "taskDescription": "Meeting date for Council to hold the Opportunity for Public Comment and to hear presentations from the applicant and the public.\n\nSetting to SCHEDULED:\n1. Enter the actual start date as the date of scheduled Council meeting\n2. Enter your name as the resource\n3. Mark task as SCHEDULED\n\nMarking the task as SCHEDULED triggers:\n1. Auto email to OurCity Subscribers\n2. Auto email to applicant notifying them of the meeting\n(see events)\n\nSetting to COMPLETED:\n1. Enter the end date as the date of the completed Council meeting\n2. Mark task as COMPLETED",
-          "taskType": "Council Meeting - Public Comment",
-          "startDate": null,
-          "endDate": null
-        },
-        {
-          "taskDescription": "Meeting date for Council to consider approving the application.\n\nSetting to SCHEDULED:\n1. Enter the actual start date as the date of scheduled Council meeting\n2. Enter your name as the resource\n3. Mark task as SCHEDULED\n\nMarking the task as SCHEDULED triggers:\n1. Auto email to OurCity Subscribers\n2. Auto email to applicant notifying them of the meeting\n(see events)\n\nSetting to COMPLETED:\n1. Enter the end date as the date of the completed Council meeting\n2. Mark task as COMPLETED",
-          "taskType": "Council Meeting",
-          "startDate": null,
-          "endDate": null
         }
       ],
       "documents": [
@@ -367871,6 +368125,13 @@
       "city": "Victoria",
       "lastUpdated": 1793271142,
       "relatedPermits": [
+        {
+          "relatedPermitID": "DDP01189",
+          "relatedPermitType": "DELEGATED DEVELOPMENT PERMIT",
+          "relatedPermitApplicationDate": 1793347200,
+          "relatedPermitStatus": "ACTIVE",
+          "relatedPermitDescription": "The City is considering a Delegated Development Permit application to construct three multiple dwelling buildings with variances.\n\nUnder the site’s existing zoning, the application may be permitted; however, it requires staff review against city policy/guidelines and a decision of the Director of Planning. This information is being shared to keep the community informed."
+        },
         {
           "relatedPermitID": "CLC00450",
           "relatedPermitType": "Pre-Application (CALUC)",
@@ -367899,7 +368160,8 @@
           "relatedPermitStatus": "ARCHIVED",
           "relatedPermitDescription": "During the COVID-19 pandemic, development application plans will be posted here as a substitute for the Community Association Land Use Committee (CALUC) Community Meeting.\n\nLooking for details?\n\nView the plans under Documents below\nContact the applicant noted above\nContact the appropriate CALUC\nContact City staff for information on the Rezoning process\n\n\nPlease note that the preliminary comment period for this proposal is now closed. You may submit feedback about this proposal directly to Mayor and Council at  mayorandcouncil@victoria.ca \n\nIf a Rezoning Application has been submitted, it will be listed below under “Related Permits and Applications”."
         }
-      ]
+      ],
+      "approvalStatus": "Superseded"
     },
     {
       "primaryStreetName": "970 WALKER ST",
