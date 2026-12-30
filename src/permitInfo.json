@@ -1,5 +1,5 @@
 {
-  "dateRetrieved": 1798541602,
+  "dateRetrieved": 1798627897,
   "permits": [
     {
       "primaryStreetName": "7103 BRENTWOOD DR",
@@ -22162,8 +22162,13 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Delta",
-      "lastUpdated": 1790333781,
-      "relatedPermits": [],
+      "lastUpdated": 1798628193,
+      "relatedPermits": [
+        {
+          "relatedPermitID": "BP023600",
+          "relatedPermitType": "Development Permit"
+        }
+      ],
       "latitude": 49.137827,
       "longitude": -122.900859,
       "minor": true
@@ -23926,6 +23931,28 @@
       "longitude": -123.049284
     },
     {
+      "primaryStreetName": "6 422 RED BARN BLVD",
+      "applicant": "",
+      "cityApplicationType": "Residential",
+      "applicationType": "Development Permit",
+      "folderNumber": "BP023566",
+      "applicationDate": 1798628193,
+      "addresses": [
+        "6 422 RED BARN BLVD"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Residential - New Construction - Single Detached Dwelling",
+      "progressSections": [],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Delta",
+      "lastUpdated": 1798628193,
+      "relatedPermits": [],
+      "latitude": 49.010534,
+      "longitude": -123.049269
+    },
+    {
       "primaryStreetName": "7 422 RED BARN BLVD",
       "applicant": "",
       "cityApplicationType": "Residential",
@@ -24012,6 +24039,77 @@
       "relatedPermits": [],
       "latitude": 49.010544,
       "longitude": -123.049839
+    },
+    {
+      "primaryStreetName": "11 422 RED BARN BLVD",
+      "applicant": "",
+      "cityApplicationType": "Residential",
+      "applicationType": "Development Permit",
+      "folderNumber": "BP023571",
+      "applicationDate": 1798628193,
+      "addresses": [
+        "11 422 RED BARN BLVD"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Residential - New Construction - Single Detached Dwelling",
+      "progressSections": [],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Delta",
+      "lastUpdated": 1798628193,
+      "relatedPermits": [],
+      "latitude": 49.010532,
+      "longitude": -123.05
+    },
+    {
+      "primaryStreetName": "11621 74 AVE",
+      "applicant": "",
+      "cityApplicationType": "Residential",
+      "applicationType": "Development Permit",
+      "folderNumber": "BP023600",
+      "applicationDate": 1798628193,
+      "addresses": [
+        "11621 74 AVE"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Decommission unauthorized secondary suites",
+      "progressSections": [],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Delta",
+      "lastUpdated": 1798628193,
+      "relatedPermits": [
+        {
+          "relatedPermitID": "BP023232",
+          "relatedPermitType": "Development Permit"
+        }
+      ],
+      "latitude": 49.137827,
+      "longitude": -122.900859
+    },
+    {
+      "primaryStreetName": "4444 54A ST",
+      "applicant": "",
+      "cityApplicationType": "Residential",
+      "applicationType": "Development Permit",
+      "folderNumber": "BP023610",
+      "applicationDate": 1798628193,
+      "addresses": [
+        "4444 54A ST"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Construction of  two secondary suites",
+      "progressSections": [],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Delta",
+      "lastUpdated": 1798628193,
+      "relatedPermits": [],
+      "latitude": 49.084298,
+      "longitude": -123.072131
     },
     {
       "primaryStreetName": "429 Lampson Street",
@@ -134817,11 +134915,17 @@
           "taskType": "REFERRALS REVIEW",
           "startDate": 1797404400,
           "endDate": 1797836400
+        },
+        {
+          "taskDescription": "Council meeting scheduled to review application.  Agenda can be viewed at www.saanich.ca/agendas",
+          "taskType": "COUNCIL MEETING",
+          "startDate": null,
+          "endDate": null
         }
       ],
       "documents": [],
       "city": "Saanich",
-      "lastUpdated": 1797936692,
+      "lastUpdated": 1798627900,
       "relatedPermits": []
     },
     {
@@ -134880,9 +134984,22 @@
           "endDate": null
         }
       ],
-      "documents": [],
+      "documents": [
+        {
+          "docName": "PLAN_CIVIL_DEC 10 2026",
+          "docURL": "https://online.saanich.ca/Tempest/OurCity/Prospero/FileDownload.aspx?fileId=BBC08605-F965-474D-8C51-BEEDAF550D04&folderId=53027C261214114952676581"
+        },
+        {
+          "docName": "PLANS_ELEVATIONS_DEC 10 2026",
+          "docURL": "https://online.saanich.ca/Tempest/OurCity/Prospero/FileDownload.aspx?fileId=7A9A1BFD-6C3F-40EE-8E98-B110F716C362&folderId=53027C261214114952676581"
+        },
+        {
+          "docName": "PLANS_LANDSCAPE_DEC 10 2026",
+          "docURL": "https://online.saanich.ca/Tempest/OurCity/Prospero/FileDownload.aspx?fileId=D6549DB9-6384-42A7-92A3-F4EBA08472D7&folderId=53027C261214114952676581"
+        }
+      ],
       "city": "Saanich",
-      "lastUpdated": 1798023096,
+      "lastUpdated": 1798627900,
       "relatedPermits": [
         {
           "relatedPermitID": "DPR01138",
@@ -147013,7 +147130,7 @@
         {
           "taskDescription": "Council meeting scheduled to review application.  Agenda can be viewed at www.saanich.ca/agendas",
           "taskType": "COUNCIL MEETING",
-          "startDate": null,
+          "startDate": 1800860400,
           "endDate": null
         }
       ],
@@ -147036,7 +147153,7 @@
         }
       ],
       "city": "Saanich",
-      "lastUpdated": 1797072715,
+      "lastUpdated": 1798627900,
       "relatedPermits": [
         {
           "relatedPermitID": "REZ00799",
@@ -151774,18 +151891,18 @@
           "taskDescription": "File Manager review of application for completeness",
           "taskType": "FILE MANAGER INTAKE",
           "startDate": 1798009200,
-          "endDate": null
+          "endDate": 1798527600
         },
         {
-          "taskDescription": "Application circulated internally to District Departments and to external agencies for review and comment",
-          "taskType": "REFERRALS",
-          "startDate": null,
+          "taskDescription": "District departments require further information, revisions, or documentation from applicant",
+          "taskType": "APPLICANT TO PROVIDE ADDITIONAL INFORMATION",
+          "startDate": 1798527600,
           "endDate": null
         }
       ],
       "documents": [],
       "city": "Saanich",
-      "lastUpdated": 1798009200,
+      "lastUpdated": 1798627900,
       "relatedPermits": [
         {
           "relatedPermitID": "DVP00564",
@@ -161353,16 +161470,12 @@
         {
           "docName": "SS-PLDVP20260446_Permit_Proposed.pdf",
           "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20260446%20-%20377%20Lower%20Ganges%20Rd%20(R.%20Moray)/2.%20Proposed%20Bylaw%20or%20Permit/SS-PLDVP20260446_Permit_Proposed.pdf"
-        },
-        {
-          "docName": "SS-PLDVP20260446_Notice_Final.pdf",
-          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20260446%20-%20377%20Lower%20Ganges%20Rd%20(R.%20Moray)/4.%20Community%20Consultation/SS-PLDVP20260446_Notice_Final.pdf"
         }
       ],
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Salt Spring",
-      "lastUpdated": 1798541876,
+      "lastUpdated": 1798628164,
       "relatedPermits": []
     },
     {
@@ -161572,6 +161685,10 @@
       "progressSections": [],
       "documents": [
         {
+          "docName": "PLRZ20250331_SS-LTC-2026-12-17_SR-Ext.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLRZ20250331%20-%20230%20Smith%20Rd/1.%20Staff%20Reports/PLRZ20250331_SS-LTC-2026-12-17_SR-Ext.pdf"
+        },
+        {
           "docName": "SS-LTC_2026-04-09_PLRZ20250331_StaffReport_FINAL.pdf",
           "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLRZ20250331%20-%20230%20Smith%20Rd/1.%20Staff%20Reports/SS-LTC_2026-04-09_PLRZ20250331_StaffReport_FINAL.pdf"
         },
@@ -161583,7 +161700,7 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Salt Spring",
-      "lastUpdated": 1794999362,
+      "lastUpdated": 1798628164,
       "relatedPermits": []
     },
     {
@@ -161625,6 +161742,10 @@
       "purpose": "Application to amend the LUB to allow the commercial use",
       "progressSections": [],
       "documents": [
+        {
+          "docName": "PLRZ20260013_SS-LTC-2026-12-17_SR-Ext.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLRZ20260013%20-%20116%20Jackson%20Ave%20(M.Ogilive)/1.%20Staff%20Reports/PLRZ20260013_SS-LTC-2026-12-17_SR-Ext.pdf"
+        },
         {
           "docName": "SS-PLRZ20260013_2026-03-19_SS-LTC-StaffReport_FINAL.pdf",
           "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLRZ20260013%20-%20116%20Jackson%20Ave%20(M.Ogilive)/1.%20Staff%20Reports/SS-PLRZ20260013_2026-03-19_SS-LTC-StaffReport_FINAL.pdf"
@@ -161725,7 +161846,7 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Salt Spring",
-      "lastUpdated": 1795604084,
+      "lastUpdated": 1798628164,
       "relatedPermits": []
     },
     {
@@ -345680,7 +345801,7 @@
         {
           "taskDescription": "Updated information and plans are recirculated for staff review\nReview Start and End Date on the permit tracker is based on this task start and end date.\nStatus - In-Progress - Admin - email is sent out for staff reviews to be done\nStatus - Complete - Admin / Planner - full review is complete",
           "taskType": "Staff Review of Revised Plans",
-          "startDate": null,
+          "startDate": 1798009200,
           "endDate": null
         },
         {
@@ -345743,7 +345864,7 @@
         }
       ],
       "city": "Victoria",
-      "lastUpdated": 1798109518,
+      "lastUpdated": 1798627900,
       "relatedPermits": [],
       "storeys": 2
     },
@@ -350402,6 +350523,37 @@
       ]
     },
     {
+      "primaryStreetName": "3147 DOUGLAS ST",
+      "applicant": "FEENY CHEN",
+      "cityApplicationType": "DELEGATED DEVELOPMENT PERMIT",
+      "applicationType": "Development Permit",
+      "folderNumber": "DDP01205",
+      "applicationDate": 1798009200,
+      "addresses": [
+        "3147 DOUGLAS ST"
+      ],
+      "status": "ACTIVE",
+      "purpose": "The City is considering a Delegated Development Permit application for exterior changes.\n\nUnder the site’s existing zoning, the application may be permitted; however, it requires staff review against city policy/guidelines and a decision of the Director of Planning. This information is being shared to keep the community informed.",
+      "progressSections": [
+        {
+          "taskDescription": "This task tracks the time an application is being reviewed by staff.\nSTART DATE: Should indicate day 1 of staff review (mark as IN-PROGRESS).\nEND DATE: Should indicate the day review comments were sent to the applicant (COMPLETED).",
+          "taskType": "Staff Review Application",
+          "startDate": 1798009200,
+          "endDate": null
+        },
+        {
+          "taskDescription": "Applicant receives written confirmation signed by staff that delegated development permit has been approved and registered on Title\n\nStatus - Complete - Admin",
+          "taskType": "Development Permit Issued",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "documents": [],
+      "city": "Victoria",
+      "lastUpdated": 1798009200,
+      "relatedPermits": []
+    },
+    {
       "primaryStreetName": "1721 ADANAC ST",
       "applicant": "MARK ASHBY",
       "cityApplicationType": "DELEGATED DEVELOPMENT PERMIT",
@@ -350446,6 +350598,37 @@
           "relatedPermitDescription": "The City is considering a Development Permit with Variance application to construct a six-unit Missing Middle houseplex.\n\nUnder the site’s existing zoning, the application may be permitted; however, it requires staff review against city policy/guidelines and a decision of the Director of Planning. This information is being shared to keep the community informed."
         }
       ]
+    },
+    {
+      "primaryStreetName": "1010 VIEW ST",
+      "applicant": "SAMEER HASHAM",
+      "cityApplicationType": "DELEGATED DEVELOPMENT PERMIT",
+      "applicationType": "Development Permit",
+      "folderNumber": "DDP01208",
+      "applicationDate": 1798527600,
+      "addresses": [
+        "1010 VIEW ST"
+      ],
+      "status": "ACTIVE",
+      "purpose": "The City is reviewing a Delegated Development Permit application for building envelope renewal.\n\nUnder the site’s existing zoning, the application may be permitted; however, it requires staff review against city policy/guidelines and a decision of the Director of Planning. This information is being shared to keep the community informed.",
+      "progressSections": [
+        {
+          "taskDescription": "This task tracks the time an application is being reviewed by staff.\nSTART DATE: Should indicate day 1 of staff review (mark as IN-PROGRESS).\nEND DATE: Should indicate the day review comments were sent to the applicant (COMPLETED).",
+          "taskType": "Staff Review Application",
+          "startDate": 1798527600,
+          "endDate": null
+        },
+        {
+          "taskDescription": "Applicant receives written confirmation signed by staff that delegated development permit has been approved and registered on Title\n\nStatus - Complete - Admin",
+          "taskType": "Development Permit Issued",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "documents": [],
+      "city": "Victoria",
+      "lastUpdated": 1798527600,
+      "relatedPermits": []
     },
     {
       "primaryStreetName": "2 PAUL KANE PL",
@@ -375022,6 +375205,111 @@
           "relatedPermitDescription": "Applicants are required to complete Pre-Application Consultation with the neighbourhood Community Association Land Use Committee (CALUC) in advance of submitting a rezoning or OCP amendment application to the City.\n\nLooking for details?\n\nView the plans\nContact the applicant\nContact the appropriate CALUC\nContact City staff\n\nPlease note that the preliminary comment period for this proposal is now closed. You may submit feedback about this proposal directly to Mayor and Council at  mayorandcouncil@victoria.ca"
         }
       ]
+    },
+    {
+      "primaryStreetName": "3189 FIFTH ST",
+      "applicant": "RUS COLLINS",
+      "cityApplicationType": "Development Permit with Variance",
+      "applicationType": "Development Permit",
+      "folderNumber": "DPV00316",
+      "applicationDate": 1798009200,
+      "addresses": [
+        "3189 FIFTH ST"
+      ],
+      "status": "ACTIVE",
+      "purpose": "The City is considering a Development Permit with Variance application to facilitate creating a new lot via panhandle access and reduce the minimum street frontage.",
+      "progressSections": [
+        {
+          "taskDescription": "Application is received by the City",
+          "taskType": "Application Received",
+          "startDate": 1798009200,
+          "endDate": 1798009200
+        },
+        {
+          "taskDescription": "Application is circulated to City departments for review and comment",
+          "taskType": "Application Review by City",
+          "startDate": 1798009200,
+          "endDate": null
+        },
+        {
+          "taskDescription": "Meeting date of the Committee of the Whole (COTW)\n\nSetting to SCHEDULED:\n1. Enter the actual start date as the date of scheduled COTW meeting\n2. Enter your name as the resource\n3. Mark task as SCHEDULED\n\nMarking the task as SCHEDULED triggers:\n1. Auto email to OurCity Subscribers\n2. Auto email to applicant notifying them of the meeting\n(see events)\n\nSetting to COMPLETED:\n1. Enter the end date as the date of the completed COTW meeting\n2. Mark task as COMPLETED",
+          "taskType": "Committee of the Whole Meeting (COTW)",
+          "startDate": null,
+          "endDate": null
+        },
+        {
+          "taskDescription": "Meeting date for Council to consider approving the application.\n\nSetting to SCHEDULED:\n1. Enter the actual start date as the date of scheduled Council meeting\n2. Enter your name as the resource\n3. Mark task as SCHEDULED\n\nMarking the task as SCHEDULED triggers:\n1. Auto email to OurCity Subscribers\n2. Auto email to applicant notifying them of the meeting\n(see events)\n\nSetting to COMPLETED:\n1. Enter the end date as the date of the completed Council meeting\n2. Mark task as COMPLETED",
+          "taskType": "Council Meeting",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "documents": [
+        {
+          "docName": "2026-12-23 - Letter to Mayor and Council.pdf",
+          "docURL": "https://tender.victoria.ca/webapps/ourcity/Prospero/FileDownload.aspx?fileId=30441C261223153511264229&folderId=30441C261223094220305541"
+        },
+        {
+          "docName": "2026-12-23 - Plans_Submission.pdf",
+          "docURL": "https://tender.victoria.ca/webapps/ourcity/Prospero/FileDownload.aspx?fileId=30441C261223153511273143&folderId=30441C261223094220305541"
+        }
+      ],
+      "city": "Victoria",
+      "lastUpdated": 1798009200,
+      "relatedPermits": []
+    },
+    {
+      "primaryStreetName": "603 PANDORA AVE",
+      "applicant": "KIERAN LYNCH",
+      "cityApplicationType": "Development Permit with Variance",
+      "applicationType": "Development Permit",
+      "folderNumber": "DPV00317",
+      "applicationDate": 1798009200,
+      "addresses": [
+        "603 PANDORA AVE"
+      ],
+      "status": "ACTIVE",
+      "purpose": "The City is considering a Development Permit with Variance application to build a 17-storey 183 room hotel.",
+      "progressSections": [
+        {
+          "taskDescription": "Application is received by the City",
+          "taskType": "Application Received",
+          "startDate": null,
+          "endDate": null
+        },
+        {
+          "taskDescription": "Application is circulated to City departments for review and comment",
+          "taskType": "Application Review by City",
+          "startDate": null,
+          "endDate": null
+        },
+        {
+          "taskDescription": "Meeting date of the Committee of the Whole (COTW)\n\nSetting to SCHEDULED:\n1. Enter the actual start date as the date of scheduled COTW meeting\n2. Enter your name as the resource\n3. Mark task as SCHEDULED\n\nMarking the task as SCHEDULED triggers:\n1. Auto email to OurCity Subscribers\n2. Auto email to applicant notifying them of the meeting\n(see events)\n\nSetting to COMPLETED:\n1. Enter the end date as the date of the completed COTW meeting\n2. Mark task as COMPLETED",
+          "taskType": "Committee of the Whole Meeting (COTW)",
+          "startDate": null,
+          "endDate": null
+        },
+        {
+          "taskDescription": "Meeting date for Council to consider approving the application.\n\nSetting to SCHEDULED:\n1. Enter the actual start date as the date of scheduled Council meeting\n2. Enter your name as the resource\n3. Mark task as SCHEDULED\n\nMarking the task as SCHEDULED triggers:\n1. Auto email to OurCity Subscribers\n2. Auto email to applicant notifying them of the meeting\n(see events)\n\nSetting to COMPLETED:\n1. Enter the end date as the date of the completed Council meeting\n2. Mark task as COMPLETED",
+          "taskType": "Council Meeting",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "documents": [],
+      "city": "Victoria",
+      "lastUpdated": 1798009200,
+      "relatedPermits": [
+        {
+          "relatedPermitID": "REZ00917",
+          "relatedPermitType": "Rezoning Application",
+          "relatedPermitApplicationDate": 1798012800,
+          "relatedPermitStatus": "ACTIVE",
+          "relatedPermitDescription": "The City is considering a Rezoning application to build a 17-storey 183 room hotel."
+        }
+      ],
+      "major": true,
+      "storeys": 17
     },
     {
       "primaryStreetName": "516 DISCOVERY ST",
@@ -418682,6 +418970,88 @@
         }
       ],
       "major": true
+    },
+    {
+      "primaryStreetName": "603 PANDORA AVE",
+      "applicant": "KIERAN LYNCH",
+      "cityApplicationType": "Rezoning Application",
+      "applicationType": "Rezoning",
+      "folderNumber": "REZ00917",
+      "applicationDate": 1798009200,
+      "addresses": [
+        "603 PANDORA AVE"
+      ],
+      "status": "ACTIVE",
+      "purpose": "The City is considering a Rezoning application to build a 17-storey 183 room hotel.",
+      "progressSections": [
+        {
+          "taskDescription": "Application is received by the City",
+          "taskType": "Application Received",
+          "startDate": 1798009200,
+          "endDate": 1798009200
+        },
+        {
+          "taskDescription": "Application is circulated to City departments for review and comment",
+          "taskType": "Application Review by City",
+          "startDate": 1798009200,
+          "endDate": null
+        },
+        {
+          "taskDescription": "All City comments provided to the applicant",
+          "taskType": "City Provides Comments to Applicant",
+          "startDate": null,
+          "endDate": null
+        },
+        {
+          "taskDescription": "Meeting date of the Committee of the Whole (COTW)\n\nSetting to SCHEDULED:\n1. Enter the actual start date as the date of scheduled COTW meeting\n2. Enter your name as the resource\n3. Mark task as SCHEDULED\n\nMarking the task as SCHEDULED triggers:\n1. Auto email to OurCity Subscribers\n2. Auto email to applicant notifying them of the meeting\n(see events)\n\nSetting to COMPLETED:\n1. Enter the end date as the date of the completed COTW meeting\n2. Mark task as COMPLETED",
+          "taskType": "Committee of the Whole Meeting (COTW)",
+          "startDate": null,
+          "endDate": null
+        },
+        {
+          "taskDescription": "Meeting date for Council to Introduce Bylaw for 1st and 2nd Reading of Proposed Bylaw.\n\nSetting to SCHEDULED:\n1. Enter the actual start date as the date of scheduled Council meeting\n2. Enter your name as the resource\n3. Mark task as SCHEDULED\n\nMarking the task as SCHEDULED triggers:\n1. Auto email to OurCity Subscribers\n2. Auto email to applicant notifying them of the meeting\n(see events)\n\nSetting to COMPLETED:\n1. Enter the end date as the date of the completed Council meeting\n2. Mark task as COMPLETED",
+          "taskType": "Council Meeting - Bylaw Introduction",
+          "startDate": null,
+          "endDate": null
+        },
+        {
+          "taskDescription": "Meeting date for Council to consider approving the application.\nSetting to SCHEDULED:\n1. Enter the actual start date as the date of scheduled Council meeting\n2. Enter your name as the resource\n3. Mark task as SCHEDULED\n\nMarking the task as SCHEDULED triggers:\n1. Auto email to OurCity Subscribers\n2. Auto email to applicant notifying them of the meeting\n(see events)\n\nSetting to COMPLETED:\n1. Enter the end date as the date of the completed Council meeting\n2. Mark task as COMPLETED",
+          "taskType": "Council Meeting",
+          "startDate": null,
+          "endDate": null
+        }
+      ],
+      "documents": [
+        {
+          "docName": "2026-12-23 - Plans_Submission.pdf",
+          "docURL": "https://tender.victoria.ca/webapps/ourcity/Prospero/FileDownload.aspx?fileId=2DD91579-9A3B-4844-9C53-EFD5B1791853&folderId=30764C261223161244351765"
+        },
+        {
+          "docName": "2026-12-23 - Plans_Submission_Bubbled.pdf",
+          "docURL": "https://tender.victoria.ca/webapps/ourcity/Prospero/FileDownload.aspx?fileId=AADE4230-CFF8-4137-B453-33C70515FC7E&folderId=30764C261223161244351765"
+        },
+        {
+          "docName": "Letter to Mayor and Council.pdf",
+          "docURL": "https://tender.victoria.ca/webapps/ourcity/Prospero/FileDownload.aspx?fileId=50A7A168-CA88-45ED-9268-A670654BAFC9&folderId=30764C261223161244351765"
+        },
+        {
+          "docName": "Revisions List.pdf",
+          "docURL": "https://tender.victoria.ca/webapps/ourcity/Prospero/FileDownload.aspx?fileId=120FD96E-8EDB-4DD8-BA2C-1755A3C92085&folderId=30764C261223161244351765"
+        }
+      ],
+      "city": "Victoria",
+      "lastUpdated": 1798009200,
+      "relatedPermits": [
+        {
+          "relatedPermitID": "DPV00317",
+          "relatedPermitType": "Development Permit with Variance",
+          "relatedPermitApplicationDate": 1798012800,
+          "relatedPermitStatus": "ACTIVE",
+          "relatedPermitDescription": "The City is considering a Development Permit with Variance application to build a 17-storey 183 room hotel."
+        }
+      ],
+      "major": true,
+      "storeys": 17
     },
     {
       "primaryStreetName": "2000 West Park Ln",
