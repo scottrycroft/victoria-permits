@@ -1,5 +1,5 @@
 {
-  "dateRetrieved": 1798627897,
+  "dateRetrieved": 1798714305,
   "permits": [
     {
       "primaryStreetName": "7103 BRENTWOOD DR",
@@ -18863,6 +18863,28 @@
       "relatedPermits": [],
       "latitude": 49.021518,
       "longitude": -123.091336
+    },
+    {
+      "primaryStreetName": "11893 87 AVE",
+      "applicant": "",
+      "cityApplicationType": "Residential",
+      "applicationType": "Development Permit",
+      "folderNumber": "BP022434",
+      "applicationDate": 1798714617,
+      "addresses": [
+        "11893 87 AVE"
+      ],
+      "status": "ACTIVE",
+      "purpose": "To construct a duplex with suites",
+      "progressSections": [],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Delta",
+      "lastUpdated": 1798714617,
+      "relatedPermits": [],
+      "latitude": 49.161244,
+      "longitude": -122.893352
     },
     {
       "primaryStreetName": "6571 LAMBERT CRES",
@@ -154096,7 +154118,7 @@
         {
           "taskDescription": "Council meeting scheduled to review application.  Agenda can be viewed at www.saanich.ca/agendas",
           "taskType": "COUNCIL MEETING",
-          "startDate": null,
+          "startDate": 1800860400,
           "endDate": null
         }
       ],
@@ -154111,7 +154133,7 @@
         }
       ],
       "city": "Saanich",
-      "lastUpdated": 1796899922,
+      "lastUpdated": 1798714307,
       "relatedPermits": [
         {
           "relatedPermitID": "RBP00974",
@@ -161347,11 +161369,104 @@
       "status": "ACTIVE",
       "purpose": "Development variance permit to relax the setback from natural boundary from 15m to 0m to permit the construction of shoreline stabilization works",
       "progressSections": [],
-      "documents": [],
+      "documents": [
+        {
+          "docName": "SS-LTC-2025-08-14_PLDVP20250460_BKraft_EML_R.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC-2025-08-14_PLDVP20250460_BKraft_EML_R.pdf"
+        },
+        {
+          "docName": "SS-LTC-2026-08-10_PLDDVP20250460_DDunnison_EML_R.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC-2026-08-10_PLDDVP20250460_DDunnison_EML_R.pdf"
+        },
+        {
+          "docName": "SS-LTC-2026-08-10_PLDVP20250460_HKuhrt_EML_R.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC-2026-08-10_PLDVP20250460_HKuhrt_EML_R.pdf"
+        },
+        {
+          "docName": "SS-LTC-2026-08-10_PLDVP20250460_SBarclay_EML_R.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC-2026-08-10_PLDVP20250460_SBarclay_EML_R.pdf"
+        },
+        {
+          "docName": "SS-LTC-2026-08-11_PLDVP20250460_DMagnusson_EML_R.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC-2026-08-11_PLDVP20250460_DMagnusson_EML_R.pdf"
+        },
+        {
+          "docName": "SS-LTC-2026-08-11_PLDVP20250460_JWagner_EML_R.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC-2026-08-11_PLDVP20250460_JWagner_EML_R.pdf"
+        },
+        {
+          "docName": "SS-LTC-2026-08-12_PLDVP20250460_MMcLeod_EML_R.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC-2026-08-12_PLDVP20250460_MMcLeod_EML_R.pdf"
+        },
+        {
+          "docName": "SS-LTC-2026-08-12_PLDVP20250460_SHall_EML_R.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC-2026-08-12_PLDVP20250460_SHall_EML_R.pdf"
+        },
+        {
+          "docName": "SS-LTC-2026-08-12_PLDVP20250460_TSanders_EML_R.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC-2026-08-12_PLDVP20250460_TSanders_EML_R.pdf"
+        },
+        {
+          "docName": "SS-LTC-2026-08-13_PLDVP20250460_CJohnson_EML_R.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC-2026-08-13_PLDVP20250460_CJohnson_EML_R.pdf"
+        },
+        {
+          "docName": "SS-LTC-2026-08-13_PLDVP20250460_TStafford_EML_R.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC-2026-08-13_PLDVP20250460_TStafford_EML_R.pdf"
+        },
+        {
+          "docName": "SS-LTC-2026-08-14_PLDVP20250460ApplicantLetterofSupport_R.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC-2026-08-14_PLDVP20250460ApplicantLetterofSupport_R.pdf"
+        },
+        {
+          "docName": "SS-LTC-2026-08-24_PLDVP20250460_BMilne-EML_R.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC-2026-08-24_PLDVP20250460_BMilne-EML_R.pdf"
+        },
+        {
+          "docName": "SS-LTC-2026-08-24_PLDVP20250460_DThompson_EML_R.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC-2026-08-24_PLDVP20250460_DThompson_EML_R.pdf"
+        },
+        {
+          "docName": "SS-LTC-2026-08_13_PLDVP20250460_DCraig_EML_R.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC-2026-08_13_PLDVP20250460_DCraig_EML_R.pdf"
+        },
+        {
+          "docName": "SS-LTC-2026-8-26_PLDVP20260460_PRees_EML_R.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC-2026-8-26_PLDVP20260460_PRees_EML_R.pdf"
+        },
+        {
+          "docName": "SS-LTC_2026-08-27_PLDVP20250460_GCherneff_Letter_R.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS-LTC_2026-08-27_PLDVP20250460_GCherneff_Letter_R.pdf"
+        },
+        {
+          "docName": "SS_LTC-2026-08-06_PLDVP20250460_PCourt_R.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS_LTC-2026-08-06_PLDVP20250460_PCourt_R.pdf"
+        },
+        {
+          "docName": "SS_LTC-2026-08-07_PLDVP20250460_HJang-EML_R.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS_LTC-2026-08-07_PLDVP20250460_HJang-EML_R.pdf"
+        },
+        {
+          "docName": "SS_LTC-2026-08-07_PLDVP20250460_JSpiers_EML_R.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS_LTC-2026-08-07_PLDVP20250460_JSpiers_EML_R.pdf"
+        },
+        {
+          "docName": "SS_LTC-2026-08-10_PLDVP20250460_AEtt_EML_R.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS_LTC-2026-08-10_PLDVP20250460_AEtt_EML_R.pdf"
+        },
+        {
+          "docName": "SS_LTC-2026-08-13_PLDVP20250460_JGange_EML_R.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS_LTC-2026-08-13_PLDVP20250460_JGange_EML_R.pdf"
+        },
+        {
+          "docName": "SS_LTC-2026_08-10_PLDVP20250460_JNowell_EMl_R.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20250460%20and%20PLDP20250452-%20434%20Baker%20Rd%20(S.Klaver)/3.%20Public%20Correspondence/SS_LTC-2026_08-10_PLDVP20250460_JNowell_EMl_R.pdf"
+        }
+      ],
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Salt Spring",
-      "lastUpdated": 1798455384,
+      "lastUpdated": 1798714587,
       "relatedPermits": []
     },
     {
@@ -161470,12 +161585,16 @@
         {
           "docName": "SS-PLDVP20260446_Permit_Proposed.pdf",
           "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20260446%20-%20377%20Lower%20Ganges%20Rd%20(R.%20Moray)/2.%20Proposed%20Bylaw%20or%20Permit/SS-PLDVP20260446_Permit_Proposed.pdf"
+        },
+        {
+          "docName": "SS-PLDVP20260446_Notice_Final.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20260446%20-%20377%20Lower%20Ganges%20Rd%20(R.%20Moray)/4.%20Community%20Consultation/SS-PLDVP20260446_Notice_Final.pdf"
         }
       ],
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Salt Spring",
-      "lastUpdated": 1798628164,
+      "lastUpdated": 1798714587,
       "relatedPermits": []
     },
     {
@@ -166601,7 +166720,7 @@
         "123 KEEFER STREET"
       ],
       "status": "ACTIVE",
-      "purpose": "Certified Professional Program - New Building - To construct a 10-storey (9 levels Z&D) hotel consisting \n\n1st storey - 1 CRU (shell only), neighbourhood public house, hotel lobby, garbage room and loading bay,\n2nd storey - indoor amenity space and hotel dwelling units,\n3rd to 10th storeys - Hotel dwelling units, and outdoor amenity at roof level,\n\nall over one basement level of service rooms, storage rooms, and hotel back of house.\n\nThis permit has been reviewed under the 2019 Vancouver Building By-law (#12511) with amendments effective on July 14, 2021.  \n\nNotes:\n1. Building to be sprinklered to NFPA 13 requirements. \n2. The building is within the designated floodplain area.\n3. Radio Antenna System to be installed in this building.\n4. Pre-shaft: Only one 2-hr-rated vertical shaft with a duct is provided in the building for the neighbourhood public house on the ground floor.\n\nSTAGED CONSTRUCTION\nStage 1 - Excavation and Shoring - issued Nov. 14, 2022\nStage 2 - Foundation up to Grade - issued Dec. 20, 2023\nRevision 1 - Change of CP, from Mark Roozbahani to Michael Ferber, effective December 22, 2023 - issued Jan. 12, 2024\nStage 3 - Full Construction, excluding commercial kitchen exhaust duct and shaft - issued May 10, 2024\n\n**Michael Ferber, CP, Architect AIBC, has changed firms from Celerity Engineering Ltd. to Michael Ferber Architectural Services Ltd., effective March 1, 2025.**\n\nStage 4 - Exterior Vertical Kitchen Exhaust Shaft - issued May 15, 2025\nRevision 2 - Change of Registered Professional of Record (Mechanical & Plumbing) - issued Sept. 5, 2025\nRevision 3 - Subdivision of CRU and Interior Fit-Out for Ancillary Hotel Use per DPMA and Change Notice to DP-2025-00909, excluding the wet-chemical fire suppression system for the kitchen hood - issued Sept. 1, 2026\nRevision 4 - Removal of the Neighbourhood Public House Interior Fit-out from BP-2021-00364 (Revision 3) and Transfer to BP-2026-03466; Subdivision of CRU under Revision 3 to remain - issued Oct. 30, 2026\nProject Value: $14,710,421.00\nProperty Use: Office Uses, Parking Uses, Retail Uses, Service Uses\nSpecific Use: General Office, Hotel, Neighbourhood Public House, Parking Area, Retail Store\nNeighbourhood: Downtown\nContractor: Togala Construction Corp",
+      "purpose": "Certified Professional Program - New Building - To construct a 10-storey (9 levels Z&D) hotel consisting \n\n1st storey - 1 CRU (shell only), neighbourhood public house, hotel lobby, garbage room and loading bay,\n2nd storey - indoor amenity space and hotel dwelling units,\n3rd to 10th storeys - Hotel dwelling units, and outdoor amenity at roof level,\n\nall over one basement level of service rooms, storage rooms, and hotel back of house.\n\nThis permit has been reviewed under the 2019 Vancouver Building By-law (#12511) with amendments effective on July 14, 2021.  \n\nNotes:\n1. Building to be sprinklered to NFPA 13 requirements. \n2. The building is within the designated floodplain area.\n3. Radio Antenna System to be installed in this building.\n4. Pre-shaft: Only one 2-hr-rated vertical shaft with a duct is provided in the building for the neighbourhood public house on the ground floor.\n\nSTAGED CONSTRUCTION\nStage 1 - Excavation and Shoring - issued Nov. 14, 2022\nStage 2 - Foundation up to Grade - issued Dec. 20, 2023\nRevision 1 - Change of CP, from Mark Roozbahani to Michael Ferber, effective December 22, 2023 - issued Jan. 12, 2024\nStage 3 - Full Construction, excluding commercial kitchen exhaust duct and shaft - issued May 10, 2024\n\n**Michael Ferber, CP, Architect AIBC, has changed firms from Celerity Engineering Ltd. to Michael Ferber Architectural Services Ltd., effective March 1, 2025.**\n\nStage 4 - Exterior Vertical Kitchen Exhaust Shaft - issued May 15, 2025\nRevision 2 - Change of Registered Professional of Record (Mechanical & Plumbing) - issued Sept. 5, 2025\nRevision 3 - Subdivision of CRU and Interior Fit-Out for Ancillary Hotel Use per DPMA and Change Notice to DP-2025-00909, excluding the wet-chemical fire suppression system for the kitchen hood - issued Sept. 1, 2026\nRevision 4 - Removal of the Neighbourhood Public House Interior Fit-out from BP-2021-00364 (Revision 3) and Transfer to BP-2026-03466; Subdivision of CRU under Revision 3 to remain - issued Oct. 30, 2026\nProject Value: $14,710,421.00\nProperty Use: Office Uses, Parking Uses, Retail Uses, Service Uses\nSpecific Use: Hotel, General Office, Parking Area, Neighbourhood Public House, Retail Store\nNeighbourhood: Downtown\nContractor: Togala Construction Corp",
       "progressSections": [
         {
           "taskDescription": "Application Created",
@@ -166644,7 +166763,7 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Vancouver",
-      "lastUpdated": 1798455434,
+      "lastUpdated": 1798714638,
       "relatedPermits": [
         {
           "relatedPermitID": "BP-2026-03466",
@@ -176672,7 +176791,7 @@
         "1080 GORE AVENUE"
       ],
       "status": "ACTIVE",
-      "purpose": "Certified Professional Program - New Building - Providence Health Care (PHC) to construct a thirteen-storey reinforced concrete Clinical Support & Research Centre (CSRC) atop four levels of underground parking with a pedestrian connection to the New St. Paul's Hospital (NSPH) on Level 7 and 8. In addition to labs and offices, a new 46 space childcare of 0-5 years will be provided on Level 3 and three retail units will be provided on Level 1\n\nStage I (excavation/ shoring) - issued Feb. 14, 2025\nStage II (foundation to grade) - issued Jul. 7, 2025\nStage III (full construction) - issued Dec. 18, 2025\nNote Stage III: the Project contains shell CRUs on Level 1; shell office suites on Levels 2-4; outfitted office suites on Levels 6-7; and an outfitted childcare suite on Level 3. A shell café will be provided on Level 8 (shell), operated/ under the control of the office space.\n\nRevision I - Change of Registered Professional of Record (Mechanical & Plumbing) - issued Aug. 19, 2026\n\nP.S.: an alternative solution still required re: gender neutral washrooms partition walls.\nProject Value: $519,700,000.00\nProperty Use: Institutional Uses, Office Uses, Retail Uses\nSpecific Use: Child Day Care Facility, Not Applicable, General Office, Retail Store\nNeighbourhood: Strathcona",
+      "purpose": "Certified Professional Program - New Building - Providence Health Care (PHC) to construct a thirteen-storey reinforced concrete Clinical Support & Research Centre (CSRC) atop four levels of underground parking with a pedestrian connection to the New St. Paul's Hospital (NSPH) on Level 7 and 8. In addition to labs and offices, a new 46 space childcare of 0-5 years will be provided on Level 3 and three retail units will be provided on Level 1\n\nStage I (excavation/ shoring) - issued Feb. 14, 2025\nStage II (foundation to grade) - issued Jul. 7, 2025\nStage III (full construction) - issued Dec. 18, 2025\nNote Stage III: the Project contains shell CRUs on Level 1; shell office suites on Levels 2-4; outfitted office suites on Levels 6-7; and an outfitted childcare suite on Level 3. A shell café will be provided on Level 8 (shell), operated/ under the control of the office space.\n\nRevision I - Change of Registered Professional of Record (Mechanical & Plumbing) - issued Aug. 19, 2026\n\nP.S.: an alternative solution still required re: gender neutral washrooms partition walls.\nProject Value: $519,700,000.00\nProperty Use: Institutional Uses, Office Uses, Retail Uses\nSpecific Use: Not Applicable, Child Day Care Facility, Retail Store, General Office\nNeighbourhood: Strathcona",
       "progressSections": [
         {
           "taskDescription": "Application Created",
@@ -176709,7 +176828,7 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Vancouver",
-      "lastUpdated": 1798455434,
+      "lastUpdated": 1798714638,
       "relatedPermits": [],
       "projectValue": 519700000,
       "latitude": 49.276721,
@@ -350018,7 +350137,7 @@
         "2500 ROCK BAY AVE"
       ],
       "status": "ACTIVE",
-      "purpose": "The City is reviewing a Delegated Development Permit application to reduce the amount of light industrial use.\n\nUnder the site’s existing zoning, the application may be permitted; however, it requires staff review against city policy/guidelines and a decision of the Director of Planning. This information is being shared to keep the community informed.",
+      "purpose": "The City is reviewing a Delegated Development Permit application to approve exterior material facade changes and reduce the percentage of light industrial use on the ground floor.\n\nUnder the site’s existing zoning, the application may be permitted; however, it requires staff review against city policy/guidelines and a decision of the Director of Planning. This information is being shared to keep the community informed.",
       "progressSections": [
         {
           "taskDescription": "This task tracks the time an application is being reviewed by staff.\nSTART DATE: Should indicate day 1 of staff review (mark as IN-PROGRESS).\nEND DATE: Should indicate the day review comments were sent to the applicant (COMPLETED).",
@@ -350056,7 +350175,7 @@
         }
       ],
       "city": "Victoria",
-      "lastUpdated": 1798023096,
+      "lastUpdated": 1798714307,
       "relatedPermits": []
     },
     {
@@ -350548,9 +350667,14 @@
           "endDate": null
         }
       ],
-      "documents": [],
+      "documents": [
+        {
+          "docName": "NEW DDP PLANS",
+          "docURL": "https://tender.victoria.ca/webapps/ourcity/Prospero/FileDownload.aspx?fileId=2DA5F665-480D-42A2-A3E9-B6A1A5A6C1B6&folderId=yPdzGlotSE2zkhVGxH46lQ"
+        }
+      ],
       "city": "Victoria",
-      "lastUpdated": 1798009200,
+      "lastUpdated": 1798714307,
       "relatedPermits": []
     },
     {
