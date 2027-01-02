@@ -1,5 +1,5 @@
 {
-  "dateRetrieved": 1798800734,
+  "dateRetrieved": 1798887042,
   "permits": [
     {
       "primaryStreetName": "7103 BRENTWOOD DR",
@@ -161870,11 +161870,20 @@
       "status": "ACTIVE",
       "purpose": "Application for a variance to reduce setback of the natural boundary of the sea",
       "progressSections": [],
-      "documents": [],
+      "documents": [
+        {
+          "docName": "SS-PLDVP20260446_Permit_Proposed.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20260446%20-%20377%20Lower%20Ganges%20Rd%20(R.%20Moray)/2.%20Proposed%20Bylaw%20or%20Permit/SS-PLDVP20260446_Permit_Proposed.pdf"
+        },
+        {
+          "docName": "SS-PLDVP20260446_Notice_Final.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/PLDVP20260446%20-%20377%20Lower%20Ganges%20Rd%20(R.%20Moray)/4.%20Community%20Consultation/SS-PLDVP20260446_Notice_Final.pdf"
+        }
+      ],
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Salt Spring",
-      "lastUpdated": 1798801111,
+      "lastUpdated": 1798887371,
       "relatedPermits": []
     },
     {
@@ -162275,6 +162284,10 @@
           "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/SS-RZ-2013.9%20-%20161%20Drake%20Road%20(J.G.%20Consulting%20Services%20Ltd.)/1.%20Staff%20Reports/2017-12-21_Staff%20Report.pdf"
         },
         {
+          "docName": "SS-BL-478_1st Reading.pdf",
+          "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/SS-RZ-2013.9%20-%20161%20Drake%20Road%20(J.G.%20Consulting%20Services%20Ltd.)/2.%20Proposed%20Bylaw/SS-BL-478_1st%20Reading.pdf"
+        },
+        {
           "docName": "SS-RZ-2013.9_2021-04-22_RGrant SSICS_COR-R.pdf",
           "docURL": "https://webfiles.islandstrust.bc.ca/islands/local-trust-areas/salt-spring/current-applications/SS-RZ-2013.9%20-%20161%20Drake%20Road%20(J.G.%20Consulting%20Services%20Ltd.)/3.%20Public%20Correspondence/SS-RZ-2013.9_2021-04-22_RGrant%20SSICS_COR-R.pdf"
         }
@@ -162282,7 +162295,7 @@
       "withDistrictDays": null,
       "withApplicantDays": null,
       "city": "Salt Spring",
-      "lastUpdated": 1798801111,
+      "lastUpdated": 1798887371,
       "relatedPermits": []
     },
     {
@@ -239466,6 +239479,92 @@
       "longitude": -123.100112,
       "approvalStatus": "Approved",
       "storeys": 2
+    },
+    {
+      "primaryStreetName": "241 E 48TH AVENUE",
+      "applicant": "Dinkar Wason DBA: Yuvraj Properties Ltd",
+      "cityApplicationType": "New Building",
+      "applicationType": "Building Permit",
+      "folderNumber": "BP-2026-02341",
+      "applicationDate": 1783929600,
+      "addresses": [
+        "241 E 48TH AVENUE"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Low Density Housing - New Building - BLDG A – FRONT \n\nTo construct a Multiple Dwelling (Multiplex) consisting of a 3-storey, 2-unit front buildings and a 2-storey, 1-unit rear buildings, with three surface parking spaces accessed from the lane.\n\n1.\\tMechanical unit proposed – Exterior component located in Front/Rear yard; Interior component located in first floor. \n2.\\tSchedule B: (Shambhu Nath Biswas) P.Eng ((604-250-8666)) Architectural\n3.\\tSchedule B: (Shambhu Nath Biswas) P.Eng ((604-250-8666)) Structural\n4.\\tSchedule B: (Shambhu Nath Biswas) P.Eng ((604-250-8666)) Geotechnical\n5.\\tHPO: Residential Builder- (BuilderCompanyName)\n\n•\\tNote: The entire building to be sprinklered to NFPA 13D \n\n\nBP-2026-02341 - Building A – 2 units\nBP-2026-02342 - Building B – 1 units\n*Drawings and documents for site uploaded to BP-2026-02341\n\nAddressing information:\n\nBuilding 1 (south) (front) \n#1-241 E 48th Av - One Dwelling Unit (south side 1st-3rd levels)\n#2-241 E 48th Av - One Dwelling Unit (north side 1st-3rd levels)\n\nAddress and suite numbers assigned as per approved plans for Fire and Emergency response. The address number is to be posted on the building to be visible from the street and the suite numbers are to be posted at the suite entries in accordance with the Building By-law prior to final inspection.\n\n\nNEW R1-1 BYLAW  \n\n*This permit is issued under the 2025 Vancouver Building By-law #14343 effective September 15, 2025*\nProject Value: $756,037.50\nProperty Use: Dwelling Uses\nSpecific Use: Multiple Dwelling\nPermit Category: New Build - Low Density Housing\nNeighbourhood: Sunset\nContractor: Yuvraj Properties Ltd",
+      "progressSections": [
+        {
+          "taskDescription": "Application Created",
+          "taskType": "",
+          "startDate": 1783929600,
+          "endDate": 1783929600
+        },
+        {
+          "taskDescription": "Permit Issued",
+          "taskType": "Approved",
+          "startDate": 1783929600,
+          "endDate": 1783929600
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Vancouver",
+      "lastUpdated": 1783929600,
+      "relatedPermits": [
+        {
+          "relatedPermitID": "BP-2026-02342",
+          "relatedPermitType": "Building Permit"
+        }
+      ],
+      "projectValue": 756037.5,
+      "latitude": 49.226903,
+      "longitude": -123.100663,
+      "approvalStatus": "Approved",
+      "storeys": 3
+    },
+    {
+      "primaryStreetName": "243 E 48TH AVENUE",
+      "applicant": "Dinkar Wason DBA: Yuvraj Properties Ltd",
+      "cityApplicationType": "New Building",
+      "applicationType": "Building Permit",
+      "folderNumber": "BP-2026-02342",
+      "applicationDate": 1783929600,
+      "addresses": [
+        "243 E 48TH AVENUE"
+      ],
+      "status": "ACTIVE",
+      "purpose": "Low Density Housing - New Building - BLDG B – FRONT \n\nTo construct a Multiple Dwelling (Multiplex) consisting of a 3-storey, 2-unit front buildings and a 2-storey, 1-unit rear buildings, with three surface parking spaces accessed from the lane.\n\n1.\\tMechanical unit proposed – Exterior component located in Rear yard; Interior component located in first floor. \n2.\\tSchedule B: (Shambhu Nath Biswas) P.Eng ((604-250-8666)) Architectural\n3.\\tSchedule B: (Shambhu Nath Biswas) P.Eng ((604-250-8666)) Structural\n4.\\tSchedule B: (Shambhu Nath Biswas) P.Eng ((604-250-8666)) Geotechnical\n5.\\tHPO: Residential Builder- (BuilderCompanyName)\n\n•\\tNote: The entire building to be sprinklered to NFPA 13D \n\n\nBP-2026-02341 - Building A – 2 units\nBP-2026-02342 - Building B – 1 units\n*Drawings and documents for site uploaded to BP-2026-02341\n\nAddressing information:\nBuilding 2 (north) (rear)\n243 E 48th Av - One Dwelling Unit (1st-2nd levels)\n\nAddress number assigned as per approved plans for Fire and Emergency response. The address number is to be posted to the building and to be visible from the street in accordance with the Building By-law prior to final inspection. \n\n\nNEW R1-1 BYLAW  \n\n*This permit is issued under the 2025 Vancouver Building By-law #14343 effective September 15, 2025*\nProject Value: $400,000.00\nProperty Use: Dwelling Uses\nSpecific Use: Multiple Dwelling\nPermit Category: New Build - Low Density Housing\nNeighbourhood: Sunset\nContractor: Yuvraj Properties Ltd",
+      "progressSections": [
+        {
+          "taskDescription": "Application Created",
+          "taskType": "",
+          "startDate": 1783929600,
+          "endDate": 1783929600
+        },
+        {
+          "taskDescription": "Permit Issued",
+          "taskType": "Approved",
+          "startDate": 1783929600,
+          "endDate": 1783929600
+        }
+      ],
+      "documents": [],
+      "withDistrictDays": null,
+      "withApplicantDays": null,
+      "city": "Vancouver",
+      "lastUpdated": 1783929600,
+      "relatedPermits": [
+        {
+          "relatedPermitID": "BP-2026-02341",
+          "relatedPermitType": "Building Permit"
+        }
+      ],
+      "projectValue": 400000,
+      "latitude": 49.226679,
+      "longitude": -123.100663,
+      "approvalStatus": "Approved",
+      "storeys": 3
     },
     {
       "primaryStreetName": "1641 E 37TH AVENUE",
